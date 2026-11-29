@@ -3,17 +3,24 @@ on:
   schedule:
     - cron: "17 * * * *"   # din oră în oră
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
-    env:
-      HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - id: due
         run: node scripts/due.mjs
+      # A small commit makes Netlify rebuild, so the scheduled article appears on the site.
       - name: Publică pe site
-        if: steps.due.outputs.rebuild == 'yes' && env.HOOK != ''
-        run: curl -fsS -X POST -d '{}' "$HOOK"
+        if: steps.due.outputs.rebuild == 'yes'
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > src/_data/lastScheduledRun.txt
+          git config user.name "MIA site bot"
+          git config user.email "miashellacadvertising@gmail.com"
+          git add src/_data/lastScheduledRun.txt
+          git commit -m "Publicare articol programat"
+          git push
