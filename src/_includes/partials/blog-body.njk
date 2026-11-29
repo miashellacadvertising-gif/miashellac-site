@@ -1,0 +1,101 @@
+{%- set stories = collections.stories %}
+{%- set counts = stories | catCounts %}
+{%- set activeCat = activeCat or "all" %}
+
+<section class="hero" aria-labelledby="blog-title">
+  <div class="wrap hero__in">
+    <p class="eyebrow">Blog &amp; Media</p>
+    {%- set ht = "h1" if activeCat == "all" else "p" %}<{{ ht }} id="blog-title" class="hero__title"><span class="hero__line">MIA <em>|</em> Blog &amp; Media</span></{{ ht }}>
+    <p class="hero__sub">Ideas worth sharing. Stories worth telling.</p>
+    <span class="hero__rule" aria-hidden="true"></span>
+    <div class="hero__intro">
+      <p>„Ideile bune merită împărtășite. Strategiile inteligente merită explicate. Iar poveștile care inspiră merită spuse.</p>
+      <p>Descoperă perspective despre marketing, branding, digital trends și business growth, alături de proiectele, aparițiile media și poveștile MIA | Marketing in Action.</p>
+      <p class="hero__sign">Because great marketing starts with great thinking.”</p>
+    </div>
+  </div>
+</section>
+
+{%- if stories.length == 0 %}
+<section class="empty wrap" aria-live="polite">
+  <span class="empty__rule" aria-hidden="true"></span>
+  <p class="empty__msg">Fresh perspectives are on their way.</p>
+</section>
+{%- else %}
+
+{%- if collections.featured.length and activeCat == "all" %}
+<section class="featured wrap" aria-labelledby="featured-title">
+  <div class="sec-head">
+    <h2 id="featured-title" class="sec-title">Featured Stories</h2>
+  </div>
+  <div class="featured__grid featured__grid--{{ collections.featured.length }}">
+    {%- for s in collections.featured %}
+      {%- set variant = "lead" if loop.first else "side" %}
+      {% include "partials/card.njk" %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="stories wrap" aria-labelledby="stories-title">
+  <div class="sec-head">
+    {%- set st = "h2" if activeCat == "all" else "h1" %}<{{ st }} id="stories-title" class="sec-title">{% if activeCat == "all" %}All Stories{% else %}{{ activeCat | catLabel(categories) }}{% endif %}</{{ st }}>
+    {%- if activeCatDesc %}<p class="sec-desc">{{ activeCatDesc }}</p>{% endif %}
+  </div>
+  <nav class="filters" aria-label="Categorii">
+    <a href="/blog/" class="chip" data-filter="all" {% if activeCat == "all" %}aria-current="page"{% endif %}>All Stories <span class="chip__n">{{ stories.length }}</span></a>
+    {%- for c in categories %}{% if counts[c.key] %}
+    <a href="/blog/category/{{ c.key }}/" class="chip" data-filter="{{ c.key }}" {% if activeCat == c.key %}aria-current="page"{% endif %}>{{ c.label }} <span class="chip__n">{{ counts[c.key] }}</span></a>
+    {%- endif %}{% endfor %}
+  </nav>
+  <p class="sr-only" aria-live="polite" id="filter-status"></p>
+  <div class="grid" id="story-grid">
+    {%- for s in stories %}
+      {%- set variant = "grid" %}
+      {%- if activeCat == "all" or activeCat == ("mia-in-the-press" if s.data.kind == "press" else s.data.category) %}
+      {% include "partials/card.njk" %}
+      {%- endif %}
+    {%- endfor %}
+  </div>
+  {%- if activeCat != "all" %}
+  {#- other stories are loaded client-side from /blog/ when the reader switches back to All Stories -#}
+  {%- endif %}
+</section>
+
+{%- if collections.press.length and activeCat == "all" %}
+<section class="press" aria-labelledby="press-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow eyebrow--light">Media</p>
+      <h2 id="press-title" class="sec-title">MIA in the Press</h2>
+      <p class="press__sub">Our stories. Beyond our channels.</p>
+    </div>
+    <div class="press__list">
+      {%- for p in collections.press %}
+      <article class="press-item reveal">
+        <div class="press-item__pub">
+          {%- if p.data.publication_logo %}<img src="{{ p.data.publication_logo }}" alt="{{ p.data.publication }}" loading="lazy" class="press-item__logo">{% else %}<span class="press-item__name">{{ p.data.publication }}</span>{% endif %}
+          <time datetime="{{ p.data.date | isoDate }}">{{ p.data.date | roDate }}</time>
+        </div>
+        <div class="press-item__body">
+          <h3 class="press-item__title"><a href="{{ p.data.link }}" target="_blank" rel="noopener noreferrer">{{ p.data.title }}</a></h3>
+          {%- if p.data.summary %}<p>{{ p.data.summary }}</p>{% endif %}
+          <a class="link-arrow" href="{{ p.data.link }}" target="_blank" rel="noopener noreferrer">Read in publication<span class="sr-only">: {{ p.data.title }}, {{ p.data.publication }} (se deschide într-un tab nou)</span>
+            <svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        </div>
+        {%- if p.data.image %}<a class="press-item__img" href="{{ p.data.link }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">{% img p.data.image, (p.data.image_alt or p.data.title), "(min-width: 900px) 280px, 100vw" %}</a>{% endif %}
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+{%- endif %}
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap cta__in">
+    <h2 id="cta-title" class="cta__title">Your next big idea starts here.</h2>
+    <p class="cta__sub">Strategy comes first. Impact follows.</p>
+    <a href="{{ site.contactUrl }}" class="btn btn--burgundy">Let’s work together</a>
+  </div>
+</section>

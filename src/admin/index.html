@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>MIA | Administrare Blog & Media</title>
+<link rel="icon" href="/assets/mia-logo.png">
+</head>
+<body>
+<script src="https://unpkg.com/decap-cms@^3.6.0/dist/decap-cms.js"></script>
+<script>
+  // Preview with the real site styles
+  CMS.registerPreviewStyle("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap");
+  CMS.registerPreviewStyle("/assets/blog.css");
+
+  const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const ytId = (u = "") => (u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1] || "";
+
+  // Highlighted quote
+  CMS.registerEditorComponent({
+    id: "pullquote", label: "Citat evidențiat",
+    fields: [{ name: "text", label: "Citat", widget: "text" }, { name: "author", label: "Autor (opțional)", widget: "string", required: false }],
+    pattern: /^<figure class="pullquote"><blockquote>([\s\S]*?)<\/blockquote>(?:<figcaption>([\s\S]*?)<\/figcaption>)?<\/figure>$/ms,
+    fromBlock: (m) => ({ text: m[1], author: m[2] || "" }),
+    toBlock: (d) => `<figure class="pullquote"><blockquote>${esc(d.text)}</blockquote>${d.author ? `<figcaption>${esc(d.author)}</figcaption>` : ""}</figure>`,
+    toPreview: (d) => `<figure class="pullquote"><blockquote>${esc(d.text)}</blockquote>${d.author ? `<figcaption>${esc(d.author)}</figcaption>` : ""}</figure>`,
+  });
+
+  // Call to action inside the article
+  CMS.registerEditorComponent({
+    id: "cta", label: "Call to action",
+    fields: [
+      { name: "text", label: "Text", widget: "string", default: "Vrei o strategie ca asta pentru brandul tău?" },
+      { name: "button", label: "Text buton", widget: "string", default: "LET'S TALK" },
+      { name: "link", label: "Link", widget: "string", default: "/#request" },
+    ],
+    pattern: /^<div class="inline-cta"><p>([\s\S]*?)<\/p><a class="btn btn--burgundy" href="([^"]*)">([\s\S]*?)<\/a><\/div>$/ms,
+    fromBlock: (m) => ({ text: m[1], link: m[2], button: m[3] }),
+    toBlock: (d) => `<div class="inline-cta"><p>${esc(d.text)}</p><a class="btn btn--burgundy" href="${esc(d.link)}">${esc(d.button)}</a></div>`,
+    toPreview: (d) => `<div class="inline-cta"><p>${esc(d.text)}</p><a class="btn btn--burgundy" href="#">${esc(d.button)}</a></div>`,
+  });
+
+  // YouTube (normal or Shorts)
+  CMS.registerEditorComponent({
+    id: "youtube", label: "Video YouTube",
+    fields: [{ name: "url", label: "Link YouTube", widget: "string" }, { name: "vertical", label: "Vertical (Shorts / Reels)", widget: "boolean", default: false }],
+    pattern: /^<div class="embed( embed--vertical)?"><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})"[^>]*><\/iframe><\/div>$/ms,
+    fromBlock: (m) => ({ url: "https://youtu.be/" + m[2], vertical: !!m[1] }),
+    toBlock: (d) => `<div class="embed${d.vertical ? " embed--vertical" : ""}"><iframe src="https://www.youtube-nocookie.com/embed/${ytId(d.url)}" title="Video YouTube" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`,
+    toPreview: (d) => `<div class="embed${d.vertical ? " embed--vertical" : ""}"><iframe src="https://www.youtube-nocookie.com/embed/${ytId(d.url)}" allowfullscreen></iframe></div>`,
+  });
+
+  // Uploaded video file
+  CMS.registerEditorComponent({
+    id: "video", label: "Video încărcat",
+    fields: [{ name: "src", label: "Fișier video (MP4, sub 20 MB)", widget: "file" }, { name: "poster", label: "Imagine de start (opțional)", widget: "image", required: false }],
+    pattern: /^<video class="vid" src="([^"]*)"(?: poster="([^"]*)")? controls playsinline preload="metadata"><\/video>$/ms,
+    fromBlock: (m) => ({ src: m[1], poster: m[2] || "" }),
+    toBlock: (d) => `<video class="vid" src="${esc(d.src)}"${d.poster ? ` poster="${esc(d.poster)}"` : ""} controls playsinline preload="metadata"></video>`,
+    toPreview: (d) => `<video src="${esc(d.src)}" controls style="width:100%"></video>`,
+  });
+
+  // Image with caption
+  CMS.registerEditorComponent({
+    id: "figure", label: "Imagine cu text",
+    fields: [{ name: "src", label: "Imagine", widget: "image" }, { name: "alt", label: "Alt text", widget: "string" }, { name: "caption", label: "Text sub imagine", widget: "string", required: false }],
+    pattern: /^<figure><img src="([^"]*)" alt="([^"]*)" loading="lazy">(?:<figcaption>([\s\S]*?)<\/figcaption>)?<\/figure>$/ms,
+    fromBlock: (m) => ({ src: m[1], alt: m[2], caption: m[3] || "" }),
+    toBlock: (d) => `<figure><img src="${esc(d.src)}" alt="${esc(d.alt)}" loading="lazy">${d.caption ? `<figcaption>${esc(d.caption)}</figcaption>` : ""}</figure>`,
+    toPreview: (d) => `<figure><img src="${esc(d.src)}" alt="${esc(d.alt)}">${d.caption ? `<figcaption>${esc(d.caption)}</figcaption>` : ""}</figure>`,
+  });
+</script>
+</body>
+</html>

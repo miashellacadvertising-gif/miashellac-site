@@ -1,0 +1,39 @@
+name: Copie site actual (o singură dată)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/import-original.yml"]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarcă paginile publicate acum pe miashellac.com
+        run: |
+          set -e
+          if [ -f site-original/index.html ]; then echo "Există deja, nu suprascriem."; exit 0; fi
+          mkdir -p site-original/portofoliu
+          dl() { curl -fsSL -H "Cache-Control: no-cache" "https://miashellac.com$1" -o "$2"; }
+          dl /index.html site-original/index.html
+          dl /thanks.html site-original/thanks.html
+          dl /portofoliu/ site-original/portofoliu/index.html
+          # Netlify adds the "snippet injection" at serve time; remove it so it isn't doubled.
+          node -e '
+            const fs=require("fs");
+            const want={"site-original/index.html":2287712,"site-original/thanks.html":2990,"site-original/portofoliu/index.html":15298};
+            for (const [f,size] of Object.entries(want)) {
+              let t=fs.readFileSync(f,"utf8");
+              const i=t.lastIndexOf("<style>html,body{overflow-x:clip"), j=t.lastIndexOf("</body>");
+              if (i>-1 && j>i) t=t.slice(0,i)+t.slice(j);
+              const b=Buffer.byteLength(t);
+              if (b!==size) { console.error(f, "are", b, "bytes, ne așteptam la", size); process.exit(1); }
+              fs.writeFileSync(f,t);
+            }'
+          git config user.name "MIA site bot"
+          git config user.email "miashellacadvertising@gmail.com"
+          git add site-original
+          git commit -m "Copie a site-ului actual (homepage, portofoliu, thanks)"
+          git push

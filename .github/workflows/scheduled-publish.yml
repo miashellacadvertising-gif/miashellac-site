@@ -1,0 +1,19 @@
+name: Articole programate
+on:
+  schedule:
+    - cron: "17 * * * *"   # din oră în oră
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: due
+        run: node scripts/due.mjs
+      - name: Publică pe site
+        if: steps.due.outputs.rebuild == 'yes' && env.HOOK != ''
+        run: curl -fsS -X POST -d '{}' "$HOOK"

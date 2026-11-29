@@ -1,0 +1,91 @@
+---
+layout: layouts/base.njk
+bodyClass: page-post
+---
+{%- set postUrl = page.url | absUrl(site.url) %}
+{%- set catLbl = category | catLabel(categories) %}
+{%- set ld = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": postUrl + "#article",
+      "headline": title,
+      "description": metaDescription,
+      "datePublished": date | isoDate,
+      "dateModified": (updated or date) | isoDate,
+      "inLanguage": "ro-RO",
+      "mainEntityOfPage": canonicalUrl or postUrl,
+      "image": (ogImage | absUrl(site.url)) if ogImage else undefined,
+      "articleSection": catLbl,
+      "keywords": ([seo.keyword] if seo and seo.keyword else []).concat(seo.keywords if seo and seo.keywords else []) | join(", "),
+      "wordCount": readingMinutes * 200,
+      "author": { "@type": "Organization" if (not author or author == site.defaultAuthor) else "Person", "name": author or site.defaultAuthor },
+      "publisher": { "@type": "Organization", "name": site.name, "url": site.url, "logo": { "@type": "ImageObject", "url": site.url + "/assets/mia-logo.png" } }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "MIA", "item": site.url + "/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog & Media", "item": site.url + "/blog/" },
+        { "@type": "ListItem", "position": 3, "name": catLbl, "item": site.url + "/blog/category/" + category + "/" },
+        { "@type": "ListItem", "position": 4, "name": title }
+      ]
+    }
+  ]
+} %}
+<script type="application/ld+json">{{ ld | json | safe }}</script>
+
+<article class="post" data-date="{{ date | isoDate }}">
+  <header class="post__head wrap wrap--narrow">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/blog/">Blog &amp; Media</a><span aria-hidden="true">/</span><a href="/blog/category/{{ category }}/">{{ catLbl }}</a>
+    </nav>
+    <p class="post__cat"><a href="/blog/category/{{ category }}/">{{ catLbl }}</a> <span class="badge-new" hidden>New</span></p>
+    <h1 class="post__title">{{ title }}</h1>
+    {%- if subtitle %}<p class="post__subtitle">{{ subtitle }}</p>{% endif %}
+    <span class="hero__rule hero__rule--left" aria-hidden="true"></span>
+    <p class="post__meta">
+      <span>{{ author or site.defaultAuthor }}</span><span aria-hidden="true">·</span>
+      <time datetime="{{ date | isoDate }}">{{ date | roDate }}</time><span aria-hidden="true">·</span>
+      <span>{{ readingMinutes }} min de citit</span>
+      {%- if updated %}<span aria-hidden="true">·</span><span>Actualizat: <time datetime="{{ updated | isoDate }}">{{ updated | roDate }}</time></span>{% endif %}
+    </p>
+  </header>
+
+  {%- if cover %}
+  <figure class="post__cover wrap">
+    {% img cover, (cover_alt or title), "(min-width: 1200px) 1120px, 100vw", "post__cover-img", true %}
+    {%- if cover_caption %}<figcaption>{{ cover_caption }}</figcaption>{% endif %}
+  </figure>
+  {%- endif %}
+
+  <div class="prose wrap wrap--narrow">
+    {{ content | safe }}
+  </div>
+
+  {%- if seo and (seo.keyword or seo.keywords) %}
+  <p class="post__tags wrap wrap--narrow" aria-label="Subiecte">
+    {%- if seo.keyword %}<span>{{ seo.keyword }}</span>{% endif %}
+    {%- for k in seo.keywords %}<span>{{ k }}</span>{% endfor %}
+  </p>
+  {%- endif %}
+</article>
+
+<section class="post-cta" aria-labelledby="post-cta-title">
+  <div class="wrap cta__in">
+    <h2 id="post-cta-title" class="cta__title">Great ideas deserve great execution.</h2>
+    <p class="cta__sub">Let’s turn your next idea into impact.</p>
+    <a href="{{ site.contactUrl }}" class="btn btn--burgundy">Let’s talk</a>
+  </div>
+</section>
+
+{%- set rel = collections.posts | related(page, related) %}
+{%- if rel.length %}
+<section class="more wrap" aria-labelledby="more-title">
+  <div class="sec-head"><h2 id="more-title" class="sec-title">You might also like</h2></div>
+  <div class="grid">
+    {%- for s in rel %}{% set variant = "grid" %}{% include "partials/card.njk" %}{% endfor %}
+  </div>
+</section>
+{%- endif %}

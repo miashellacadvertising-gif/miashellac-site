@@ -1,0 +1,184 @@
+import fs from "node:fs";
+import path from "node:path";
+import markdownIt from "markdown-it";
+import markdownItAnchor from "markdown-it-anchor";
+import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+
+const TZ = "Europe/Bucharest";
+const now = new Date();
+
+// ---------- helpers ----------
+const slugify = (s = "") =>
+  s.toString().normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+const isLive = (d) =>
+  d && d.status !== "draft" && d.status !== "Draft" && new Date(d.date) <= now;
+
+const md = markdownIt({ html: true, linkify: true, typographer: true })
+  .use(markdownItAnchor, { slugify, level: [2, 3] });
+
+// external links: new tab + safe rel
+const defaultLink = md.renderer.rules.link_open || ((t, i, o, e, s) => s.renderToken(t, i, o));
+md.renderer.rules.link_open = (tokens, idx, opts, env, self) => {
+  const href = tokens[idx].attrGet("href") || "";
+  if (/^https?:\/\//.test(href) && !/^https?:\/\/(www\.)?miashellac\.com/.test(href)) {
+    tokens[idx].attrSet("target", "_blank");
+    tokens[idx].attrSet("rel", "noopener noreferrer");
+  }
+  return defaultLink(tokens, idx, opts, env, self);
+};
+// tables scroll on mobile
+md.renderer.rules.table_open = () => '<div class="table-wrap"><table>';
+md.renderer.rules.table_close = () => "</table></div>";
+// images lazy
+const defaultImg = md.renderer.rules.image;
+md.renderer.rules.image = (tokens, idx, opts, env, self) => {
+  tokens[idx].attrSet("loading", "lazy");
+  tokens[idx].attrSet("decoding", "async");
+  return defaultImg(tokens, idx, opts, env, self);
+};
+
+// ---------- original site (passthrough + BLOG link in menu) ----------
+function copyOriginal(outDir) {
+  const src = "site-original";
+  if (!fs.existsSync(src)) return;
+  const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
+  for (const file of walk(src)) {
+    const rel = path.relative(src, file);
+    const dest = path.join(outDir, rel);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    if (rel === "index.html") {
+      let h = fs.readFileSync(file, "utf8");
+      // logo for the blog header (taken from the homepage itself)
+      const m = h.match(/<img src="(data:image\/(png|jpe?g|webp);base64,[^"]+)" alt="MIA[^"]*"/);
+      if (m) {
+        fs.mkdirSync(path.join(outDir, "assets"), { recursive: true });
+        fs.writeFileSync(path.join(outDir, "assets", "mia-logo.png"),
+          Buffer.from(m[1].split(",")[1], "base64"));
+      }
+      // only change on the homepage: a BLOG link in the menu, right after PORTFOLIO.
+      // (The PORTFOLIO link itself is added by the Netlify snippet, so we clone it once it exists.)
+      if (!h.includes("mia-blog-nav")) {
+        const add = `<style>@media (max-width:640px){#mia-blog-nav{display:none!important}}</style>
+<script>(function(){var n=0;function go(){var pf=document.getElementById('mia-pf-nav');if(document.getElementById('mia-blog-nav'))return;if(!pf){if(n++<40)setTimeout(go,100);return;}var c=pf.cloneNode(true);c.id='mia-blog-nav';c.setAttribute('href','/blog/');c.removeAttribute('target');if(c.children.length>=2){c.children[0].textContent='Blog';c.children[1].textContent='Blog';}else{c.textContent='Blog';}pf.parentNode.insertBefore(c,pf.nextSibling);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+`;
+        const i = h.lastIndexOf("</body>");
+        h = i > -1 ? h.slice(0, i) + add + h.slice(i) : h + add;
+      }
+      fs.writeFileSync(dest, h);
+    } else {
+      fs.copyFileSync(file, dest);
+    }
+  }
+}
+
+export default function (eleventyConfig) {
+  eleventyConfig.setLibrary("md", md);
+  eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({ "src/uploads": "uploads" });
+  eleventyConfig.addPassthroughCopy({ "src/admin": "admin" });
+  eleventyConfig.addWatchTarget("src/assets");
+  eleventyConfig.on("eleventy.before", ({ directories }) => copyOriginal(directories.output));
+
+  // ---------- collections ----------
+  eleventyConfig.addCollection("posts", (api) =>
+    api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => isLive(p.data))
+      .sort((a, b) => new Date(b.data.date) - new Date(a.data.date)));
+
+  eleventyConfig.addCollection("press", (api) =>
+    api.getFilteredByGlob("src/press/*.md").filter((p) => isLive(p.data))
+      .sort((a, b) => new Date(b.data.date) - new Date(a.data.date)));
+
+  // everything shown in the grid: articles + press appearances
+  eleventyConfig.addCollection("stories", (api) => {
+    const posts = api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => isLive(p.data));
+    const press = api.getFilteredByGlob("src/press/*.md").filter((p) => isLive(p.data));
+    return [...posts, ...press].sort((a, b) => new Date(b.data.date) - new Date(a.data.date));
+  });
+
+  // one page per category that has at least one published story
+  eleventyConfig.addCollection("catPages", (api) => {
+    const cats = JSON.parse(fs.readFileSync("src/_data/categories.json", "utf8"));
+    const posts = api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => isLive(p.data));
+    const press = api.getFilteredByGlob("src/press/*.md").filter((p) => isLive(p.data));
+    return cats.filter((c) => (c.key === "mia-in-the-press" && press.length)
+      || posts.some((p) => p.data.category === c.key));
+  });
+
+  eleventyConfig.addCollection("featured", (api) =>
+    api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => isLive(p.data) && p.data.featured)
+      .sort((a, b) => (a.data.featured_order ?? 99) - (b.data.featured_order ?? 99)
+        || new Date(b.data.date) - new Date(a.data.date)).slice(0, 3));
+
+  // ---------- filters ----------
+  eleventyConfig.addFilter("slugify", slugify);
+  eleventyConfig.addFilter("md", (s = "") => md.render(s));
+  eleventyConfig.addFilter("mdInline", (s = "") => md.renderInline(s));
+  eleventyConfig.addFilter("roDateYear", () => now.getFullYear());
+  eleventyConfig.addFilter("head", (a = [], n) => a.slice(0, n));
+  eleventyConfig.addFilter("map", (a = [], k) => a.map((x) => x[k]));
+  eleventyConfig.addFilter("rssDate", (d) => new Date(d).toUTCString());
+  eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
+  eleventyConfig.addFilter("roDate", (d) => new Intl.DateTimeFormat("ro-RO",
+    { day: "numeric", month: "long", year: "numeric", timeZone: TZ }).format(new Date(d)));
+  eleventyConfig.addFilter("readingTime", (content = "", manual) => {
+    if (manual) return manual;
+    const words = content.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(words / 200));
+  });
+  eleventyConfig.addFilter("absUrl", (u, base) => (!u ? "" : /^https?:/.test(u) ? u : base.replace(/\/$/, "") + u));
+  eleventyConfig.addFilter("json", (v) => JSON.stringify(v));
+  eleventyConfig.addFilter("striptags", (s = "") => s.replace(/<[^>]+>/g, ""));
+  eleventyConfig.addFilter("truncate", (s = "", n = 160) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s));
+  eleventyConfig.addFilter("catLabel", (key, cats) => (cats.find((c) => c.key === key) || {}).label || key);
+  eleventyConfig.addFilter("isNewish", (d) => (now - new Date(d)) / 864e5 <= 14);
+
+  // counts per category, from stories
+  eleventyConfig.addFilter("catCounts", (stories) => {
+    const c = {};
+    for (const s of stories) {
+      const k = s.data.kind === "press" ? "mia-in-the-press" : s.data.category;
+      c[k] = (c[k] || 0) + 1;
+    }
+    return c;
+  });
+
+  // related: manual first, then same category, then most recent
+  eleventyConfig.addFilter("related", (posts, page, manual = []) => {
+    const others = posts.filter((p) => p.url !== page.url);
+    const picked = [];
+    for (const slug of manual || []) {
+      const f = others.find((p) => p.data.slug === slug || p.fileSlug === slug);
+      if (f && !picked.includes(f)) picked.push(f);
+    }
+    for (const p of others.filter((p) => p.data.category === page.data?.category)) if (!picked.includes(p)) picked.push(p);
+    for (const p of others) if (!picked.includes(p)) picked.push(p);
+    return picked.slice(0, 3);
+  });
+
+  // ---------- responsive images ----------
+  // Every <img> pointing at /uploads/ is resized to several widths and served as WebP + JPEG.
+  eleventyConfig.addPlugin(eleventyImageTransformPlugin, {
+    extensions: "html",
+    formats: ["webp", "jpeg"],
+    widths: [480, 800, 1200, 1800],
+    urlPath: "/img/",
+    outputDir: "_site/img/",
+    failOnError: false,
+    filenameFormat: (id, src, width, format) => `${path.basename(src, path.extname(src))}-${width}.${format}`,
+    htmlOptions: { imgAttributes: { loading: "lazy", decoding: "async" } },
+  });
+  eleventyConfig.addShortcode("img", (src, alt = "", sizes = "100vw", cls = "", eager = false) => {
+    if (!src) return "";
+    const esc = (v) => String(v).replace(/"/g, "&quot;");
+    return `<img src="${esc(src)}" alt="${esc(alt)}" sizes="${sizes}" class="${cls}" loading="${eager ? "eager" : "lazy"}" decoding="async"${eager ? ' fetchpriority="high"' : ""}>`;
+  });
+
+  return {
+    dir: { input: "src", includes: "_includes", data: "_data", output: "_site" },
+    markdownTemplateEngine: false,
+    htmlTemplateEngine: "njk",
+  };
+}

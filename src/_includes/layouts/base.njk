@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+{%- set pageTitle = seoTitle or title %}
+{%- set canonical = canonicalUrl or (page.url | absUrl(site.url)) %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ metaDescription | striptags | truncate(160) }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
+{%- if site.googleSiteVerification %}<meta name="google-site-verification" content="{{ site.googleSiteVerification }}">{% endif %}
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:type" content="{{ ogType or 'website' }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ metaDescription | striptags | truncate(200) }}">
+<meta property="og:url" content="{{ canonical }}">
+{%- if ogImage %}
+<meta property="og:image" content="{{ ogImage | absUrl(site.url) }}">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ ogImage | absUrl(site.url) }}">
+{%- else %}
+<meta name="twitter:card" content="summary">
+{%- endif %}
+<meta name="theme-color" content="#F6EBDD">
+<link rel="icon" href="/assets/mia-logo.png">
+<link rel="alternate" type="application/rss+xml" title="{{ site.blogTitle }}" href="/blog/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/blog.css">
+{%- if jsonld %}
+<script type="application/ld+json">{{ jsonld | safe }}</script>
+{%- endif %}
+</head>
+<body class="{{ bodyClass }}">
+<a class="skip" href="#main">Sari la conținut</a>
+{% include "partials/header.njk" %}
+<main id="main">
+{{ content | safe }}
+</main>
+{% include "partials/footer.njk" %}
+<script src="/assets/blog.js" defer></script>
+</body>
+</html>

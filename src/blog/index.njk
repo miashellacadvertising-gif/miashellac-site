@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+permalink: /blog/
+title: "MIA | Blog & Media: marketing, branding și business growth"
+metaDescription: "Perspective despre marketing, branding, digital trends și business growth, alături de proiectele, aparițiile media și poveștile MIA | Marketing in Action."
+bodyClass: page-blog
+eleventyComputed:
+  jsonld: "{{ { '@context': 'https://schema.org', '@type': 'Blog', name: site.blogTitle, url: site.url + '/blog/', description: site.blogDescription, inLanguage: 'ro-RO', publisher: { '@type': 'Organization', name: site.name, url: site.url, logo: site.url + '/assets/mia-logo.png' } } | json }}"
+---
+{% include "partials/blog-body.njk" %}

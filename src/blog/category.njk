@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: collections.catPages
+  size: 1
+  alias: cat
+permalink: "/blog/category/{{ cat.key }}/"
+bodyClass: page-blog page-cat
+eleventyComputed:
+  activeCat: "{{ cat.key }}"
+  activeCatDesc: "{{ cat.description }}"
+  title: "{{ cat.label }} | MIA Blog & Media"
+  metaDescription: "{{ cat.description }} Articole și resurse de la MIA | Marketing in Action."
+---
+{% include "partials/blog-body.njk" %}

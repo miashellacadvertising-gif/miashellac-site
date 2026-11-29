@@ -1,0 +1,169 @@
+backend:
+  name: github
+  repo: REPO_PLACEHOLDER
+  branch: main
+  base_url: https://api.netlify.com
+  auth_endpoint: auth
+  site_domain: miashellac.com
+  commit_messages:
+    create: "Articol nou: {{slug}}"
+    update: "Actualizare: {{slug}}"
+    delete: "Ștergere: {{slug}}"
+    uploadMedia: "Fișier încărcat: {{path}}"
+    deleteMedia: "Fișier șters: {{path}}"
+
+locale: ro
+site_url: https://miashellac.com/blog/
+display_url: https://miashellac.com/blog/
+logo_url: /assets/mia-logo.png
+media_folder: src/uploads
+public_folder: /uploads
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  # ------------------------------------------------------------------
+  - name: posts
+    label: Articole
+    label_singular: Articol
+    description: >
+      Articolele din MIA | Blog & Media. Un articol apare pe site doar când Status = Publicat.
+      Pentru programare: Status = Publicat și o dată din viitor (apare singur la acea dată).
+    folder: src/blog/posts
+    create: true
+    extension: md
+    slug: "{{fields.slug}}"
+    identifier_field: title
+    summary: "{{title}}  ·  {{status}}  ·  {{date | date('DD.MM.YYYY HH:mm')}}{{featured | ternary(' ★ Featured', '')}}"
+    sortable_fields: [date, title, status, category]
+    view_filters:
+      - { label: "Draft", field: status, pattern: draft }
+      - { label: "Publicate", field: status, pattern: published }
+      - { label: "Featured", field: featured, pattern: true }
+    view_groups:
+      - { label: Categorie, field: category }
+    fields:
+      - { label: Titlu, name: title, widget: string }
+      - { label: Subtitlu, name: subtitle, widget: string, required: false }
+      - label: "URL (slug)"
+        name: slug
+        widget: string
+        hint: "Partea din link: miashellac.com/blog/acest-text/. Doar litere mici, cifre și cratime. Nu-l schimba după publicare."
+        pattern: ["^[a-z0-9]+(?:-[a-z0-9]+)*$", "Doar litere mici fără diacritice, cifre și cratime (ex: strategie-de-brand-2027)"]
+      - label: Status
+        name: status
+        widget: select
+        default: draft
+        options:
+          - { label: "Draft (nu apare pe site)", value: draft }
+          - { label: "Publicat", value: published }
+      - label: "Data publicării"
+        name: date
+        widget: datetime
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        hint: "Dacă pui o dată din viitor, articolul apare singur atunci (verificare din oră în oră)."
+      - label: "Actualizat la (opțional)"
+        name: updated
+        widget: datetime
+        required: false
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+      - label: Categorie
+        name: category
+        widget: select
+        options:
+          - { label: "MIA Insights", value: mia-insights }
+          - { label: "Digital & Growth", value: digital-growth }
+          - { label: "Trends & Ideas", value: trends-ideas }
+          - { label: "Case Studies", value: case-studies }
+          - { label: "MIA in the Press", value: mia-in-the-press }
+      - { label: "Featured (apare sus, în Featured Stories)", name: featured, widget: boolean, default: false, required: false }
+      - { label: "Ordinea în Featured (1 = articolul mare)", name: featured_order, widget: number, value_type: int, min: 1, max: 9, required: false }
+      - { label: Autor, name: author, widget: string, default: "MIA | Marketing in Action" }
+      - { label: "Imagine de copertă", name: cover, widget: image, required: false, hint: "Ideal 1800 × 1200 px, JPG sau PNG. Site-ul o micșorează și o optimizează singur." }
+      - { label: "Alt text copertă (ce se vede în imagine)", name: cover_alt, widget: string, required: false }
+      - { label: "Text sub copertă (opțional)", name: cover_caption, widget: string, required: false }
+      - { label: "Descriere scurtă (apare pe card)", name: excerpt, widget: text, hint: "1-2 fraze, maxim ~160 de caractere." }
+      - { label: "Timp de citire (minute, opțional)", name: reading_time, widget: number, value_type: int, required: false, hint: "Gol = se calculează automat." }
+      - label: Text
+        name: body
+        widget: markdown
+        hint: "H2/H3 din meniul de format. Blocurile speciale (Citat evidențiat, Call to action, YouTube, Video, Imagine cu text) sunt la butonul +."
+      - label: "Articole recomandate (opțional)"
+        name: related
+        widget: relation
+        collection: posts
+        search_fields: [title]
+        value_field: slug
+        display_fields: [title]
+        multiple: true
+        max: 3
+        required: false
+        hint: "Gol = alegem automat 3 articole din aceeași categorie."
+      - label: SEO
+        name: seo
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+          - { label: "SEO title (titlul din Google)", name: seo_title, widget: string, required: false, hint: "Ideal 50-60 de caractere. Gol = titlul articolului + | MIA Blog & Media." }
+          - { label: "Meta description", name: meta_description, widget: text, required: false, hint: "Ideal 140-160 de caractere. Gol = descrierea scurtă." }
+          - { label: "Keyword principal", name: keyword, widget: string, required: false }
+          - { label: "Cuvinte-cheie secundare", name: keywords, widget: list, required: false, hint: "Separate prin virgulă." }
+          - { label: "Imagine Open Graph (Facebook, LinkedIn, WhatsApp)", name: og_image, widget: image, required: false, hint: "1200 × 630 px. Gol = coperta." }
+          - { label: "Canonical URL", name: canonical, widget: string, required: false, hint: "Doar dacă articolul a apărut întâi pe alt site. Altfel lasă gol." }
+          - { label: "Ascunde din Google (noindex)", name: noindex, widget: boolean, default: false, required: false }
+
+  # ------------------------------------------------------------------
+  - name: press
+    label: "MIA in the Press"
+    label_singular: "Apariție în presă"
+    description: "Apariții media despre MIA. Pe site apare un rezumat scris de noi și linkul către articolul original."
+    folder: src/press
+    create: true
+    extension: md
+    slug: "{{year}}-{{fields.publication}}-{{slug}}"
+    identifier_field: title
+    summary: "{{publication}}: {{title}}  ·  {{status}}"
+    sortable_fields: [date, publication, title]
+    fields:
+      - { label: "Numele publicației", name: publication, widget: string }
+      - { label: "Logo publicație (opțional)", name: publication_logo, widget: image, required: false }
+      - { label: "Titlul articolului", name: title, widget: string }
+      - { label: "Data apariției", name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ssZ" }
+      - { label: "Imagine reprezentativă", name: image, widget: image, required: false, hint: "Folosește doar imagini pe care aveți dreptul să le publicați." }
+      - { label: "Alt text imagine", name: image_alt, widget: string, required: false }
+      - { label: "Rezumat original (scris de voi, nu copiat)", name: summary, widget: text }
+      - { label: "Link către articolul original", name: link, widget: string, pattern: ["^https?://", "Linkul trebuie să înceapă cu https://"] }
+      - label: Status
+        name: status
+        widget: select
+        default: draft
+        options:
+          - { label: "Draft (nu apare pe site)", value: draft }
+          - { label: "Publicat", value: published }
+
+  # ------------------------------------------------------------------
+  - name: settings
+    label: Setări
+    editor: { preview: false }
+    files:
+      - name: site
+        label: "Setări site (contact, Google Search Console)"
+        file: src/_data/site.json
+        fields:
+          - { label: "Nume", name: name, widget: hidden }
+          - { label: "URL", name: url, widget: hidden }
+          - { label: "Titlu blog", name: blogTitle, widget: string }
+          - { label: "Descriere blog", name: blogDescription, widget: text }
+          - { label: "Autor implicit", name: defaultAuthor, widget: string }
+          - { label: "Link buton LET'S TALK / LET'S WORK TOGETHER", name: contactUrl, widget: string, hint: "/#request = formularul de pe prima pagină" }
+          - { label: Email, name: email, widget: string }
+          - { label: Telefon, name: phone, widget: string }
+          - { label: WhatsApp, name: whatsapp, widget: string }
+          - { label: LinkedIn, name: linkedin, widget: string }
+          - { label: Instagram, name: instagram, widget: string }
+          - { label: YouTube, name: youtube, widget: string }
+          - { label: "Cod Google Search Console (doar codul din meta tag)", name: googleSiteVerification, widget: string, required: false }
+          - { label: "Imagine Open Graph implicită", name: defaultOgImage, widget: image, required: false }
