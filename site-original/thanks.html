@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thank you | MIA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#F5EADD; --ink:#0E0E0E; --wine:#9E1B24; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body {
+    background:var(--cream); color:var(--ink);
+    font-family:'Montserrat', sans-serif;
+    display:flex; align-items:center; justify-content:center;
+    min-height:100vh; padding:40px 24px; text-align:center;
+  }
+  main { max-width:560px; width:100%; }
+  h1 {
+    font-family:'Playfair Display', serif; font-weight:400;
+    font-size:clamp(40px, 9vw, 64px); line-height:1.15;
+  }
+  h2 {
+    font-family:'Playfair Display', serif; font-weight:400; font-style:italic;
+    color:var(--wine); font-size:clamp(40px, 9vw, 64px); line-height:1.15;
+    margin-top:12px;
+  }
+  p { font-size:17px; line-height:1.75; margin:36px auto 0; max-width:440px; }
+  .btn {
+    display:inline-block; margin-top:44px; background:var(--ink); color:#fff;
+    text-decoration:none; font-weight:600; font-size:13px; letter-spacing:2.6px;
+    text-transform:uppercase; padding:20px 36px; min-width:240px;
+  }
+  .btn:hover { background:var(--wine); }
+  .lang {
+    display:inline-block; margin-top:36px; background:none; border:0; cursor:pointer;
+    color:var(--wine); font-family:'Montserrat', sans-serif; font-weight:600;
+    font-size:13px; letter-spacing:3px; text-transform:uppercase; padding:8px;
+  }
+  [data-lang="ro"] { display:none; }
+  body.ro [data-lang="en"] { display:none; }
+  body.ro [data-lang="ro"] { display:revert; }
+</style>
+</head>
+<body>
+<main>
+  <h1><span data-lang="en">Thank you.</span><span data-lang="ro">Mulțumim.</span></h1>
+  <h2><span data-lang="en">We’ll be in touch.</span><span data-lang="ro">Revenim în curând.</span></h2>
+  <p>
+    <span data-lang="en">Your message has reached MIA. We’ll get back to you as soon as possible.</span>
+    <span data-lang="ro">Mesajul tău a ajuns la MIA. Îți răspundem cât mai curând posibil.</span>
+  </p>
+  <a class="btn" href="/"><span data-lang="en">Back to the site</span><span data-lang="ro">Înapoi pe site</span></a>
+  <br>
+  <button class="lang" type="button" id="lang"><span data-lang="en">Română</span><span data-lang="ro">English</span></button>
+</main>
+<script>
+  (function () {
+    var b = document.body;
+    function set(l) { b.classList.toggle('ro', l === 'ro'); document.documentElement.lang = l; }
+    document.getElementById('lang').addEventListener('click', function () {
+      set(b.classList.contains('ro') ? 'en' : 'ro');
+    });
+  })();
+</script>
+</body>
+</html>
