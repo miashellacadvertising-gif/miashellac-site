@@ -117,6 +117,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("md", (s = "") => md.render(s));
   eleventyConfig.addFilter("mdInline", (s = "") => md.renderInline(s));
   eleventyConfig.addFilter("roDateYear", () => now.getFullYear());
+  eleventyConfig.addFilter("ytId", (u = "") => (String(u).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1] || "");
   eleventyConfig.addFilter("head", (a = [], n) => a.slice(0, n));
   eleventyConfig.addFilter("map", (a = [], k) => a.map((x) => x[k]));
   eleventyConfig.addFilter("rssDate", (d) => new Date(d).toUTCString());

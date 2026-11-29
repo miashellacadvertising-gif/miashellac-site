@@ -24,6 +24,18 @@
 
   markNew(); reveal();
 
+  // YouTube: load the player only when the reader presses play
+  document.querySelectorAll(".yt[data-yt]").forEach((box) => {
+    box.querySelector(".yt__play")?.addEventListener("click", () => {
+      const f = document.createElement("iframe");
+      f.src = `https://www.youtube-nocookie.com/embed/${box.dataset.yt}?autoplay=1&rel=0&playsinline=1`;
+      f.title = box.querySelector(".yt__play").getAttribute("aria-label").replace(/^Pornește video: /, "");
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      box.replaceChildren(f);
+    });
+  });
+
   // ---------- category filters without reloading the page ----------
   const grid = document.getElementById("story-grid");
   const filters = document.querySelector(".filters");

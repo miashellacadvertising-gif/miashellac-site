@@ -149,6 +149,14 @@ collections:
     label: Setări
     editor: { preview: false }
     files:
+      - name: blogpage
+        label: "Pagina Blog: video"
+        file: src/_data/blogpage.json
+        fields:
+          - { label: "Afișează video pe pagina Blog", name: video_show, widget: boolean, default: true }
+          - { label: "Text mic deasupra (opțional)", name: video_eyebrow, widget: string, required: false }
+          - { label: "Titlu video", name: video_title, widget: string }
+          - { label: "Link YouTube", name: video_url, widget: string, hint: "Link normal sau youtu.be. Videoul se încarcă doar când vizitatorul apasă play, ca pagina să rămână rapidă." }
       - name: site
         label: "Setări site (contact, Google Search Console)"
         file: src/_data/site.json
