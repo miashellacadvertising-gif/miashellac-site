@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="ro">
+<html lang="{{ "en" if bilingual else "ro" }}">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.classList.add("js")</script>
+<script>document.documentElement.classList.add("js");{% if bilingual %}try{if(localStorage.getItem("mia-lang")==="ro")document.documentElement.classList.add("lang-ro")}catch(e){}{% endif %}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {%- set pageTitle = seoTitle or title %}
 {%- set canonical = canonicalUrl or (page.url | absUrl(site.url)) %}
@@ -44,5 +44,6 @@
 </main>
 {% include "partials/footer.njk" %}
 <script src="/assets/blog.js" defer></script>
+{%- if bilingual %}<script src="/assets/events.js" defer></script>{% endif %}
 </body>
 </html>

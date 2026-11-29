@@ -26,7 +26,7 @@ const oldText = (f) => { try { return execSync(`git show ${prev}:${f}`, { encodi
 const newText = (f) => { try { return fs.readFileSync(f, "utf8"); } catch { return ""; } };
 
 for (const f of changed) {
-  if (/^src\/(blog\/posts|press)\/[^/]+\.md$/.test(f)) {
+  if (/^src\/(blog\/posts|press|events\/projects)\/[^/]+\.md$/.test(f)) {
     if (isPublic(oldText(f)) || isPublic(newText(f))) build(`published content changed: ${f}`);
     continue;
   }

@@ -61,8 +61,8 @@ function copyOriginal(outDir) {
       // only change on the homepage: a BLOG link in the menu, right after PORTFOLIO.
       // (The PORTFOLIO link itself is added by the Netlify snippet, so we clone it once it exists.)
       if (!h.includes("mia-blog-nav")) {
-        const add = `<style>@media (max-width:640px){#mia-blog-nav{display:none!important}}</style>
-<script>(function(){var n=0;function go(){var pf=document.getElementById('mia-pf-nav');if(document.getElementById('mia-blog-nav'))return;if(!pf){if(n++<40)setTimeout(go,100);return;}var c=pf.cloneNode(true);c.id='mia-blog-nav';c.setAttribute('href','/blog/');c.removeAttribute('target');if(c.children.length>=2){c.children[0].textContent='Blog';c.children[1].textContent='Blog';}else{c.textContent='Blog';}pf.parentNode.insertBefore(c,pf.nextSibling);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+        const add = `<style>@media (max-width:640px){#mia-blog-nav,#mia-events-nav{display:none!important}}</style>
+<script>(function(){var n=0;function go(){var pf=document.getElementById('mia-pf-nav');if(document.getElementById('mia-blog-nav'))return;if(!pf){if(n++<40)setTimeout(go,100);return;}var c=pf.cloneNode(true);c.id='mia-blog-nav';c.setAttribute('href','/blog/');c.removeAttribute('target');if(c.children.length>=2){c.children[0].textContent='Blog';c.children[1].textContent='Blog';}else{c.textContent='Blog';}pf.parentNode.insertBefore(c,pf.nextSibling);var e=c.cloneNode(true);e.id='mia-events-nav';e.setAttribute('href','/events/');if(e.children.length>=2){e.children[0].textContent='Events';e.children[1].textContent='Evenimente';}else{e.textContent='Events';}c.parentNode.insertBefore(e,c.nextSibling);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 `;
         const i = h.lastIndexOf("</body>");
         h = i > -1 ? h.slice(0, i) + add + h.slice(i) : h + add;
@@ -105,6 +105,41 @@ export default function (eleventyConfig) {
     const press = api.getFilteredByGlob("src/press/*.md").filter((p) => isLive(p.data));
     return cats.filter((c) => (c.key === "mia-in-the-press" && press.length)
       || posts.some((p) => p.data.category === c.key));
+  });
+
+  // ---------- Events & Experiences ----------
+  const eventLive = (d) => d.status !== "draft" && d.status !== "Draft" && new Date(d.date || 0) <= now;
+  eleventyConfig.addCollection("eventProjects", (api) =>
+    api.getFilteredByGlob("src/events/projects/*.md").filter((p) => eventLive(p.data))
+      .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999) || new Date(b.data.date) - new Date(a.data.date)));
+
+  // every photo and video of every published project, for the gallery
+  eleventyConfig.addFilter("eventMedia", (projects = []) => {
+    const out = [];
+    for (const p of projects) {
+      const d = p.data, base = { cat: d.category || "", gift: d.gift_type || "", url: p.url, ptitle: d.title_ro || d.title_en, ptitle_en: d.title_en || d.title_ro };
+      for (const v of d.videos || []) {
+        const yt = (String(v.youtube || "").match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+        if (yt || v.file) out.push({ ...base, type: "video", yt, file: v.file, poster: v.poster || "", vertical: !!v.vertical || /shorts\//.test(v.youtube || ""), title: v.title || base.ptitle });
+      }
+      if (d.cover) out.push({ ...base, type: "image", src: d.cover, alt: d.cover_alt || base.ptitle });
+      for (const g of d.gallery || []) if (g.image) out.push({ ...base, type: "image", src: g.image, alt: g.alt || base.ptitle, caption: g.caption || "" });
+    }
+    return out;
+  });
+  eleventyConfig.addFilter("byKey", (arr = [], key, val) => arr.filter((x) => (x.data ? x.data[key] : x[key]) === val));
+  eleventyConfig.addFilter("otherThan", (arr = [], url, n = 3) => arr.filter((p) => p.url !== url).slice(0, n));
+  eleventyConfig.addFilter("hasText", (cats = []) => cats.filter((c) => (c.text_ro || c.text_en || c.image)));
+  // bilingual text: <span lang=ro> + <span lang=en>; English falls back to Romanian and the reverse
+  eleventyConfig.addShortcode("t", (ro = "", en = "") => {
+    ro = ro || en; en = en || ro;
+    if (ro === en) return ro;
+    return `<span class="t-ro" lang="ro">${ro}</span><span class="t-en" lang="en">${en}</span>`;
+  });
+  eleventyConfig.addShortcode("tmd", (ro = "", en = "") => {
+    ro = ro || en; en = en || ro;
+    if (ro === en) return md.render(ro);
+    return `<div class="t-ro" lang="ro">${md.render(ro)}</div><div class="t-en" lang="en">${md.render(en)}</div>`;
   });
 
   eleventyConfig.addCollection("featured", (api) =>

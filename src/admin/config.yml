@@ -145,10 +145,140 @@ collections:
           - { label: "Publicat", value: published }
 
   # ------------------------------------------------------------------
+  - name: events
+    label: "Events: proiecte"
+    label_singular: "Proiect event"
+    description: >
+      Proiectele din pagina Events & Experiences (miashellac.com/events/). Fiecare proiect are pagina lui,
+      iar pozele și clipurile lui apar automat în MIA Experience Gallery. Apare pe site doar când Status = Publicat.
+    folder: src/events/projects
+    create: true
+    extension: md
+    slug: "{{fields.slug}}"
+    identifier_field: title_ro
+    summary: "{{title_ro}}  ·  {{category}}  ·  {{status}}"
+    sortable_fields: [order, date, title_ro, category]
+    view_groups:
+      - { label: Categorie, field: category }
+    fields:
+      - { label: "Titlu (RO)", name: title_ro, widget: string }
+      - { label: "Titlu (EN)", name: title_en, widget: string, required: false, hint: "Gol = se folosește titlul în română." }
+      - label: "URL (slug)"
+        name: slug
+        widget: string
+        hint: "miashellac.com/events/acest-text/. Doar litere mici, cifre și cratime."
+        pattern: ["^[a-z0-9]+(?:-[a-z0-9]+)*$", "Doar litere mici fără diacritice, cifre și cratime"]
+      - label: Status
+        name: status
+        widget: select
+        default: draft
+        options:
+          - { label: "Draft (nu apare pe site)", value: draft }
+          - { label: "Publicat", value: published }
+      - { label: "Data proiectului", name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ssZ" }
+      - { label: "Ordine (1 = primul)", name: order, widget: number, value_type: int, min: 1, required: false, hint: "Ordinea în galerie și în colajul de sus (dacă nu ai pus poze speciale pentru colaj)." }
+      - label: Categorie
+        name: category
+        widget: relation
+        collection: settings
+        file: eventspage
+        search_fields: ["categories.*.title"]
+        display_fields: ["categories.*.title"]
+        value_field: "categories.*.key"
+      - label: "The Gift Edit (doar pentru Corporate Gifts)"
+        name: gift_type
+        widget: select
+        required: false
+        options:
+          - { label: "Christmas Gifts", value: christmas }
+          - { label: "Easter Gifts", value: easter }
+          - { label: "Women’s Day", value: womens-day }
+          - { label: "Welcome Kits", value: welcome-kits }
+          - { label: "Custom Gifts", value: custom }
+      - { label: "Imagine principală", name: cover, widget: image, required: false }
+      - { label: "Alt text imagine principală", name: cover_alt, widget: string, required: false }
+      - { label: "Descriere scurtă (RO)", name: summary_ro, widget: text, required: false }
+      - { label: "Descriere scurtă (EN)", name: summary_en, widget: text, required: false }
+      - label: Detalii
+        name: details
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { label: Client, name: client, widget: string, required: false }
+          - { label: Locație, name: location, widget: string, required: false }
+          - { label: "Participanți", name: guests, widget: string, required: false }
+          - { label: An, name: year, widget: string, required: false }
+      - { label: "Descriere completă (RO)", name: body_ro, widget: markdown, required: false }
+      - { label: "Descriere completă (EN)", name: body_en, widget: markdown, required: false }
+      - label: "Galerie foto"
+        name: gallery
+        widget: list
+        required: false
+        summary: "{{fields.alt}}"
+        hint: "Poți încărca oricâte poze, verticale sau orizontale. Le poți reordona prin tragere."
+        fields:
+          - { label: Imagine, name: image, widget: image }
+          - { label: "Alt text", name: alt, widget: string, required: false }
+          - { label: "Text sub poză", name: caption, widget: string, required: false }
+      - label: "Video (Reels, aftermovies, prezentări)"
+        name: videos
+        widget: list
+        required: false
+        summary: "{{fields.title}}"
+        hint: "Recomandat: link YouTube (pagina rămâne rapidă). Fișier MP4 doar pentru clipuri scurte, sub 20 MB."
+        fields:
+          - { label: Titlu, name: title, widget: string, required: false }
+          - { label: "Link YouTube", name: youtube, widget: string, required: false }
+          - { label: "Sau fișier MP4", name: file, widget: file, required: false }
+          - { label: "Vertical (Reel / Short)", name: vertical, widget: boolean, default: false, required: false }
+          - { label: "Imagine de start (opțional)", name: poster, widget: image, required: false }
+
+  # ------------------------------------------------------------------
   - name: settings
     label: Setări
     editor: { preview: false }
     files:
+      - name: eventspage
+        label: "Pagina Events: categorii, colaj, Gift Edit, buget"
+        file: src/_data/events.json
+        fields:
+          - label: "Colaj de sus (poze / clipuri scurte)"
+            name: hero_media
+            widget: list
+            required: false
+            max: 5
+            hint: "Maxim 5. Gol = se folosesc imaginile principale ale primelor proiecte. Clipurile rulează fără sunet."
+            fields:
+              - { label: Imagine, name: image, widget: image, required: false }
+              - { label: "Sau clip MP4 scurt, fără sunet", name: video, widget: file, required: false }
+              - { label: "Alt text", name: alt, widget: string, required: false }
+          - label: "Categorii de servicii"
+            name: categories
+            widget: list
+            summary: "{{fields.title}}"
+            hint: "Le poți adăuga, edita, reordona sau șterge. O categorie apare pe site când are text sau imagine."
+            fields:
+              - { label: "Cod (nu-l schimba după ce ai proiecte în categorie)", name: key, widget: string, pattern: ["^[a-z0-9-]+$", "Doar litere mici, cifre și cratime"] }
+              - { label: Titlu, name: title, widget: string }
+              - { label: "Text (RO)", name: text_ro, widget: markdown, required: false }
+              - { label: "Text (EN)", name: text_en, widget: markdown, required: false }
+              - { label: Imagine, name: image, widget: image, required: false }
+              - { label: "Alt text", name: image_alt, widget: string, required: false }
+              - { label: "Video YouTube (opțional)", name: video_youtube, widget: string, required: false }
+          - label: "The Gift Edit: categorii"
+            name: gift_types
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { label: Cod, name: key, widget: string }
+              - { label: Titlu, name: title, widget: string }
+          - { label: "The Gift Edit: text (RO)", name: gift_intro_ro, widget: markdown, required: false }
+          - { label: "The Gift Edit: text (EN)", name: gift_intro_en, widget: markdown, required: false }
+          - { label: "Your Budget. Our Creativity. Every Detail.: text (RO)", name: budget_text_ro, widget: markdown, required: false }
+          - { label: "Your Budget. Our Creativity. Every Detail.: text (EN)", name: budget_text_en, widget: markdown, required: false }
+          - { label: "SEO title", name: seo_title, widget: string }
+          - { label: "Meta description", name: seo_description, widget: text }
       - name: blogpage
         label: "Pagina Blog: video"
         file: src/_data/blogpage.json

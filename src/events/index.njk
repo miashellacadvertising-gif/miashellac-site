@@ -1,0 +1,196 @@
+---
+layout: layouts/base.njk
+permalink: /events/
+bilingual: true
+bodyClass: page-events
+eleventyComputed:
+  title: "{{ events.seo_title }}"
+  metaDescription: "{{ events.seo_description }}"
+  ogImage: "{{ (events.hero_media[0].image if events.hero_media and events.hero_media.length) or (collections.eventProjects[0].data.cover if collections.eventProjects.length) or '' }}"
+  jsonld: "{{ { '@context': 'https://schema.org', '@type': 'Service', name: 'MIA | Events & Experiences', serviceType: 'Corporate events, team experiences, corporate gifts, CSR', url: site.url + '/events/', description: events.seo_description, provider: { '@type': 'Organization', name: site.name, url: site.url, logo: site.url + '/assets/mia-logo.png' } } | json }}"
+---
+{%- set projects = collections.eventProjects %}
+{%- set media = projects | eventMedia %}
+{%- set cats = events.categories %}
+{%- set filled = cats | hasText %}
+{%- set heroMedia = events.hero_media if (events.hero_media and events.hero_media.length) else [] %}
+
+{# ============ 1. HERO ============ #}
+<section class="ev-hero{% if heroMedia.length or projects.length %} ev-hero--media{% endif %}" aria-labelledby="ev-title">
+  <div class="wrap ev-hero__in">
+    <div class="ev-hero__copy">
+      <p class="eyebrow">Events &amp; Experiences</p>
+      <h1 id="ev-title" class="hero__title ev-hero__title"><span class="hero__line">MIA <em>|</em> Events &amp; Experiences</span></h1>
+      <p class="hero__sub">From vision to emotion. From scratch to impact.</p>
+      <span class="hero__rule" aria-hidden="true"></span>
+      <p class="ev-hero__lead">{% t "Nu organizăm doar evenimente. Creăm experiențe care aduc oamenii împreună.", "We don’t just organize events. We create experiences that bring people together." %}</p>
+      <a href="#request-offer" class="btn btn--burgundy">Let’s create an experience</a>
+    </div>
+    {%- if heroMedia.length %}
+    <div class="collage collage--{{ heroMedia.length if heroMedia.length < 5 else 5 }}" aria-hidden="true">
+      {%- for m in heroMedia | head(5) %}
+      <figure class="collage__item reveal">
+        {%- if m.video %}
+        <video src="{{ m.video }}" {% if m.image %}poster="{{ m.image }}"{% endif %} muted loop playsinline autoplay preload="metadata"></video>
+        {%- else %}
+        {% img m.image, (m.alt or ""), "(min-width: 1000px) 25vw, 50vw", "", loop.first %}
+        {%- endif %}
+      </figure>
+      {%- endfor %}
+    </div>
+    {%- elif projects.length %}
+    <div class="collage collage--{{ projects.length if projects.length < 5 else 5 }}" aria-hidden="true">
+      {%- for p in projects | head(5) %}{% if p.data.cover %}
+      <figure class="collage__item reveal">{% img p.data.cover, "", "(min-width: 1000px) 25vw, 50vw", "", loop.first %}</figure>
+      {%- endif %}{% endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>
+
+{# ============ 2. SERVICES ============ #}
+{%- if filled.length %}
+<section class="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">{% t "Ce creăm", "What we create" %}</p>
+      <h2 id="services-title" class="sec-title">{% t "Experiențe pentru fiecare moment", "Experiences for every moment" %}</h2>
+    </div>
+    {%- for c in filled %}
+    <article class="service reveal{% if loop.index is even %} service--flip{% endif %}" id="{{ c.key }}">
+      <div class="service__media">
+        {%- if c.video_youtube %}
+          {%- set vid = c.video_youtube | ytId %}
+          <div class="yt" data-yt="{{ vid }}"><button type="button" class="yt__play" aria-label="Play: {{ c.title }}">
+            <img src="{{ c.image or ('https://i.ytimg.com/vi/' + vid + '/maxresdefault.jpg') }}" alt="" loading="lazy" {% if not c.image %}eleventy:ignore{% endif %}>
+            <span class="yt__btn" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="currentColor"/></svg></span></button></div>
+        {%- elif c.image %}
+          {% img c.image, (c.image_alt or c.title), "(min-width: 1000px) 50vw, 100vw" %}
+        {%- else %}
+          <span class="service__ph" aria-hidden="true">{{ loop.index }}</span>
+        {%- endif %}
+      </div>
+      <div class="service__body">
+        <p class="service__n">0{{ loop.index }}</p>
+        <h3 class="service__title">{{ c.title }}</h3>
+        <div class="service__text">{% tmd c.text_ro, c.text_en %}</div>
+        {%- if media | byKey("cat", c.key) | length %}
+        <a class="link-arrow" href="#gallery" data-goto-filter="{{ c.key }}">Explore projects
+          <svg aria-hidden="true" width="18" height="10" viewBox="0 0 18 10"><path d="M0 5h16M12 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+        {%- endif %}
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{# ============ 3. GALLERY ============ #}
+{%- if media.length %}
+<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="gallery-title" class="sec-title">MIA Experience Gallery</h2>
+    </div>
+    <nav class="filters filters--center" aria-label="Categories">
+      <button type="button" class="chip" data-gfilter="all" aria-pressed="true">{% t "Toate", "All" %}</button>
+      {%- for c in cats %}{% if media | byKey("cat", c.key) | length %}
+      <button type="button" class="chip" data-gfilter="{{ c.key }}" aria-pressed="false">{{ c.title }}</button>
+      {%- endif %}{% endfor %}
+    </nav>
+    <div class="masonry" id="masonry">
+      {%- for m in media %}
+      <figure class="tile reveal" data-cat="{{ m.cat }}">
+        {%- if m.type == "video" %}
+        <button type="button" class="tile__open tile__open--video" data-lb-video="{{ m.yt or '' }}" data-lb-file="{{ m.file or '' }}" data-vertical="{{ 'true' if m.vertical else 'false' }}" aria-label="Play video: {{ m.title }}">
+          {%- if m.poster %}{% img m.poster, "", "(min-width: 1000px) 33vw, 50vw" %}{% elif m.yt %}<img src="https://i.ytimg.com/vi/{{ m.yt }}/hqdefault.jpg" alt="" loading="lazy" eleventy:ignore class="{{ 'is-vertical' if m.vertical }}">{% else %}<video src="{{ m.file }}#t=0.5" muted playsinline preload="metadata"></video>{% endif %}
+          <span class="yt__btn yt__btn--sm" aria-hidden="true"><svg width="16" height="18" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="currentColor"/></svg></span>
+        </button>
+        {%- else %}
+        <button type="button" class="tile__open" data-lb-img="{{ m.src }}" aria-label="Open photo: {{ m.alt }}">
+          {% img m.src, m.alt, "(min-width: 1000px) 33vw, (min-width: 640px) 50vw, 100vw" %}
+        </button>
+        {%- endif %}
+        <figcaption class="tile__cap"><a href="{{ m.url }}">{% t m.ptitle, m.ptitle_en %}</a></figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{# ============ 4. THE GIFT EDIT ============ #}
+{%- set gifts = media | byKey("cat", "corporate-gifts") %}
+{%- if gifts.length %}
+<section class="gift-edit" id="gift-edit" aria-labelledby="gift-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">Corporate Gifts</p>
+      <h2 id="gift-title" class="sec-title">The Gift Edit</h2>
+      {%- if events.gift_intro_ro or events.gift_intro_en %}<div class="sec-desc sec-desc--center">{% tmd events.gift_intro_ro, events.gift_intro_en %}</div>{% endif %}
+    </div>
+    <div class="filters filters--center" role="tablist" aria-label="The Gift Edit">
+      {%- for g in events.gift_types %}{% if gifts | byKey("gift", g.key) | length %}
+      <button type="button" class="chip" role="tab" data-gift="{{ g.key }}" aria-selected="false">{{ g.title }}</button>
+      {%- endif %}{% endfor %}
+    </div>
+    <div class="masonry masonry--gifts">
+      {%- for m in gifts %}{% if m.type == "image" %}
+      <figure class="tile reveal" data-gift-item="{{ m.gift or 'custom' }}">
+        <button type="button" class="tile__open" data-lb-img="{{ m.src }}" aria-label="Open photo: {{ m.alt }}">{% img m.src, m.alt, "(min-width: 1000px) 33vw, 50vw" %}</button>
+        {%- if m.caption %}<figcaption class="tile__cap">{{ m.caption }}</figcaption>{% endif %}
+      </figure>
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}
+
+{# ============ 5. BUDGET ============ #}
+{%- if events.budget_text_ro or events.budget_text_en %}
+<section class="budget" aria-labelledby="budget-title">
+  <div class="wrap wrap--narrow budget__in reveal">
+    <h2 id="budget-title" class="sec-title">Your Budget. Our Creativity. Every Detail.</h2>
+    <span class="hero__rule" aria-hidden="true"></span>
+    <div class="budget__text">{% tmd events.budget_text_ro, events.budget_text_en %}</div>
+  </div>
+</section>
+{%- endif %}
+
+{# ============ 6. CLOSING + FORM ============ #}
+<section class="ev-offer" id="request-offer" aria-labelledby="offer-title">
+  <div class="wrap ev-offer__in">
+    <div class="ev-offer__head">
+      <p class="ev-offer__kicker">Every detail matters. Every moment counts.</p>
+      <h2 id="offer-title" class="cta__title">Let’s make it memorable.</h2>
+      <p class="ev-offer__note">{% t "Spune-ne ce plănuiești și revenim cu o propunere.", "Tell us what you’re planning and we’ll come back with a proposal." %}</p>
+    </div>
+    <form class="ev-form" name="mia-events" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="mia-events">
+      <p class="sr-only"><label>Nu completa: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="ev-form__grid">
+        <label class="f"><span>{% t "Nume", "Name" %} *</span><input name="name" required autocomplete="name"></label>
+        <label class="f"><span>{% t "Companie", "Company" %} *</span><input name="company" required autocomplete="organization"></label>
+        <label class="f"><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
+        <label class="f"><span>{% t "Telefon", "Phone" %} *</span><input type="tel" name="phone" required autocomplete="tel"></label>
+        <label class="f"><span>{% t "Tip de eveniment", "Event type" %} *</span>
+          <select name="event_type" required>
+            <option value="">Alege / Choose</option>
+            {%- for c in cats %}<option>{{ c.title }}</option>{% endfor %}
+            <option value="Altceva / Other">Altceva / Other</option>
+          </select></label>
+        <label class="f"><span>{% t "Dată estimativă", "Estimated date" %}</span><input type="date" name="date"></label>
+        <label class="f"><span>{% t "Număr de participanți", "Number of guests" %}</span><input type="number" name="participants" min="1" inputmode="numeric"></label>
+        <label class="f"><span>{% t "Buget estimativ", "Estimated budget" %}</span><input name="budget" placeholder="ex. 5.000 €"></label>
+        <label class="f f--wide"><span>{% t "Descrierea proiectului", "Project description" %} *</span><textarea name="message" rows="5" required></textarea></label>
+      </div>
+      <button type="submit" class="btn btn--light">{% t "Trimite cererea", "Request an offer" %}</button>
+    </form>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Media">
+  <button type="button" class="lb__close" aria-label="Close">×</button>
+  <div class="lb__body"></div>
+</dialog>

@@ -1,0 +1,23 @@
+{
+  "hero_media": [],
+  "categories": [
+    { "key": "corporate-events", "title": "Corporate Events & Brand Launches", "text_ro": "", "text_en": "", "image": "", "image_alt": "", "video_youtube": "" },
+    { "key": "corporate-parties", "title": "Corporate Parties & Team Experiences", "text_ro": "", "text_en": "", "image": "", "image_alt": "", "video_youtube": "" },
+    { "key": "corporate-gifts", "title": "Corporate Gifts & Special Moments", "text_ro": "", "text_en": "", "image": "", "image_alt": "", "video_youtube": "" },
+    { "key": "kids-family", "title": "Kids & Family Experiences", "text_ro": "", "text_en": "", "image": "", "image_alt": "", "video_youtube": "" },
+    { "key": "csr-community", "title": "CSR & Community Impact", "text_ro": "", "text_en": "", "image": "", "image_alt": "", "video_youtube": "" }
+  ],
+  "gift_types": [
+    { "key": "christmas", "title": "Christmas Gifts" },
+    { "key": "easter", "title": "Easter Gifts" },
+    { "key": "womens-day", "title": "Women’s Day" },
+    { "key": "welcome-kits", "title": "Welcome Kits" },
+    { "key": "custom", "title": "Custom Gifts" }
+  ],
+  "gift_intro_ro": "",
+  "gift_intro_en": "",
+  "budget_text_ro": "",
+  "budget_text_en": "",
+  "seo_title": "MIA | Events & Experiences: evenimente corporate, petreceri, cadouri corporate",
+  "seo_description": "Evenimente corporate, lansări de brand, petreceri de firmă, team experiences, cadouri corporate, experiențe pentru copii și familii și proiecte CSR, create de MIA | Marketing in Action."
+}
