@@ -61,7 +61,7 @@ function copyOriginal(outDir) {
       // only change on the homepage: a BLOG link in the menu, right after PORTFOLIO.
       // (The PORTFOLIO link itself is added by the Netlify snippet, so we clone it once it exists.)
       if (!h.includes("mia-blog-nav")) {
-        const add = `<style>@media (max-width:640px){#mia-blog-nav,#mia-events-nav{display:none!important}}</style>
+        const add = `<style>@media (max-width:900px){#mia-blog-nav,#mia-events-nav{display:none!important}}</style>
 <script>(function(){var n=0;function go(){var pf=document.getElementById('mia-pf-nav');if(document.getElementById('mia-blog-nav'))return;if(!pf){if(n++<40)setTimeout(go,100);return;}var c=pf.cloneNode(true);c.id='mia-blog-nav';c.setAttribute('href','/blog/');c.removeAttribute('target');if(c.children.length>=2){c.children[0].textContent='Blog';c.children[1].textContent='Blog';}else{c.textContent='Blog';}pf.parentNode.insertBefore(c,pf.nextSibling);var e=c.cloneNode(true);e.id='mia-events-nav';e.setAttribute('href','/events/');if(e.children.length>=2){e.children[0].textContent='Events';e.children[1].textContent='Evenimente';}else{e.textContent='Events';}c.parentNode.insertBefore(e,c.nextSibling);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 `;
         const i = h.lastIndexOf("</body>");
