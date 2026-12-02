@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{ "en" if bilingual else "ro" }}">
+<html lang="{{ lang or ("en" if bilingual else "ro") }}">
 <head>
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js");{% if bilingual %}try{if(localStorage.getItem("mia-lang")==="ro")document.documentElement.classList.add("lang-ro")}catch(e){}{% endif %}</script>
@@ -7,19 +7,25 @@
 {%- set pageTitle = seoTitle or title %}
 {%- set canonical = canonicalUrl or (page.url | absUrl(site.url)) %}
 <title>{{ pageTitle }}</title>
-<meta name="description" content="{{ metaDescription | striptags | truncate(160) }}">
+{%- set exactSeo = seo and seo.verbatim %}
+<meta name="description" content="{{ metaDescription if exactSeo else (metaDescription | striptags | truncate(160)) }}">
 <link rel="canonical" href="{{ canonical }}">
+{%- for a in hreflang %}
+<link rel="alternate" hreflang="{{ a.lang }}" href="{{ a.url }}">
+{%- endfor %}
 <meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
 {%- if site.googleSiteVerification %}<meta name="google-site-verification" content="{{ site.googleSiteVerification }}">{% endif %}
 <meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:locale" content="ro_RO">
+<meta property="og:locale" content="{{ ogLocale or 'ro_RO' }}">
+{%- if ogLocaleAlt %}<meta property="og:locale:alternate" content="{{ ogLocaleAlt }}">{% endif %}
 <meta property="og:type" content="{{ ogType or 'website' }}">
-<meta property="og:title" content="{{ pageTitle }}">
-<meta property="og:description" content="{{ metaDescription | striptags | truncate(200) }}">
+<meta property="og:title" content="{{ seo.og_title if (seo and seo.og_title) else pageTitle }}">
+<meta property="og:description" content="{{ seo.og_description if (seo and seo.og_description) else (metaDescription | striptags | truncate(200)) }}">
 <meta property="og:url" content="{{ canonical }}">
 {%- if ogImage %}
 <meta property="og:image" content="{{ ogImage | absUrl(site.url) }}">
-<meta property="og:image:width" content="1200">
+{%- if not exactSeo %}<meta property="og:image:width" content="1200">{% endif %}
+{%- if seo and seo.published_time %}<meta property="article:published_time" content="{{ seo.published_time }}">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ ogImage | absUrl(site.url) }}">
 {%- else %}
@@ -37,7 +43,7 @@
 {%- endif %}
 </head>
 <body class="{{ bodyClass }}">
-<a class="skip" href="#main">Sari la conținut</a>
+<a class="skip" href="#main">{{ "Skip to content" if lang == "en" else "Sari la conținut" }}</a>
 {% include "partials/header.njk" %}
 <main id="main">
 {{ content | safe }}

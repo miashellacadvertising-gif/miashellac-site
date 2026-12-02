@@ -345,3 +345,12 @@ button.chip{cursor:pointer;font-family:var(--sans)}
 .lb__body iframe,.lb__body video{width:100%;height:100%;border:0;display:block;background:#000}
 .lb__close{position:fixed;top:14px;right:18px;width:48px;height:48px;border:0;background:transparent;color:#fff;font-size:38px;line-height:1;cursor:pointer}
 .lb__close:focus-visible{outline:2px solid #fff}
+
+/* article: portrait cover, summary box, centered figures, language switch */
+.post__cover--narrow{max-width:540px}
+.post__cover--narrow picture,.post__cover--narrow img{max-height:none;object-fit:contain;height:auto}
+.prose .lang{font-size:14px;letter-spacing:.04em;color:var(--muted)}
+.prose .tldr{background:#85CED1;color:#10393b;padding:22px 26px;margin:2em 0;font-size:17px;line-height:1.7}
+.prose .fig{text-align:center}
+.prose .fig img{display:block;margin:0 auto;height:auto}
+.prose .inline-cta h2{margin-top:0}
