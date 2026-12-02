@@ -167,7 +167,7 @@ seo:
 
 <p>A <strong>marketing budget for 2027</strong> built properly in January means customers, patients and qualified leads all year long. One postponed until March means two months out of twelve (almost 17% of the year) in which competitors take your place.</p>
 
-<div class="tldr">
+<div class="tldr bq-tldr">
   <strong>In short:</strong> companies invest 7.7% of revenue in marketing on average. Q1 takes about 20% of the annual budget and is for testing: the right call is made on cost per customer, not cost per lead. After March, money moves to where customers come cheapest, without raising the annual total.
 </div>
 

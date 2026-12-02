@@ -167,7 +167,7 @@ seo:
 
 <p>Un <strong>buget de marketing 2027</strong> construit corect din ianuarie înseamnă clienți, pacienți și lead-uri pe tot parcursul anului. Unul amânat până în martie înseamnă două luni din douăsprezece (aproape 17% din an) în care concurența ocupă locul tău.</p>
 
-<div class="tldr">
+<div class="tldr bq-tldr">
   <strong>Pe scurt:</strong> firmele investesc în medie 7,7% din venituri în marketing. Q1 primește aproximativ 20% din bugetul anual și servește la testare: decizia corectă se ia pe costul pe client, nu pe costul pe lead. După martie, bugetul se mută acolo unde clienții vin cel mai ieftin, fără să crească totalul anual.
 </div>
 
