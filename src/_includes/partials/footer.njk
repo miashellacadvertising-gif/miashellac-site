@@ -4,7 +4,7 @@
     <nav class="foot__links" aria-label="Linkuri MIA">
       <a href="{{ '/en/blog/' if lang == 'en' else '/blog/' }}">Blog &amp; Media</a>
       <a href="/events/">Events &amp; Experiences</a>
-      <a href="/portofoliu/">Portfolio</a>
+      <a href="/portofoliu/">{{ "Portofoliu" if lang == "ro" else "Portfolio" }}</a>
       <a href="mailto:{{ site.email }}">{{ site.email }}</a>
       <a href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
       <a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>

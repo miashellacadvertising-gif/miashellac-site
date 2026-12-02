@@ -14,13 +14,13 @@
     <nav class="topbar__nav" aria-label="Meniu principal">
       {%- if bilingual %}<button type="button" class="lang-toggle" id="lang-toggle" aria-label="Schimbă limba / Switch language"><span class="t-en">RO</span><span class="t-ro">EN</span></button>{% endif %}
       {%- if hreflang %}{{ langSwitch("lang-switch--bar hide-sm") }}{% endif %}
-      <a href="/#packages" class="hide-sm">Packages</a>
-      <a href="/portofoliu/" class="hide-md">Portfolio</a>
+      <a href="/#packages" class="hide-sm">{{ "Pachete" if lang == "ro" else "Packages" }}</a>
+      <a href="/portofoliu/" class="hide-md">{{ "Portofoliu" if lang == "ro" else "Portfolio" }}</a>
       <a href="{{ '/en/blog/' if lang == 'en' else '/blog/' }}" {% if page.url and (page.url.startsWith('/blog/') or page.url.startsWith('/en/blog/')) %}aria-current="page"{% endif %}>Blog</a>
-      <a href="/events/" {% if page.url and page.url.startsWith('/events/') %}aria-current="page"{% endif %}>Events</a>
+      <a href="/events/" {% if page.url and page.url.startsWith('/events/') %}aria-current="page"{% endif %}>{{ "Evenimente" if lang == "ro" else "Events" }}</a>
       <a href="{{ site.linkedin }}" class="hide-sm" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="{{ site.instagram }}" class="hide-sm" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href="{{ site.contactUrl }}" class="btn btn--dark btn--sm">Let’s talk</a>
+      <a href="{{ site.contactUrl }}" class="btn btn--dark btn--sm">{{ "Hai să vorbim" if lang == "ro" else "Let’s talk" }}</a>
     </nav>
   </div>
 </header>

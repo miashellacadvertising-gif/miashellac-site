@@ -8,12 +8,12 @@ category: trends-ideas
 featured: false
 author: "MIA | Marketing in Action"
 cover: /assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp
-cover_alt: "Eșantion Pantone 14-4812 TCX Aqua Splash, culoarea anului 2027, pe fundal burgundy MIA"
+cover_alt: "Eșantion Pantone 14-4812 TCX Aqua Splash cu logo MIA pe fundal burgund: Nu e doar un cod. E o decizie de brand. Culoarea anului 2027"
 cover_narrow: true
 excerpt: "Aqua Splash (PANTONE 14-4812) este culoarea Pantone a anului 2027. Vezi ce transmite, cum o folosești în branding și cum decizi dacă intră în paleta ta."
 lang: ro
 ogLocale: ro_RO
-ogLocaleAlt: en_US
+ogLocaleAlt: en_GB
 hreflang:
   - { lang: ro, url: https://miashellac.com/blog/culoarea-pantone-2027-aqua-splash-branding/ }
   - { lang: en, url: https://miashellac.com/en/blog/pantone-color-of-the-year-2027-aqua-splash-branding/ }
@@ -37,6 +37,9 @@ seo:
   og_description: "Ce înseamnă Aqua Splash pentru brandul tău și cum o folosești fără să îți pierzi identitatea."
   published_time: "2026-12-02T09:00:00+02:00"
   modified_time: "2026-12-02T13:00:00+02:00"
+  og_image_width: 1080
+  og_image_height: 1350
+  og_image_alt: "Eșantion Pantone 14-4812 TCX Aqua Splash cu logo MIA pe fundal burgund: Nu e doar un cod. E o decizie de brand. Culoarea anului 2027"
   schema: |
     {
       "@context": "https://schema.org",
@@ -76,11 +79,19 @@ seo:
             }
           },
           "articleSection": "Trends & Ideas",
-          "keywords": "culoarea Pantone 2027, Aqua Splash, PANTONE 14-4812, culoarea anului 2027, cod culoare brand, brand book, paletă de culori, HEX RGB CMYK, branding",
-          "wordCount": 2690,
+          "keywords": "culoarea Pantone 2027, culoarea anului 2027, Aqua Splash, PANTONE 14-4812, Pantone 2027 România, cod culoare brand, brand book, paletă de culori brand, HEX RGB CMYK, branding, marketing",
+          "wordCount": 2785,
           "about": {
             "@type": "Thing",
             "name": "Pantone Color of the Year 2027"
+          },
+          "audience": {
+            "@type": "BusinessAudience",
+            "audienceType": "business owners and marketing teams",
+            "geographicArea": {
+              "@type": "Country",
+              "name": "Romania"
+            }
           },
           "isPartOf": {
             "@type": "Blog",
@@ -240,18 +251,19 @@ seo:
 
 <h2 id="cum-se-citeste-codul">Cum se citește codul PANTONE 14-4812 TCX?</h2>
 <p>Mulți folosesc codul fără să știe ce înseamnă. Cele două cifre de la început indică luminozitatea (de la 11, foarte deschis, la 19, foarte închis). Următoarele două indică familia de nuanță, iar ultimele două poziția exactă în familie. „TCX” este biblioteca Cotton din sistemul Fashion, Home + Interiors.</p>
-<figure class="fig">
-  <img src="/assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="Infografic: cum se citește codul Pantone 14-4812 – luminozitate 14, familia de nuanță 48, poziția 12">
+
+<p>Același număr poate apărea cu sufixe diferite. <strong>TCX</strong> este versiunea pe bumbac, folosită în textile, obiecte promoționale și design interior. <strong>TPG</strong> este versiunea pe hârtie din același sistem, utilă pentru mostre și prezentări. Pentru tipar grafic (flyere, cărți de vizită, etichete), tipografiile lucrează de obicei cu sistemul Pantone Matching System (C pentru hârtie cretată, U pentru necretată), iar corespondentul cel mai apropiat se alege cu mostra fizică în față.</p>
+<p>Aceeași familie are mai multe trepte de luminozitate, iar alegerea lor schimbă tonul brandului: mai deschis înseamnă aerisit și calm, mai închis înseamnă mai ferm și mai premium.</p>
+<div class="fig-row">
+<figure>
+  <img src="/assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp" width="1080" height="1350" loading="lazy" alt="Infografic: cum se citește codul Pantone 14-4812, luminozitate 14, familia de nuanță 48, poziția 12">
   <figcaption>Cum se citește un cod Pantone: luminozitate, familie, poziție.</figcaption>
 </figure>
-<p>Același număr poate apărea cu sufixe diferite. <strong>TCX</strong> este versiunea pe bumbac, folosită în textile, merch și design interior. <strong>TPG</strong> este versiunea pe hârtie din același sistem, utilă pentru mostre și prezentări. Pentru tipar grafic (flyere, cărți de vizită, etichete), tipografiile lucrează de obicei cu sistemul Pantone Matching System (C pentru hârtie cretată, U pentru necretată), iar corespondentul cel mai apropiat se alege cu mostra fizică în față.</p>
-<p>Aceeași familie are mai multe trepte de luminozitate, iar alegerea lor schimbă tonul brandului: mai deschis înseamnă aerisit și calm, mai închis înseamnă mai ferm și mai premium.</p>
-<figure class="fig">
-  <img src="/assets/blog/aqua-splash-luminozitati-11-16.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="Șase trepte de luminozitate din aceeași familie aqua, de la 11 la 16, cu Aqua Splash 14-4812 evidențiat">
-  <figcaption>Ilustrativ, nu valori oficiale Pantone.</figcaption>
+<figure>
+  <img src="/assets/blog/aqua-splash-luminozitati-11-16.webp" width="1080" height="1350" loading="lazy" alt="Șase trepte de luminozitate din aceeași familie aqua, de la 11 la 16, cu Aqua Splash 14-4812 evidențiat">
+  <figcaption>Aceeași familie, șase luminozități. Ilustrativ, nu valori oficiale Pantone.</figcaption>
 </figure>
+</div>
 
 <h2 id="coduri-de-culoare">Pantone, HEX, RGB, CMYK: un singur aqua, patru limbaje</h2>
 <p>În brand book, același aqua are patru limbaje: Pantone pentru textile și design, HEX și RGB pentru ecran, iar CMYK se calibrează la tipar cu furnizorul. Valorile de ecran sunt orientative, pentru că Pantone precizează că afișajele sunt simulări.</p>
@@ -259,15 +271,15 @@ seo:
   <caption>Codurile de culoare Aqua Splash, pe canale</caption>
   <thead><tr><th>Cod</th><th>Unde îl folosești</th><th>Cine are nevoie de el</th><th>Aqua Splash</th></tr></thead>
   <tbody>
-    <tr><td>Pantone TCX / TPG</td><td>textile, uniforme, merch, interior</td><td>designer, producător</td><td>14-4812</td></tr>
-    <tr><td>HEX</td><td>site, social media, aplicații</td><td>web designer, social media</td><td>≈ #85CED1</td></tr>
-    <tr><td>RGB</td><td>video, prezentări, ecrane</td><td>video editor, prezentări</td><td>≈ 133 · 206 · 209</td></tr>
-    <tr><td>CMYK</td><td>flyere, ambalaje, etichete</td><td>tipografie</td><td>se stabilește la proof</td></tr>
+    <tr><td>Pantone TCX / TPG</td><td>textile, uniforme, obiecte promoționale, interior</td><td>designer, producător</td><td>14-4812</td></tr>
+    <tr><td>HEX</td><td>site, social media, aplicații</td><td>designer web, echipa de social media</td><td>≈ #85CED1</td></tr>
+    <tr><td>RGB</td><td>video, prezentări, ecrane</td><td>editor video, prezentări</td><td>≈ 133 · 206 · 209</td></tr>
+    <tr><td>CMYK</td><td>flyere, ambalaje, etichete</td><td>tipografie</td><td>se stabilește la proba de tipar</td></tr>
   </tbody>
 </table></div>
 <p>De ce „≈”? Convertoarele de pe internet nu dau toate același rezultat: unele indică #85CED1 pentru varianta TCX, altele #85D0D1 pentru TPG. Diferența pare mică, dar dacă site-ul folosește o valoare, Instagramul alta și ambalajul o a treia, brandul începe să „tremure”. Soluția e simplă: alegi o singură valoare pentru fiecare canal, o verifici pe mostra fizică și o fixezi în brand book.</p>
-<figure class="fig">
-  <img src="/assets/blog/pagina-brand-book-pantone-hex-rgb-cmyk.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
+<figure class="fig fig--single">
+  <img src="/assets/blog/pagina-brand-book-pantone-hex-rgb-cmyk.webp" width="1080" height="1350" loading="lazy"
        alt="Pagină de brand book cu Aqua Splash: Pantone 14-4812 TCX, HEX, RGB și CMYK pentru fiecare tip de suport">
   <figcaption>Pagina de culoare din brand book: un aqua, patru coduri.</figcaption>
 </figure>
@@ -283,6 +295,7 @@ seo:
   <li><strong>Finisajul:</strong> mat, lucios sau sidefat. Aceeași nuanță arată diferit pe fiecare.</li>
   <li><strong>Exemple pe suport:</strong> site, postare, ambalaj, semnalistică.</li>
 </ul>
+<aside class="mini-cta"><p>Nu ai încă un brand book sau paginile de culoare sunt incomplete? Le construim împreună, cu coduri și reguli clare.</p><a href="/#request">Cere o evaluare gratuită <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="ce-transmite">Ce transmite Aqua Splash în identitatea vizuală a unui brand?</h2>
 <p>Imaginează-ți două obiecte în aceeași nuanță. Primul este un flacon mat, cu litere mici, bleumarin, pe raftul unui spa: aproape că auzi muzica în surdină. Al doilea este meniul lucios al unei terase, cu litere mari roșii și o fotografie cu un grepfrut tăiat: ai și comanda în minte.</p>
@@ -305,7 +318,7 @@ seo:
     <tr><td><span class="sw" style="background:#1F2A44"></span>Bleumarin #1F2A44</td><td>7,98:1</td><td>Excelent (AAA)</td></tr>
   </tbody>
 </table></div>
-<p>Pe scurt: pe Aqua Splash scrii cu o culoare închisă. Dacă vrei text alb, pune-l pe fundalul închis al brandului și folosește Aqua Splash pentru detalii (o linie, un buton secundar cu text închis, o etichetă). Contează și pentru SEO: un site lizibil ține oamenii mai mult pe pagină.</p>
+<p>Pe scurt: pe Aqua Splash scrii cu o culoare închisă. Dacă vrei text alb, pune-l pe fundalul închis al brandului și folosește Aqua Splash pentru detalii (o linie, un buton secundar cu text închis, o etichetă). Contează și pentru Google: un site lizibil ține oamenii mai mult pe pagină.</p>
 
 <h2 id="combinatii-de-culori">Cu ce culori combini Aqua Splash</h2>
 <p>Aqua Splash este o culoare rece, deci se aprinde lângă nuanțe calde și se liniștește lângă alte nuanțe reci sau neutre. Iată combinațiile cu care lucrăm cel mai des:</p>
@@ -313,14 +326,15 @@ seo:
   <caption>Combinații de culori cu Aqua Splash</caption>
   <thead><tr><th>Combinație</th><th>Efect</th><th>Potrivită pentru</th></tr></thead>
   <tbody>
-    <tr><td><span class="sw" style="background:#890517"></span>Aqua Splash + burgund</td><td>energic, premium, sezonier</td><td>beauty, bijuterii, campanii de Crăciun</td></tr>
-    <tr><td><span class="sw" style="background:#F27B6B"></span>Aqua Splash + coral</td><td>vesel, de vară</td><td>HoReCa, turism, ediții de vară</td></tr>
+    <tr><td><span class="sw" style="background:#890517"></span>Aqua Splash + burgund</td><td>energic, premium, sezonier</td><td>frumusețe, bijuterii, campanii de Crăciun</td></tr>
+    <tr><td><span class="sw" style="background:#F27B6B"></span>Aqua Splash + coral</td><td>vesel, de vară</td><td>restaurante, turism, ediții de vară</td></tr>
     <tr><td><span class="sw" style="background:#1F2A44"></span>Aqua Splash + bleumarin</td><td>calm, de încredere</td><td>clinici, consultanță, servicii B2B</td></tr>
     <tr><td><span class="sw" style="background:#8A7F76"></span>Aqua Splash + gri cald</td><td>sofisticat, discret</td><td>arhitectură, design interior, imobiliare</td></tr>
-    <tr><td><span class="sw" style="background:#FBF5EC"></span>Aqua Splash + alb cald</td><td>aerisit, curat</td><td>wellness, spa, skincare</td></tr>
+    <tr><td><span class="sw" style="background:#FBF5EC"></span>Aqua Splash + alb cald</td><td>aerisit, curat</td><td>wellness, spa, îngrijirea pielii</td></tr>
   </tbody>
 </table></div>
 <p><strong>Regula 60-30-10</strong> te ajută să păstrezi echilibrul: 60% culoarea de bază (de obicei un neutru), 30% culoarea principală a brandului, 10% accentul. La MIA ar arăta așa: 60% alb cald, 30% burgund, 10% Aqua Splash. Accentul rămâne accent doar dacă e rar.</p>
+<aside class="mini-cta"><p>Vrei să vezi cum ar arăta paleta ta cu Aqua Splash? Îți pregătim trei variante testate pe materialele tale.</p><a href="/#request">Hai să vorbim <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="strategii-de-marketing">Strategii de marketing cu Aqua Splash</h2>
 <p>O culoare de trend aduce atenție gratuită: oamenii caută, distribuie și comentează. Întrebarea este cum transformi acea atenție în recunoaștere pentru brandul tău, nu pentru Pantone.</p>
@@ -328,48 +342,49 @@ seo:
   <li><strong>Ediție limitată sau colecție capsulă.</strong> Un produs, o gamă sau un ambalaj Aqua Splash, disponibil o perioadă scurtă. Urgența face restul.</li>
   <li><strong>Conținut educativ, nu doar estetic.</strong> Un carusel „cum se citește codul” sau „ce culori se potrivesc” e salvat și trimis mai departe mult mai des decât o simplă poză cu nuanța.</li>
   <li><strong>Reacție rapidă.</strong> Atenția e cea mai mare în zilele de după anunț. Un brand care are deja șabloanele pregătite publică primul.</li>
-  <li><strong>Accent pe site.</strong> O secțiune cu fundal Aqua Splash și text închis, un badge „Nou”, o bandă în newsletter. Schimbi atmosfera fără să refaci site-ul.</li>
-  <li><strong>Ambalaj și unboxing.</strong> Hârtia, panglica, autocolantul sau cartea de mulțumire sunt cele mai ieftine locuri în care o culoare devine memorabilă.</li>
+  <li><strong>Accent pe site.</strong> O secțiune cu fundal Aqua Splash și text închis, o etichetă „Nou”, o bandă în newsletter. Schimbi atmosfera fără să refaci site-ul.</li>
+  <li><strong>Ambalaj și despachetare.</strong> Hârtia, panglica, autocolantul sau cartea de mulțumire sunt cele mai ieftine locuri în care o culoare devine memorabilă.</li>
   <li><strong>Cadouri corporate.</strong> Un set în culorile anului arată atent și actual. Vezi ce putem face în <a href="/events/">MIA | Events &amp; Experiences</a>.</li>
 </ol>
-<h3>Trei scenarii pe industrii</h3>
-<p><strong>1. Beauty: o gamă de hidratare.</strong> Păstrezi forma flaconului și poziția logo-ului, apoi folosești nuanța pe capac și pe etichetă. Reiei același accent în pagina de produs. Clienta care a văzut crema într-un reel are acum un detaliu concret după care o poate căuta la raft.</p>
-<p><strong>2. Hospitality: un reper acolo unde oaspeții au nevoie de el.</strong> Un card Aqua Splash poate reuni programul piscinei, accesul la spa și numărul de rezervări. Dacă aceeași culoare apare pe indicatorul de la lift, alegerea estetică ajută și la orientare.</p>
+<h3>Trei scenarii pe domenii</h3>
+<p><strong>1. Frumusețe: o gamă de hidratare.</strong> Păstrezi forma flaconului și poziția logo-ului, apoi folosești nuanța pe capac și pe etichetă. Reiei același accent în pagina de produs. Clienta care a văzut crema într-un clip pe Instagram are acum un detaliu concret după care o poate căuta la raft.</p>
+<p><strong>2. Hoteluri: un reper acolo unde oaspeții au nevoie de el.</strong> Un card Aqua Splash poate reuni programul piscinei, accesul la spa și numărul de rezervări. Dacă aceeași culoare apare pe indicatorul de la lift, alegerea estetică ajută și la orientare.</p>
 <p><strong>3. Restaurante și cafenele: ediție de vară.</strong> O copertă de meniu Aqua Splash, numele restaurantului în culoarea lui obișnuită și un singur detaliu pe suporturile de pahare. Când cineva fotografiază băutura, o parte din identitatea campaniei intră firesc în cadru.</p>
+<aside class="mini-cta"><p>Pregătești o campanie, o colecție sau o lansare în 2027? Construim strategia, conținutul și reclamele în jurul ei.</p><a href="/portofoliu/">Vezi portofoliul MIA <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="aqua-splash-de-craciun">Aqua Splash de Crăciun: cum ieși din marea de roșu</h2>
 <p>În decembrie, aproape toate brandurile vorbesc aceeași limbă vizuală: roșu, verde, auriu. Tocmai de aceea, un turcoaz legat cu panglică de catifea burgund se vede din prima. Contrastul dintre o culoare rece și una caldă e puternic, iar burgundul păstrează atmosfera de sărbătoare.</p>
-<figure class="fig fig--wide">
-  <img src="/assets/blog/craciun-branduri-in-rosu-aqua-splash.webp" width="1080" height="1250" loading="lazy" style="max-width:560px"
-       alt="Fundă de catifea burgund pe o cutie turcoaz: dacă toate brandurile se îmbracă în roșu de Crăciun, pe al tău cum îl recunosc?">
-  <figcaption>Dacă toate brandurile se îmbracă în roșu, ce te face pe tine recognoscibil?</figcaption>
-</figure>
+
 <p>Un test simplu pentru campania de sărbători: pune ambalajul tău lângă al concurenților și acoperă logo-urile. Dacă al tău nu se mai distinge, problema nu e decorul, e lipsa unui detaliu propriu. Uneori, acel detaliu e o singură culoare folosită consecvent.</p>
-<figure class="fig fig--wide">
-  <img src="/assets/blog/craciun-brand-recunoscut-fara-logo.webp" width="1080" height="1350" loading="lazy" style="max-width:560px"
-       alt="Un cadou turcoaz cu fundă burgund printre cadouri roșii: de Crăciun, ți-ar recunoaște clienții brandul fără logo?">
-  <figcaption>Testul „fără logo”: ce detaliu te face recognoscibil printre cadourile roșii?</figcaption>
+<div class="fig-row fig-row--3">
+<figure>
+  <img src="/assets/blog/craciun-branduri-in-rosu-aqua-splash.webp" width="1080" height="1250" loading="lazy" alt="Fundă de catifea burgund pe o cutie turcoaz: dacă toate brandurile se îmbracă în roșu de Crăciun, pe al tău cum îl recunosc?">
 </figure>
+<figure>
+  <img src="/assets/blog/craciun-brand-recunoscut-fara-logo.webp" width="1080" height="1350" loading="lazy" alt="Cadou turcoaz cu fundă burgund printre cadouri roșii: de Crăciun, ți-ar recunoaște clienții brandul fără logo?">
+</figure>
+<figure>
+  <img src="/assets/blog/ambalaj-cadou-turcoaz-burgund-brand.webp" width="1080" height="1250" loading="lazy" alt="Mâini care împachetează un cadou în hârtie turcoaz cu fundă de catifea burgund: ce detaliu ar recunoaște clienții înainte să citească eticheta?">
+</figure>
+</div>
 <ul class="checklist">
   <li><strong>Ambalaj de cadou:</strong> hârtie Aqua Splash, panglică în culoarea brandului, un bilețel scris de mână.</li>
   <li><strong>Vitrină sau stand:</strong> un singur element turcoaz printre decorațiunile clasice atrage privirea.</li>
   <li><strong>Social media:</strong> o serie de postări cu aceeași paletă, ca oamenii să recunoască stilul înainte să citească numele.</li>
   <li><strong>Cadouri pentru clienți și parteneri:</strong> aceeași cutie, același detaliu, de la an la an. Așa se construiește o tradiție de brand.</li>
 </ul>
-<figure class="fig fig--wide">
-  <img src="/assets/blog/ambalaj-cadou-turcoaz-burgund-brand.webp" width="1080" height="1250" loading="lazy" style="max-width:560px"
-       alt="Mâini care împachetează un cadou în hârtie turcoaz cu fundă de catifea burgund: ce detaliu ar recunoaște clienții înainte să citească eticheta?">
-  <figcaption>Imaginează-ți același cadou în ambalajul brandului tău.</figcaption>
-</figure>
+<aside class="mini-cta"><p>Cauți cadouri corporate de Crăciun pentru clienți sau echipă, în culorile brandului tău? Le gândim și le livrăm noi.</p><a href="/events/">Vezi MIA Events &amp; Experiences <span aria-hidden="true">→</span></a></aside>
+
 
 <h2 id="brief-de-culoare">De ce „vreau un aqua frumos” nu e un brief?</h2>
 <p>Când clientul cere „un aqua frumos”, există zeci de variante posibile, de la turcoaz rece la mentă. Un cod Pantone închide discuția, pentru că toți cei implicați (designer, tipografie, furnizor de ambalaje) vorbesc despre aceeași nuanță.</p>
-<figure class="fig">
-  <img src="/assets/blog/de-ce-conteaza-codul-pantone-in-branding.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
+<figure class="fig fig--single">
+  <img src="/assets/blog/de-ce-conteaza-codul-pantone-in-branding.webp" width="1080" height="1350" loading="lazy"
        alt="Trei variante de aqua lângă codul Pantone 14-4812 care închide discuția despre culoarea brandului">
   <figcaption>Trei „aqua frumoase”, un singur cod.</figcaption>
 </figure>
 <p>Un brief de culoare bun conține cinci lucruri: <strong>codul</strong> (Pantone plus valorile de ecran), <strong>rolul</strong> culorii (accent, fundal, text), <strong>suportul</strong> (hârtie, textil, ecran), <strong>finisajul</strong> (mat sau lucios) și o <strong>mostră fizică</strong> de referință. Cu ele, prima probă iese aproape de ce ți-ai imaginat.</p>
+<aside class="mini-cta"><p>Vrei un brief de culoare complet pentru designer și tipografie? Ți-l pregătim noi, gata de trimis.</p><a href="mailto:contact@miashellac.com">Scrie-ne <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="loc-permanent-in-paleta">Cum alegi dacă Aqua Splash merită un loc permanent în paleta ta?</h2>
 <p>Înainte să modifici brand book-ul, fă un exercițiu simplu. Alege trei materiale pe care le folosești deja, de exemplu pagina principală a site-ului, o postare și un ambalaj. Introdu Aqua Splash în fiecare, apoi privește-le la dimensiunea la care le vede clientul.</p>
@@ -398,16 +413,19 @@ seo:
 
 <h2 id="procesul-mia">Procesul nostru de alegere a culorii brandului</h2>
 <p>La MIA nu alegem culoarea singuri și nu pornim de la trend. Procesul are patru pași, făcuți împreună cu clientul: ascultăm povestea și publicul, explorăm trei direcții de culoare, le testăm în context (logo, site, social, ambalaj) și fixăm alegerea în brand book, cu cod și reguli de folosire.</p>
-<figure class="fig">
-  <img src="/assets/blog/cum-alegem-culoarea-brandului-4-pasi.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="Cei patru pași MIA pentru alegerea culorii unui brand: ascultăm, explorăm, testăm, fixăm">
-</figure>
+
 <p>Noi, de exemplu, am ales burgundul: HEX #890517, RGB 137 · 5 · 23. Îi știm codul. Tu îl știi pe al tău?</p>
-<figure class="fig">
-  <img src="/assets/blog/mia-burgundy-culoarea-brandului.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="Birou MIA cu masă de marmură și scaune burgundy, alături de codul culorii brandului MIA">
+<div class="fig-row">
+<figure>
+  <img src="/assets/blog/cum-alegem-culoarea-brandului-4-pasi.webp" width="1080" height="1350" loading="lazy" alt="Cei patru pași MIA pentru alegerea culorii unui brand: ascultăm, explorăm, testăm, fixăm">
+  <figcaption>Procesul MIA, în patru pași.</figcaption>
+</figure>
+<figure>
+  <img src="/assets/blog/mia-burgundy-culoarea-brandului.webp" width="1080" height="1350" loading="lazy" alt="Birou MIA cu masă de marmură și scaune burgundy, alături de codul culorii brandului MIA: HEX #890517, RGB 137 · 5 · 23">
   <figcaption>Burgundul MIA, de la logo până la scaunele din birou.</figcaption>
 </figure>
+</div>
+
 
 <h2 id="intrebari-frecvente">Întrebări frecvente despre Aqua Splash</h2>
 <div class="faq">

@@ -7,36 +7,39 @@ date: 2026-12-02T09:00:00+02:00
 category: trends-ideas
 featured: false
 author: "MIA | Marketing in Action"
-cover: /assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp
-cover_alt: "Pantone 14-4812 TCX Aqua Splash swatch, Color of the Year 2027, on a burgundy MIA background"
+cover: /assets/blog/pantone-color-of-the-year-2027-aqua-splash-14-4812.webp
+cover_alt: "Pantone 14-4812 TCX Aqua Splash swatch with the MIA logo on burgundy: It's not just a code. It's a brand decision. Color of the Year 2027"
 cover_narrow: true
 excerpt: "Aqua Splash (PANTONE 14-4812) is the Pantone Color of the Year 2027. Color codes, brand book tips, palettes and marketing ideas for your brand."
 lang: en
-ogLocale: en_US
+ogLocale: en_GB
 ogLocaleAlt: ro_RO
 hreflang:
   - { lang: ro, url: https://miashellac.com/blog/culoarea-pantone-2027-aqua-splash-branding/ }
   - { lang: en, url: https://miashellac.com/en/blog/pantone-color-of-the-year-2027-aqua-splash-branding/ }
   - { lang: x-default, url: https://miashellac.com/blog/culoarea-pantone-2027-aqua-splash-branding/ }
 sitemap_images:
-  - /assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp
-  - /assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp
-  - /assets/blog/aqua-splash-luminozitati-11-16.webp
-  - /assets/blog/pagina-brand-book-pantone-hex-rgb-cmyk.webp
-  - /assets/blog/craciun-branduri-in-rosu-aqua-splash.webp
-  - /assets/blog/craciun-brand-recunoscut-fara-logo.webp
-  - /assets/blog/ambalaj-cadou-turcoaz-burgund-brand.webp
-  - /assets/blog/de-ce-conteaza-codul-pantone-in-branding.webp
-  - /assets/blog/cum-alegem-culoarea-brandului-4-pasi.webp
-  - /assets/blog/mia-burgundy-culoarea-brandului.webp
+  - /assets/blog/pantone-color-of-the-year-2027-aqua-splash-14-4812.webp
+  - /assets/blog/how-to-read-a-pantone-code-14-4812.webp
+  - /assets/blog/aqua-splash-lightness-levels-11-16.webp
+  - /assets/blog/brand-book-color-page-pantone-hex-rgb-cmyk.webp
+  - /assets/blog/christmas-brands-in-red-aqua-splash.webp
+  - /assets/blog/christmas-brand-recognized-without-logo.webp
+  - /assets/blog/turquoise-burgundy-gift-wrapping-brand.webp
+  - /assets/blog/why-the-pantone-code-matters-in-branding.webp
+  - /assets/blog/choosing-a-brand-color-4-steps.webp
+  - /assets/blog/mia-burgundy-brand-color.webp
 seo:
   verbatim: true
   seo_title: "Pantone Color of the Year 2027: Aqua Splash in Branding | MIA"
-  meta_description: "Aqua Splash (PANTONE 14-4812) is the Pantone Color of the Year 2027. Color codes, brand book tips, palettes and marketing ideas for your brand."
+  meta_description: "Aqua Splash (PANTONE 14-4812) is Pantone's Color of the Year 2027. HEX, RGB and CMYK codes, brand book tips, palettes and marketing ideas for brands."
   og_title: "Pantone Color of the Year 2027: Aqua Splash in Branding"
   og_description: "What Aqua Splash means for your brand, and how to use it without losing your identity."
   published_time: "2026-12-02T09:00:00+02:00"
   modified_time: "2026-12-02T13:00:00+02:00"
+  og_image_width: 1080
+  og_image_height: 1350
+  og_image_alt: "Pantone 14-4812 TCX Aqua Splash swatch with the MIA logo on burgundy: It's not just a code. It's a brand decision. Color of the Year 2027"
   schema: |
     {
       "@context": "https://schema.org",
@@ -49,16 +52,16 @@ seo:
           "datePublished": "2026-12-02T09:00:00+02:00",
           "dateModified": "2026-12-02T13:00:00+02:00",
           "image": [
-            "https://miashellac.com/assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp",
-            "https://miashellac.com/assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp",
-            "https://miashellac.com/assets/blog/aqua-splash-luminozitati-11-16.webp",
-            "https://miashellac.com/assets/blog/pagina-brand-book-pantone-hex-rgb-cmyk.webp",
-            "https://miashellac.com/assets/blog/craciun-branduri-in-rosu-aqua-splash.webp",
-            "https://miashellac.com/assets/blog/craciun-brand-recunoscut-fara-logo.webp",
-            "https://miashellac.com/assets/blog/ambalaj-cadou-turcoaz-burgund-brand.webp",
-            "https://miashellac.com/assets/blog/de-ce-conteaza-codul-pantone-in-branding.webp",
-            "https://miashellac.com/assets/blog/cum-alegem-culoarea-brandului-4-pasi.webp",
-            "https://miashellac.com/assets/blog/mia-burgundy-culoarea-brandului.webp"
+            "https://miashellac.com/assets/blog/pantone-color-of-the-year-2027-aqua-splash-14-4812.webp",
+            "https://miashellac.com/assets/blog/how-to-read-a-pantone-code-14-4812.webp",
+            "https://miashellac.com/assets/blog/aqua-splash-lightness-levels-11-16.webp",
+            "https://miashellac.com/assets/blog/brand-book-color-page-pantone-hex-rgb-cmyk.webp",
+            "https://miashellac.com/assets/blog/christmas-brands-in-red-aqua-splash.webp",
+            "https://miashellac.com/assets/blog/christmas-brand-recognized-without-logo.webp",
+            "https://miashellac.com/assets/blog/turquoise-burgundy-gift-wrapping-brand.webp",
+            "https://miashellac.com/assets/blog/why-the-pantone-code-matters-in-branding.webp",
+            "https://miashellac.com/assets/blog/choosing-a-brand-color-4-steps.webp",
+            "https://miashellac.com/assets/blog/mia-burgundy-brand-color.webp"
           ],
           "mainEntityOfPage": "https://miashellac.com/en/blog/pantone-color-of-the-year-2027-aqua-splash-branding/",
           "author": {
@@ -76,11 +79,19 @@ seo:
             }
           },
           "articleSection": "Trends & Ideas",
-          "keywords": "Pantone Color of the Year 2027, Aqua Splash, PANTONE 14-4812, Aqua Splash HEX, brand color palette, brand book, HEX RGB CMYK, branding",
-          "wordCount": 2748,
+          "keywords": "Pantone Color of the Year 2027, Pantone Colour of the Year 2027, Aqua Splash, PANTONE 14-4812, Aqua Splash HEX code, brand colour palette, brand book, HEX RGB CMYK, branding Europe",
+          "wordCount": 2851,
           "about": {
             "@type": "Thing",
             "name": "Pantone Color of the Year 2027"
+          },
+          "audience": {
+            "@type": "BusinessAudience",
+            "audienceType": "business owners and marketing teams",
+            "geographicArea": {
+              "@type": "Place",
+              "name": "Europe"
+            }
           },
           "isPartOf": {
             "@type": "Blog",
@@ -184,7 +195,7 @@ seo:
 ---
 <p class="lead">On December 1, 2026, Pantone announced the <strong>Pantone Color of the Year 2027: PANTONE 14-4812 Aqua Splash</strong>, a water-inspired blue-green. Pantone positions it as the meeting point of technology, nature and emotional well-being. For a business owner, the news raises a practical question: if your brand and your competitors all pick the same shade, what makes a customer recognize you?</p>
 
-<p>This guide covers everything that matters for a brand: how to read the code, what Aqua Splash looks like in HEX, RGB and CMYK, what goes into your brand book, which text colors stay readable on it, which colors it pairs with, and how to turn it into campaigns, Christmas included.</p>
+<p>This guide is written for brands across Europe and covers everything that matters: how to read the code, what Aqua Splash looks like in HEX, RGB and CMYK, what goes into your brand book, which text colors stay readable on it, which colors it pairs with, and how to turn it into campaigns, Christmas included.</p>
 
 <div class="tldr">
   <strong>In short:</strong> Aqua Splash (14-4812 TCX) is a trend color, not an obligation. Use it where customers need a visual anchor: packaging, a collection, a menu or signage. Decide after testing it on your real materials, not because everyone else is using it.
@@ -223,7 +234,7 @@ seo:
 </nav>
 
 <h2 id="what-is-aqua-splash">What is Aqua Splash, and why did Pantone choose it for 2027?</h2>
-<p>Aqua Splash sits on the border between blue and green. Pantone says it shifts its mood depending on the light and the colors around it, and links it to freshness, fluidity and adaptability. Pantone Color Institute describes it as a bridge between technology, nature and emotional well-being.</p>
+<p>Aqua Splash (in British English, the Pantone Colour of the Year 2027) sits on the border between blue and green. Pantone says it shifts its mood depending on the light and the colors around it, and links it to freshness, fluidity and adaptability. Pantone Color Institute describes it as a bridge between technology, nature and emotional well-being.</p>
 <p>Context matters. The last two picks were Mocha Mousse (2025) and Cloud Dancer (2026), both calm and neutral. Aqua Splash moves toward something brighter and livelier. Press coverage also notes it is the fourth turquoise-adjacent shade Pantone has chosen, after those of 2003, 2005 and 2010.</p>
 <div class="table-wrap"><table>
   <caption>Aqua shades chosen as Pantone Color of the Year</caption>
@@ -240,18 +251,19 @@ seo:
 
 <h2 id="how-to-read-the-code">How do you read the Pantone code 14-4812 TCX?</h2>
 <p>Many people use Pantone codes without knowing what they mean. The first two digits show lightness (from 11, very light, to 19, very dark). The next two show the hue family, and the last two the exact position within that family. “TCX” is the Cotton library of the Fashion, Home + Interiors system.</p>
-<figure class="fig">
-  <img src="/assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="Infographic: how to read Pantone code 14-4812 – lightness 14, hue family 48, position 12">
-  <figcaption>How to read a Pantone code: lightness, family, position.</figcaption>
-</figure>
+
 <p>The same number can come with different suffixes. <strong>TCX</strong> is the cotton version, used for textiles, merch and interiors. <strong>TPG</strong> is the paper version of the same system, useful for samples and presentations. For graphic print (flyers, business cards, labels), printers usually work with the Pantone Matching System (C for coated paper, U for uncoated), and the closest match is chosen with a physical swatch in hand.</p>
 <p>The same family has several lightness levels, and your choice changes the tone of the brand: lighter feels airy and calm, darker feels firmer and more premium.</p>
-<figure class="fig">
-  <img src="/assets/blog/aqua-splash-luminozitati-11-16.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="Six lightness levels of the same aqua family, from 11 to 16, with Aqua Splash 14-4812 highlighted">
-  <figcaption>Illustrative, not official Pantone values.</figcaption>
+<div class="fig-row">
+<figure>
+  <img src="/assets/blog/how-to-read-a-pantone-code-14-4812.webp" width="1080" height="1350" loading="lazy" alt="Infographic: how to read Pantone code 14-4812, lightness 14, hue family 48, position 12">
+  <figcaption>How to read a Pantone code: lightness, family, position.</figcaption>
 </figure>
+<figure>
+  <img src="/assets/blog/aqua-splash-lightness-levels-11-16.webp" width="1080" height="1350" loading="lazy" alt="Six lightness levels of the same aqua family, from 11 to 16, with Aqua Splash 14-4812 highlighted">
+  <figcaption>One family, six lightness levels. Illustrative, not official Pantone values.</figcaption>
+</figure>
+</div>
 
 <h2 id="color-codes">Pantone, HEX, RGB, CMYK: one aqua, four languages</h2>
 <p>In a brand book, the same aqua speaks four languages: Pantone for textiles and design, HEX and RGB for screens, and CMYK, which is calibrated with your printer. Screen values are approximate, since Pantone notes that displays are simulations.</p>
@@ -266,8 +278,8 @@ seo:
   </tbody>
 </table></div>
 <p>Why “≈”? Online converters don't all agree: some give #85CED1 for the TCX version, others #85D0D1 for TPG. The gap looks tiny, but if your website uses one value, Instagram another and your packaging a third, the brand starts to “wobble”. The fix is simple: pick one value per channel, check it against a physical swatch and lock it into your brand book.</p>
-<figure class="fig">
-  <img src="/assets/blog/pagina-brand-book-pantone-hex-rgb-cmyk.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
+<figure class="fig fig--single">
+  <img src="/assets/blog/brand-book-color-page-pantone-hex-rgb-cmyk.webp" width="1080" height="1350" loading="lazy"
        alt="Brand book page for Aqua Splash showing Pantone 14-4812 TCX, HEX, RGB and CMYK for each medium">
   <figcaption>The color page of a brand book: one aqua, four codes.</figcaption>
 </figure>
@@ -283,6 +295,7 @@ seo:
   <li><strong>Finish:</strong> matte, glossy or shimmer. The same shade looks different on each.</li>
   <li><strong>Real-life examples:</strong> website, post, packaging, signage.</li>
 </ul>
+<aside class="mini-cta"><p>No brand book yet, or color pages with gaps? We build them with you, with clear codes and rules.</p><a href="/#request">Request a free brand assessment <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="what-it-says">What does Aqua Splash say about a brand in visual identity?</h2>
 <p>Picture two objects in the same shade. The first is a matte bottle with small navy lettering on a spa shelf: you can almost hear the soft music. The second is a glossy terrace menu with large red type and a photo of a cut grapefruit: you already know what you'll order.</p>
@@ -321,6 +334,7 @@ seo:
   </tbody>
 </table></div>
 <p><strong>The 60-30-10 rule</strong> keeps things balanced: 60% base color (usually a neutral), 30% main brand color, 10% accent. At MIA it would look like this: 60% warm white, 30% burgundy, 10% Aqua Splash. An accent stays an accent only if it is rare.</p>
+<aside class="mini-cta"><p>Curious how your palette would look with Aqua Splash? We prepare three options tested on your real materials.</p><a href="/#request">Let's talk <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="marketing-strategies">Marketing strategies with Aqua Splash</h2>
 <p>A trend color brings free attention: people search for it, share it and comment on it. The question is how to turn that attention into recognition for your brand, not for Pantone.</p>
@@ -336,40 +350,41 @@ seo:
 <p><strong>1. Beauty: a hydration range.</strong> Keep the bottle shape and logo position, then use the shade on the cap and label. Repeat the same accent on the product page. The customer who saw the cream in a reel now has a concrete detail to look for on the shelf.</p>
 <p><strong>2. Hospitality: a landmark where guests need one.</strong> An Aqua Splash card can bring together pool hours, spa access and the reservations number. If the same color appears on the elevator sign, the aesthetic choice also helps with wayfinding.</p>
 <p><strong>3. Restaurants and cafés: a summer edition.</strong> An Aqua Splash menu cover, the restaurant name in its usual color and one single detail on the coasters. When someone photographs the drink, part of the campaign identity enters the frame naturally.</p>
+<aside class="mini-cta"><p>Planning a campaign, a collection or a launch for 2027? We build the strategy, content and ads around it.</p><a href="/portofoliu/">See the MIA portfolio <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="aqua-splash-for-christmas">Aqua Splash for Christmas: how to stand out in a sea of red</h2>
 <p>In December, almost every brand speaks the same visual language: red, green, gold. That is exactly why a turquoise box tied with burgundy velvet ribbon stands out at first glance. The contrast between a cool and a warm color is strong, and burgundy keeps the festive mood.</p>
-<figure class="fig fig--wide">
-  <img src="/assets/blog/craciun-branduri-in-rosu-aqua-splash.webp" width="1080" height="1250" loading="lazy" style="max-width:560px"
-       alt="Burgundy velvet bow on a turquoise box: if every brand dresses in red for Christmas, how do people recognize yours?">
-  <figcaption>If every brand dresses in red, what makes yours recognizable?</figcaption>
-</figure>
+
 <p>A simple test for your holiday campaign: put your packaging next to your competitors' and cover the logos. If yours no longer stands out, the problem isn't the decor, it's the lack of a signature detail. Sometimes that detail is a single color used consistently.</p>
-<figure class="fig fig--wide">
-  <img src="/assets/blog/craciun-brand-recunoscut-fara-logo.webp" width="1080" height="1350" loading="lazy" style="max-width:560px"
-       alt="A turquoise gift with a burgundy bow among red gifts: would your customers recognize your brand at Christmas without a logo?">
-  <figcaption>The “no logo” test: what makes you recognizable among the red gifts?</figcaption>
+<div class="fig-row fig-row--3">
+<figure>
+  <img src="/assets/blog/christmas-brands-in-red-aqua-splash.webp" width="1080" height="1250" loading="lazy" alt="Burgundy velvet bow on a turquoise box: if every brand dresses in red for Christmas, how will they recognize yours?">
 </figure>
+<figure>
+  <img src="/assets/blog/christmas-brand-recognized-without-logo.webp" width="1080" height="1350" loading="lazy" alt="A turquoise gift with a burgundy bow among red gifts: would your customers recognize your brand at Christmas without the logo?">
+</figure>
+<figure>
+  <img src="/assets/blog/turquoise-burgundy-gift-wrapping-brand.webp" width="1080" height="1250" loading="lazy" alt="Hands wrapping a gift in turquoise paper with a burgundy velvet bow: which detail would customers recognize before reading the label?">
+</figure>
+</div>
 <ul class="checklist">
   <li><strong>Gift wrapping:</strong> Aqua Splash paper, ribbon in your brand color, a handwritten note.</li>
   <li><strong>Shop window or stand:</strong> a single turquoise element among classic decorations draws the eye.</li>
   <li><strong>Social media:</strong> a series of posts in the same palette, so people recognize the style before they read the name.</li>
   <li><strong>Gifts for clients and partners:</strong> the same box, the same detail, year after year. That is how a brand tradition is built.</li>
 </ul>
-<figure class="fig fig--wide">
-  <img src="/assets/blog/ambalaj-cadou-turcoaz-burgund-brand.webp" width="1080" height="1250" loading="lazy" style="max-width:560px"
-       alt="Hands wrapping a gift in turquoise paper with a burgundy velvet bow: which detail would customers recognize before reading the label?">
-  <figcaption>Now picture the same gift in your brand's packaging.</figcaption>
-</figure>
+<aside class="mini-cta"><p>Looking for Christmas corporate gifts for clients or your team, in your brand colors? We design and deliver them.</p><a href="/events/">Explore MIA Events &amp; Experiences <span aria-hidden="true">→</span></a></aside>
+
 
 <h2 id="color-brief">Why “I want a nice aqua” is not a brief</h2>
 <p>When a client asks for “a nice aqua”, there are dozens of possible shades, from cold turquoise to mint. A Pantone code ends the debate, because everyone involved (designer, printer, packaging supplier) is talking about the same shade.</p>
-<figure class="fig">
-  <img src="/assets/blog/de-ce-conteaza-codul-pantone-in-branding.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
+<figure class="fig fig--single">
+  <img src="/assets/blog/why-the-pantone-code-matters-in-branding.webp" width="1080" height="1350" loading="lazy"
        alt="Three aqua variants next to Pantone code 14-4812, which settles the brand color discussion">
   <figcaption>Three “nice aquas”, one code.</figcaption>
 </figure>
 <p>A good color brief contains five things: the <strong>code</strong> (Pantone plus screen values), the <strong>role</strong> of the color (accent, background, text), the <strong>medium</strong> (paper, textile, screen), the <strong>finish</strong> (matte or glossy) and a physical <strong>reference swatch</strong>. With these, the first proof comes out close to what you pictured.</p>
+<aside class="mini-cta"><p>Need a complete color brief for your designer and printer? We'll prepare it, ready to send.</p><a href="mailto:contact@miashellac.com">Email us <span aria-hidden="true">→</span></a></aside>
 
 <h2 id="permanent-place">How do you decide if Aqua Splash deserves a permanent place in your palette?</h2>
 <p>Before editing your brand book, try a simple exercise. Pick three materials you already use, for example your homepage, a social post and a package. Add Aqua Splash to each, then view them at the size your customer actually sees them.</p>
@@ -398,16 +413,19 @@ seo:
 
 <h2 id="how-mia-chooses">How we choose a brand color at MIA</h2>
 <p>At MIA we don't choose color alone, and we don't start from trends. The process has four steps, done together with the client: we listen to the story and the audience, explore three color directions, test them in context (logo, website, social, packaging) and lock the choice into the brand book with a code and usage rules.</p>
-<figure class="fig">
-  <img src="/assets/blog/cum-alegem-culoarea-brandului-4-pasi.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="MIA's four steps for choosing a brand color: listen, explore, test, lock in">
-</figure>
+
 <p>We chose burgundy: HEX #890517, RGB 137 · 5 · 23. We know our code. Do you know yours?</p>
-<figure class="fig">
-  <img src="/assets/blog/mia-burgundy-culoarea-brandului.webp" width="1080" height="1350" loading="lazy" style="max-width:480px"
-       alt="MIA office with a marble table and burgundy chairs, next to the MIA brand color code">
+<div class="fig-row">
+<figure>
+  <img src="/assets/blog/choosing-a-brand-color-4-steps.webp" width="1080" height="1350" loading="lazy" alt="MIA's four steps for choosing a brand color: listen, explore, test, lock in">
+  <figcaption>The MIA process, in four steps.</figcaption>
+</figure>
+<figure>
+  <img src="/assets/blog/mia-burgundy-brand-color.webp" width="1080" height="1350" loading="lazy" alt="MIA office with a marble table and burgundy chairs, next to the MIA brand color code: HEX #890517, RGB 137 · 5 · 23">
   <figcaption>MIA burgundy, from the logo to the office chairs.</figcaption>
 </figure>
+</div>
+
 
 <h2 id="faq">Aqua Splash FAQ</h2>
 <div class="faq">
