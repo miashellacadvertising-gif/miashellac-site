@@ -31,8 +31,9 @@ seo:
   og_description: "Calculeaz\u0103-\u021bi bugetul de marketing pentru 2027 \u0219i vezi de ce primul trimestru decide tot anul."
   published_time: "2026-12-02T14:00:00+02:00"
   modified_time: "2026-12-02T14:00:00+02:00"
-  og_image_width: 1600
-  og_image_height: 900
+  og_image: /assets/blog/buget-de-marketing-2027-q1-og.jpg
+  og_image_width: 1200
+  og_image_height: 630
   og_image_alt: "Buget de marketing 2027: Q1 decide cum arat\u0103 tot anul. Ianuarie, februarie, martie: 20% din buget, 100% din direc\u021bie."
   keyword: "buget de marketing 2027"
   keywords: ["buget marketing Q1", "cât să investesc în marketing", "planificare marketing anual", "agenție de marketing România", "agenție de marketing București", "cost de achiziție client", "generare de lead-uri"]
@@ -299,6 +300,7 @@ seo:
 
 <h2 id="motorul-companiei">Marketingul este motorul companiei</h2>
 <p>Peter Drucker scria în 1954, în <em>The Practice of Management</em>, că afacerea are două, și numai două, funcții de bază: marketingul și inovația. Peste șaptezeci de ani mai târziu, cifrele îi dau dreptate: piețele cresc, dar câștigă firmele care își planifică investiția cu cap, nu cele care cheltuie mai mult.</p>
+<p>Vrei să vezi cum arată asta în practică? Aruncă o privire în <a href="/portofoliu/">portofoliul MIA</a>. Iar dacă îți pregătești și identitatea vizuală pentru 2027, citește ghidul nostru despre <a href="/blog/culoarea-pantone-2027-aqua-splash-branding/">culoarea Pantone 2027 în branding</a>.</p>
 
 <h2 id="intrebari-frecvente">Întrebări frecvente despre bugetul de marketing 2027</h2>
 <div class="faq">

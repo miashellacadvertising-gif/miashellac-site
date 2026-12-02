@@ -31,8 +31,9 @@ seo:
   og_description: "Calculate your 2027 marketing budget and see why the first quarter decides the whole year."
   published_time: "2026-12-02T14:00:00+02:00"
   modified_time: "2026-12-02T14:00:00+02:00"
-  og_image_width: 1600
-  og_image_height: 900
+  og_image: /assets/blog/marketing-budget-2027-q1-og.jpg
+  og_image_width: 1200
+  og_image_height: 630
   og_image_alt: "Marketing budget 2027: Q1 decides how the whole year looks. January, February, March: 20% of the budget, 100% of the direction."
   keyword: "marketing budget 2027"
   keywords: ["Q1 marketing budget", "how much to spend on marketing", "annual marketing plan", "marketing budget allocation", "cost per customer acquisition", "marketing agency Europe", "lead generation"]
@@ -299,6 +300,7 @@ seo:
 
 <h2 id="engine-of-the-company">Marketing is the engine of the company</h2>
 <p>In <em>The Practice of Management</em> (1954), Peter Drucker wrote that the business enterprise has two, and only two, basic functions: marketing and innovation. More than seventy years later, the numbers prove him right: markets grow, but the winners are the companies that plan their investment with discipline, not the ones that simply spend more.</p>
+<p>Want to see what this looks like in practice? Take a look at the <a href="/portofoliu/">MIA portfolio</a>. And if you are also refreshing your visual identity for 2027, read our guide to the <a href="/en/blog/pantone-color-of-the-year-2027-aqua-splash-branding/">Pantone Color of the Year 2027 in branding</a>.</p>
 
 <h2 id="faq">Marketing budget 2027: frequently asked questions</h2>
 <div class="faq">
