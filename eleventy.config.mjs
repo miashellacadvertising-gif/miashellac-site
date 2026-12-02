@@ -87,6 +87,11 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/blog/posts/*.md").filter((p) => isLive(p.data))
       .sort((a, b) => new Date(b.data.date) - new Date(a.data.date)));
 
+  // English versions of articles (/en/blog/...): only in the sitemap, not in the /blog/ list or feed
+  eleventyConfig.addCollection("postsEn", (api) =>
+    api.getFilteredByGlob("src/en/blog/posts/*.md").filter((p) => isLive(p.data))
+      .sort((a, b) => new Date(b.data.date) - new Date(a.data.date)));
+
   eleventyConfig.addCollection("press", (api) =>
     api.getFilteredByGlob("src/press/*.md").filter((p) => isLive(p.data))
       .sort((a, b) => new Date(b.data.date) - new Date(a.data.date)));
@@ -158,6 +163,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("rssDate", (d) => new Date(d).toUTCString());
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("roDate", (d) => new Intl.DateTimeFormat("ro-RO",
+    { day: "numeric", month: "long", year: "numeric", timeZone: TZ }).format(new Date(d)));
+  eleventyConfig.addFilter("enDate", (d) => new Intl.DateTimeFormat("en-GB",
     { day: "numeric", month: "long", year: "numeric", timeZone: TZ }).format(new Date(d)));
   eleventyConfig.addFilter("readingTime", (content = "", manual) => {
     if (manual) return manual;

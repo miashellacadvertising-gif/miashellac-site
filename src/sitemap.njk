@@ -23,4 +23,13 @@ eleventyExcludeFromCollections: true
     {%- endif %}
   </url>
 {%- endif %}{% endfor %}
+{%- for p in collections.postsEn %}{% if not p.data.noindex and not p.data.canonicalUrl %}
+  <url>
+    <loc>{{ p.url | absUrl(site.url) }}</loc>
+    <lastmod>{{ (p.data.updated or p.data.date) | isoDate }}</lastmod>
+    {%- if p.data.cover and not p.data.cover.startsWith('http') %}
+    <image:image><image:loc>{{ p.data.cover | absUrl(site.url) }}</image:loc></image:image>
+    {%- endif %}
+  </url>
+{%- endif %}{% endfor %}
 </urlset>

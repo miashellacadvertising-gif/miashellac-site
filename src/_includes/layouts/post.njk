@@ -34,7 +34,13 @@ bodyClass: page-post
     }
   ]
 } %}
+{%- if seo and seo.schema %}
+<script type="application/ld+json">
+{{ seo.schema | safe }}</script>
+{%- else %}
 <script type="application/ld+json">{{ ld | json | safe }}</script>
+{%- endif %}
+{%- set en = lang == "en" %}
 
 <article class="post" data-date="{{ date | isoDate }}">
   <header class="post__head wrap wrap--narrow">
@@ -47,14 +53,14 @@ bodyClass: page-post
     <span class="hero__rule hero__rule--left" aria-hidden="true"></span>
     <p class="post__meta">
       <span>{{ author or site.defaultAuthor }}</span><span aria-hidden="true">·</span>
-      <time datetime="{{ date | isoDate }}">{{ date | roDate }}</time><span aria-hidden="true">·</span>
-      <span>{{ readingMinutes }} min de citit</span>
-      {%- if updated %}<span aria-hidden="true">·</span><span>Actualizat: <time datetime="{{ updated | isoDate }}">{{ updated | roDate }}</time></span>{% endif %}
+      <time datetime="{{ date | isoDate }}">{{ (date | enDate) if en else (date | roDate) }}</time><span aria-hidden="true">·</span>
+      <span>{{ readingMinutes }} {{ "min read" if en else "min de citit" }}</span>
+      {%- if updated %}<span aria-hidden="true">·</span><span>{{ "Updated" if en else "Actualizat" }}: <time datetime="{{ updated | isoDate }}">{{ (updated | enDate) if en else (updated | roDate) }}</time></span>{% endif %}
     </p>
   </header>
 
   {%- if cover %}
-  <figure class="post__cover wrap">
+  <figure class="post__cover wrap{% if cover_narrow %} post__cover--narrow{% endif %}">
     {% img cover, (cover_alt or title), "(min-width: 1200px) 1120px, 100vw", "post__cover-img", true %}
     {%- if cover_caption %}<figcaption>{{ cover_caption }}</figcaption>{% endif %}
   </figure>
@@ -65,7 +71,7 @@ bodyClass: page-post
   </div>
 
   {%- if seo and (seo.keyword or seo.keywords) %}
-  <p class="post__tags wrap wrap--narrow" aria-label="Subiecte">
+  <p class="post__tags wrap wrap--narrow" aria-label="{{ "Topics" if en else "Subiecte" }}">
     {%- if seo.keyword %}<span>{{ seo.keyword }}</span>{% endif %}
     {%- for k in seo.keywords %}<span>{{ k }}</span>{% endfor %}
   </p>
@@ -80,7 +86,7 @@ bodyClass: page-post
   </div>
 </section>
 
-{%- set rel = collections.posts | related(page, related) %}
+{%- set rel = [] if en else (collections.posts | related(page, related)) %}
 {%- if rel.length %}
 <section class="more wrap" aria-labelledby="more-title">
   <div class="sec-head"><h2 id="more-title" class="sec-title">You might also like</h2></div>
