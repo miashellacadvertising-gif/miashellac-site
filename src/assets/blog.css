@@ -362,3 +362,51 @@ button.chip{cursor:pointer;font-family:var(--sans)}
 .topbar__nav .lang-switch a{min-height:34px}
 .lang-switch--post{margin-top:18px}
 .lang-switch{flex:none}
+
+/* ---------- long-form article: editorial details ---------- */
+.prose .lead{font-family:var(--serif);font-size:clamp(21px,2.2vw,24px);line-height:1.6;color:var(--ink)}
+.prose .lead strong{font-weight:600}
+.prose .tldr{border-left:3px solid #10393b}
+.prose .facts{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--burgundy);padding:26px 30px;margin:2.2em 0}
+.prose .facts__title,.prose .toc__title{margin:0 0 14px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--burgundy)}
+.prose .facts dl{margin:0;display:grid;gap:0}
+.prose .facts dl>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.prose .facts dl>div:last-child{border-bottom:0}
+.prose .facts dt{color:var(--muted);font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.prose .facts dd{margin:0;font-weight:500}
+@media (max-width:520px){.prose .facts dl>div{grid-template-columns:1fr;gap:2px}}
+.prose .sw{display:inline-block;width:.9em;height:.9em;border-radius:50%;margin-right:.5em;vertical-align:-.08em;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+.prose .toc{border-top:1px solid var(--burgundy);border-bottom:1px solid var(--burgundy);padding:24px 0 18px;margin:2.4em 0 1em}
+.prose .toc ol{list-style:none;padding:0;margin:0;columns:2;column-gap:36px;counter-reset:toc}
+.prose .toc li{counter-increment:toc;break-inside:avoid;margin:0 0 10px;font-size:15.5px;line-height:1.45;display:flex;gap:10px}
+.prose .toc li::before{content:counter(toc,decimal-leading-zero);font-family:var(--serif);color:var(--burgundy);min-width:1.6em}
+.prose .toc a{text-decoration:none;color:var(--ink)}
+.prose .toc a:hover{color:var(--burgundy);text-decoration:underline}
+@media (max-width:640px){.prose .toc ol{columns:1}}
+.prose h2[id]{padding-top:.2em}
+.prose .table-wrap table caption{caption-side:top;text-align:left;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding-bottom:10px}
+.prose td{vertical-align:top}
+.prose tbody tr:hover{background:rgba(158,27,36,.035)}
+.prose .checklist{list-style:none;padding-left:0}
+.prose .checklist li{position:relative;padding-left:30px;margin:.7em 0}
+.prose .checklist li::before{content:"";position:absolute;left:2px;top:.55em;width:14px;height:7px;border-left:2px solid var(--burgundy);border-bottom:2px solid var(--burgundy);transform:rotate(-45deg)}
+.prose ol.steps{list-style:none;padding-left:0;counter-reset:st}
+.prose ol.steps li{counter-increment:st;position:relative;padding:0 0 0 58px;margin:1.1em 0}
+.prose ol.steps li::before{content:counter(st);position:absolute;left:0;top:-.1em;width:38px;height:38px;border:1px solid var(--burgundy);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:18px;color:var(--burgundy)}
+.prose .fig--wide img{box-shadow:0 24px 60px -30px rgba(94,15,24,.45)}
+.prose .fig img{border-radius:2px}
+.prose .faq h3{font-size:20px;margin:1.4em 0 .4em;padding-top:1.1em;border-top:1px solid var(--line)}
+.prose .faq h3:first-child{border-top:0;padding-top:0}
+.prose .inline-cta{background:var(--burgundy-deep);border:0;color:#fff;padding:44px 36px}
+.prose .inline-cta h2{color:#fff;font-size:clamp(26px,3vw,32px)}
+.prose .inline-cta p{font-family:var(--sans);font-size:17px;line-height:1.6;color:rgba(255,255,255,.88)}
+.prose .inline-cta a{color:#fff}
+.prose .sources{border-top:1px solid var(--line);padding-top:18px;color:var(--muted);line-height:1.6}
+
+/* ---------- blog list: a story on its own gets the full width ---------- */
+@media (min-width:760px){
+  .grid>.card:only-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center}
+  .grid>.card:only-child .card__media{aspect-ratio:4/5}
+  .grid>.card:only-child .card__title{font-size:clamp(30px,3.2vw,42px);line-height:1.15}
+  .grid>.card:only-child .card__excerpt{font-size:18px;line-height:1.7}
+}

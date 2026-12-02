@@ -1,0 +1,57 @@
+{#- English version of the blog page: English articles only, same design as /blog/ -#}
+{%- set stories = collections.postsEn %}
+
+<section class="hero" aria-labelledby="blog-title">
+  <div class="wrap hero__in">
+    <p class="eyebrow">Blog &amp; Media</p>
+    <h1 id="blog-title" class="hero__title"><span class="hero__line">MIA <em>|</em> Blog &amp; Media</span></h1>
+    <p class="hero__sub">Ideas worth sharing. Stories worth telling.</p>
+    <span class="hero__rule" aria-hidden="true"></span>
+    <div class="hero__intro">
+      <p>“Great ideas deserve to be shared. Smart strategies deserve to be explained. And stories that inspire deserve to be told.</p>
+      <p>Discover insights on marketing, branding, digital trends and business growth, alongside the projects, media appearances and stories of MIA | Marketing in Action.</p>
+      <p class="hero__sign">Because great marketing starts with great thinking.”</p>
+    </div>
+  </div>
+</section>
+
+{%- set ytId = (blogpage.video_url | ytId) if blogpage.video_url else "" %}
+{%- if blogpage.video_show and ytId %}
+{%- set vt = "MIA at the ZF Gala 2026" if blogpage.video_title == "MIA la Gala ZF 2026" else blogpage.video_title %}
+<section class="feature-video wrap" aria-labelledby="video-title">
+  <div class="sec-head sec-head--center">
+    {%- if blogpage.video_eyebrow %}<p class="eyebrow">{{ blogpage.video_eyebrow }}</p>{% endif %}
+    <h2 id="video-title" class="sec-title">{{ vt }}</h2>
+  </div>
+  <div class="yt reveal" data-yt="{{ ytId }}">
+    <button type="button" class="yt__play" aria-label="Play video: {{ vt }}">
+      <img src="https://i.ytimg.com/vi/{{ ytId }}/maxresdefault.jpg" alt="" loading="lazy" decoding="async" eleventy:ignore>
+      <span class="yt__btn" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="currentColor"/></svg></span>
+    </button>
+  </div>
+</section>
+{%- endif %}
+
+{%- if stories.length == 0 %}
+<section class="empty wrap" aria-live="polite">
+  <span class="empty__rule" aria-hidden="true"></span>
+  <p class="empty__msg">Fresh perspectives are on their way.</p>
+</section>
+{%- else %}
+<section class="stories wrap" aria-labelledby="stories-title">
+  <div class="sec-head">
+    <h2 id="stories-title" class="sec-title">All Stories</h2>
+  </div>
+  <div class="grid" id="story-grid-en">
+    {%- for s in stories %}{% set variant = "grid" %}{% include "partials/card.njk" %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="cta" aria-labelledby="cta-title">
+  <div class="wrap cta__in">
+    <h2 id="cta-title" class="cta__title">Your next big idea starts here.</h2>
+    <p class="cta__sub">Strategy comes first. Impact follows.</p>
+    <a href="{{ site.contactUrl }}" class="btn btn--burgundy">Let’s work together</a>
+  </div>
+</section>

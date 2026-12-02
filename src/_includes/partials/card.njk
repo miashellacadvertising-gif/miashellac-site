@@ -6,6 +6,7 @@
 {%- set img = d.image if isPress else d.cover %}
 {%- set alt = (d.image_alt if isPress else d.cover_alt) or d.title %}
 {%- set summary = d.summary if isPress else d.excerpt %}
+{%- set enCard = lang == "en" %}
 <article class="card card--{{ variant or 'grid' }} reveal" data-cat="{{ cat }}" data-date="{{ d.date | isoDate }}">
   <a class="card__media" href="{{ href }}"{% if isPress %} target="_blank" rel="noopener noreferrer"{% endif %} tabindex="-1" aria-hidden="true">
     {%- if img %}
@@ -17,16 +18,16 @@
   </a>
   <div class="card__body">
     <p class="card__cat">
-      <a href="/blog/category/{{ cat }}/">{{ cat | catLabel(categories) }}</a>
+      {%- if enCard %}<span>{{ cat | catLabel(categories) }}</span>{% else %}<a href="/blog/category/{{ cat }}/">{{ cat | catLabel(categories) }}</a>{% endif %}
       {%- if isPress and d.publication %}<span class="card__pub"> · {% if d.publication_logo %}<img src="{{ d.publication_logo }}" alt="" class="card__publogo" loading="lazy">{% endif %}{{ d.publication }}</span>{% endif %}
     </p>
     <h3 class="card__title"><a href="{{ href }}"{% if isPress %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ d.title }}</a></h3>
     {%- if summary %}<p class="card__excerpt">{{ summary }}</p>{% endif %}
     <p class="card__meta">
-      <time datetime="{{ d.date | isoDate }}">{{ d.date | roDate }}</time>
+      <time datetime="{{ d.date | isoDate }}">{{ (d.date | enDate) if enCard else (d.date | roDate) }}</time>
       {%- if not isPress %}
       <span aria-hidden="true">·</span> <span>{{ d.author or site.defaultAuthor }}</span>
-      <span aria-hidden="true">·</span> <span>{{ d.readingMinutes }} min de citit</span>
+      <span aria-hidden="true">·</span> <span>{{ d.readingMinutes }} {{ "min read" if enCard else "min de citit" }}</span>
       {%- endif %}
     </p>
     <a class="link-arrow" href="{{ href }}"{% if isPress %} target="_blank" rel="noopener noreferrer"{% endif %}>

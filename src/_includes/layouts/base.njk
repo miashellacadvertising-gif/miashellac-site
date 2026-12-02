@@ -26,6 +26,7 @@
 <meta property="og:image" content="{{ ogImage | absUrl(site.url) }}">
 {%- if not exactSeo %}<meta property="og:image:width" content="1200">{% endif %}
 {%- if seo and seo.published_time %}<meta property="article:published_time" content="{{ seo.published_time }}">{% endif %}
+{%- if seo and seo.modified_time %}<meta property="article:modified_time" content="{{ seo.modified_time }}">{% endif %}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ ogImage | absUrl(site.url) }}">
 {%- else %}

@@ -4,7 +4,12 @@ permalink: /blog/
 title: "MIA | Blog & Media: marketing, branding și business growth"
 metaDescription: "Perspective despre marketing, branding, digital trends și business growth, alături de proiectele, aparițiile media și poveștile MIA | Marketing in Action."
 bodyClass: page-blog
+ogLocaleAlt: en_US
+hreflang:
+  - { lang: ro, url: "https://miashellac.com/blog/" }
+  - { lang: en, url: "https://miashellac.com/en/blog/" }
+  - { lang: x-default, url: "https://miashellac.com/blog/" }
 eleventyComputed:
-  jsonld: "{{ { '@context': 'https://schema.org', '@type': 'Blog', name: site.blogTitle, url: site.url + '/blog/', description: site.blogDescription, inLanguage: 'ro-RO', publisher: { '@type': 'Organization', name: site.name, url: site.url, logo: site.url + '/assets/mia-logo.png' } } | json }}"
+  jsonld: "{{ { '@context': 'https://schema.org', '@type': 'Blog', name: site.blogTitle, url: site.url + '/blog/', description: site.blogDescription, inLanguage: 'ro-RO', publisher: { '@type': 'Organization', name: site.name, url: site.url, logo: site.url + '/assets/mia-logo.png' } } | json | safe }}"
 ---
 {% include "partials/blog-body.njk" %}

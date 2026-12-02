@@ -2,7 +2,7 @@
   <div class="foot__in">
     <a href="/" class="foot__brand">MIA <span>| Marketing in Action</span></a>
     <nav class="foot__links" aria-label="Linkuri MIA">
-      <a href="/blog/">Blog &amp; Media</a>
+      <a href="{{ '/en/blog/' if lang == 'en' else '/blog/' }}">Blog &amp; Media</a>
       <a href="/events/">Events &amp; Experiences</a>
       <a href="/portofoliu/">Portfolio</a>
       <a href="mailto:{{ site.email }}">{{ site.email }}</a>

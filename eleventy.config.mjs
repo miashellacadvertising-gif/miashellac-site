@@ -210,7 +210,8 @@ export default function (eleventyConfig) {
     urlPath: "/img/",
     outputDir: "_site/img/",
     failOnError: false,
-    filenameFormat: (id, src, width, format) => `${path.basename(src, path.extname(src))}-${width}.${format}`,
+    // the hash changes when the image changes, so browsers never keep an old picture (these files are cached for a year)
+    filenameFormat: (id, src, width, format) => `${path.basename(src, path.extname(src))}-${String(id).slice(0, 8)}-${width}.${format}`,
     htmlOptions: { imgAttributes: { loading: "lazy", decoding: "async" } },
   });
   eleventyConfig.addShortcode("img", (src, alt = "", sizes = "100vw", cls = "", eager = false) => {

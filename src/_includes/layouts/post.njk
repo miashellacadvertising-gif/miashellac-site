@@ -45,9 +45,10 @@ bodyClass: page-post
 <article class="post" data-date="{{ date | isoDate }}">
   <header class="post__head wrap wrap--narrow">
     <nav class="crumbs" aria-label="Breadcrumb">
-      <a href="/blog/">Blog &amp; Media</a><span aria-hidden="true">/</span><a href="/blog/category/{{ category }}/">{{ catLbl }}</a>
+      {%- if en %}<a href="/en/blog/">Blog &amp; Media</a><span aria-hidden="true">/</span><span>{{ catLbl }}</span>
+      {%- else %}<a href="/blog/">Blog &amp; Media</a><span aria-hidden="true">/</span><a href="/blog/category/{{ category }}/">{{ catLbl }}</a>{% endif %}
     </nav>
-    <p class="post__cat"><a href="/blog/category/{{ category }}/">{{ catLbl }}</a> <span class="badge-new" hidden>New</span></p>
+    <p class="post__cat">{% if en %}<span>{{ catLbl }}</span>{% else %}<a href="/blog/category/{{ category }}/">{{ catLbl }}</a>{% endif %} <span class="badge-new" hidden>New</span></p>
     <h1 class="post__title">{{ title }}</h1>
     {%- if subtitle %}<p class="post__subtitle">{{ subtitle }}</p>{% endif %}
     <span class="hero__rule hero__rule--left" aria-hidden="true"></span>
@@ -87,7 +88,7 @@ bodyClass: page-post
   </div>
 </section>
 
-{%- set rel = [] if en else (collections.posts | related(page, related)) %}
+{%- set rel = (collections.postsEn | related(page, related)) if en else (collections.posts | related(page, related)) %}
 {%- if rel.length %}
 <section class="more wrap" aria-labelledby="more-title">
   <div class="sec-head"><h2 id="more-title" class="sec-title">You might also like</h2></div>
