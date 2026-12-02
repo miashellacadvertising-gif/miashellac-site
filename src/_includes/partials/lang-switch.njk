@@ -1,0 +1,9 @@
+{%- macro langSwitch(cls) -%}
+<span class="lang-switch {{ cls }}" role="group" aria-label="Limba / Language">
+{%- for a in hreflang %}{% if a.lang != "x-default" %}
+  {%- if a.lang == (lang or "ro") %}<span class="lang-switch__on" aria-current="true" lang="{{ a.lang }}">{{ a.lang | upper }}</span>
+  {%- else %}<a href="{{ a.url }}" hreflang="{{ a.lang }}" lang="{{ a.lang }}" title="{{ 'Citește în română' if a.lang == 'ro' else 'Read in English' }}">{{ a.lang | upper }}</a>{% endif %}
+{%- endif %}{% endfor %}
+</span>
+{%- endmacro -%}
+{{ langSwitch("lang-switch--post") }}

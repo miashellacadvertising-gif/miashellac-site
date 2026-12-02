@@ -1,3 +1,11 @@
+{%- macro langSwitch(cls) -%}
+<span class="lang-switch {{ cls }}" role="group" aria-label="Limba / Language">
+{%- for a in hreflang %}{% if a.lang != "x-default" %}
+  {%- if a.lang == (lang or "ro") %}<span class="lang-switch__on" aria-current="true" lang="{{ a.lang }}">{{ a.lang | upper }}</span>
+  {%- else %}<a href="{{ a.url }}" hreflang="{{ a.lang }}" lang="{{ a.lang }}" title="{{ 'Citește în română' if a.lang == 'ro' else 'Read in English' }}">{{ a.lang | upper }}</a>{% endif %}
+{%- endif %}{% endfor %}
+</span>
+{%- endmacro -%}
 <header class="topbar">
   <div class="topbar__in">
     <a href="/" class="topbar__logo" aria-label="MIA | Marketing in Action, pagina principală">
@@ -5,6 +13,7 @@
     </a>
     <nav class="topbar__nav" aria-label="Meniu principal">
       {%- if bilingual %}<button type="button" class="lang-toggle" id="lang-toggle" aria-label="Schimbă limba / Switch language"><span class="t-en">RO</span><span class="t-ro">EN</span></button>{% endif %}
+      {%- if hreflang %}{{ langSwitch("lang-switch--bar hide-sm") }}{% endif %}
       <a href="/#packages" class="hide-sm">Packages</a>
       <a href="/portofoliu/" class="hide-md">Portfolio</a>
       <a href="/blog/" {% if page.url and page.url.startsWith('/blog/') %}aria-current="page"{% endif %}>Blog</a>

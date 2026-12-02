@@ -65,8 +65,6 @@ seo:
       ]
     }
 ---
-<p class="lang">🇷🇴 Română · <a href="https://miashellac.com/en/blog/pantone-color-of-the-year-2027-aqua-splash-branding/" hreflang="en" lang="en">Read in English</a></p>
-
 <p>Pe 1 decembrie 2026, Pantone a anunțat <strong>culoarea anului 2027: PANTONE 14-4812 Aqua Splash</strong>, un albastru-verde inspirat de apă. Pantone o descrie drept punct de întâlnire între tehnologie, natură și starea de bine. Pentru un antreprenor, vestea aduce o întrebare practică: dacă și brandul tău, și concurența aleg aceeași nuanță, ce îl face pe client să te recunoască pe tine?</p>
 
 <div class="tldr">

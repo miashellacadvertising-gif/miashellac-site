@@ -354,3 +354,11 @@ button.chip{cursor:pointer;font-family:var(--sans)}
 .prose .fig{text-align:center}
 .prose .fig img{display:block;margin:0 auto;height:auto}
 .prose .inline-cta h2{margin-top:0}
+.lang-switch{display:inline-flex;align-items:center;border:1px solid var(--burgundy);border-radius:999px;overflow:hidden;font-size:12px;font-weight:600;letter-spacing:.18em;line-height:1}
+.lang-switch>*{display:inline-flex;align-items:center;justify-content:center;min-width:46px;min-height:34px;padding:0 12px;text-decoration:none}
+.lang-switch a{color:var(--burgundy)}
+.lang-switch a:hover{background:var(--cream-2)}
+.lang-switch__on{background:var(--burgundy);color:#fff}
+.topbar__nav .lang-switch a{min-height:34px}
+.lang-switch--post{margin-top:18px}
+.lang-switch{flex:none}

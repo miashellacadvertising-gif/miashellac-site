@@ -57,6 +57,7 @@ bodyClass: page-post
       <span>{{ readingMinutes }} {{ "min read" if en else "min de citit" }}</span>
       {%- if updated %}<span aria-hidden="true">·</span><span>{{ "Updated" if en else "Actualizat" }}: <time datetime="{{ updated | isoDate }}">{{ (updated | enDate) if en else (updated | roDate) }}</time></span>{% endif %}
     </p>
+    {%- if hreflang %}{% include "partials/lang-switch.njk" %}{% endif %}
   </header>
 
   {%- if cover %}
