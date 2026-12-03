@@ -1,0 +1,42 @@
+/* "Real estate 2027" articles (RO + EN): byline, ticker, logos, idea cards, comparison table, author box. Uses blog.css variables. */
+.prose .re-byline{display:flex;align-items:center;gap:16px;margin:0 0 2em;padding:16px 18px;background:var(--paper);border:1px solid var(--line)}
+.prose .re-byline img{width:64px!important;min-width:64px;height:64px!important;max-width:none;border-radius:50%;object-fit:cover;flex:none;margin:0}
+.prose .re-byline p{margin:0;font-size:14px;line-height:1.45;color:var(--muted)}
+.prose .re-byline strong{display:block;font-family:var(--serif);font-weight:400;font-size:20px;color:var(--ink)}
+
+.prose .re-ticker{overflow:hidden;width:100vw;margin:2.2em 0 2.2em 50%;transform:translateX(-50%);background:var(--burgundy-deep);color:var(--cream);padding:16px 0}
+.prose .re-ticker__track{display:flex;gap:44px;width:max-content;animation:re-marquee 38s linear infinite;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
+.prose .re-ticker__track span::after{content:"◆";margin-left:44px;color:#d8b98a;font-size:9px;vertical-align:2px}
+@keyframes re-marquee{to{transform:translateX(-50%)}}
+
+.prose .re-logos{margin:2.4em 0;padding:28px 24px;background:#fff;border:1px solid var(--line);text-align:center}
+.prose .re-logos__t{margin:0 0 20px;font-size:12px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--burgundy)}
+.prose .re-logos ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:center}
+.prose .re-logos li{margin:0;display:flex;align-items:center;justify-content:center;min-height:70px}
+.prose .re-logos img{display:block;margin:0;max-height:46px;max-width:100%;width:auto;height:auto;filter:grayscale(1);opacity:.78;transition:filter .4s var(--ease),opacity .4s var(--ease),transform .4s var(--ease)}
+.prose .re-logos img.tall{max-height:62px}
+.prose .re-logos li:hover img{filter:none;opacity:1;transform:scale(1.05)}
+@media (max-width:560px){.prose .re-logos ul{grid-template-columns:1fr;gap:12px}}
+
+.prose .re-ideas{list-style:none;counter-reset:idea;padding:0;margin:2em 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.prose .re-ideas li{counter-increment:idea;margin:0;position:relative;padding:22px 22px 20px 70px;background:var(--paper);border:1px solid var(--line);font-size:15.5px;line-height:1.55;transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.prose .re-ideas li::before{content:counter(idea,decimal-leading-zero);position:absolute;left:20px;top:16px;font-family:var(--serif);font-size:30px;line-height:1;color:var(--burgundy)}
+.prose .re-ideas li strong{display:block;margin-bottom:4px;font-size:16px}
+.prose .re-ideas li:hover{transform:translateY(-4px);border-color:var(--burgundy);box-shadow:0 18px 40px -26px rgba(94,15,24,.55)}
+.prose .re-ideas .bq-reveal:nth-child(2n){transition-delay:.12s}
+@media (max-width:700px){.prose .re-ideas{grid-template-columns:1fr}}
+
+.prose .re-vs{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.prose .re-vs th,.prose .re-vs td{padding:14px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.prose .re-vs thead th{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--burgundy);border-bottom:2px solid var(--burgundy)}
+.prose .re-vs td:last-child{background:rgba(158,27,36,.06);font-weight:500}
+
+.prose .re-author{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:center;margin:2.6em 0;padding:26px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--burgundy)}
+.prose .re-author img{width:120px!important;min-width:120px;height:120px!important;max-width:none;border-radius:50%;object-fit:cover;margin:0}
+.prose .re-author p{margin:0 0 8px;font-size:15.5px}
+.prose .re-author .re-author__k{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--burgundy);margin-bottom:4px}
+.prose .re-author .re-author__n{font-family:var(--serif);font-size:26px;line-height:1.2;margin-bottom:2px}
+.prose .re-author .re-author__r{color:var(--muted);font-size:14px;margin-bottom:12px}
+@media (max-width:560px){.prose .re-author{grid-template-columns:1fr;text-align:center}.prose .re-author img{margin:0 auto}}
+
+@media (prefers-reduced-motion:reduce){.prose .re-ticker__track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;gap:14px 30px;white-space:normal}.prose .re-ideas li{transition:none}}
