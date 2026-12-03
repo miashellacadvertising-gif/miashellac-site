@@ -7,7 +7,7 @@ eleventyComputed:
   title: "{{ events.seo_title | safe }}"
   metaDescription: "{{ events.seo_description | safe }}"
   ogImage: "{{ (events.hero_media[0].image if events.hero_media and events.hero_media.length) or (collections.eventProjects[0].data.cover if collections.eventProjects.length) or '' }}"
-  jsonld: "{{ { '@context': 'https://schema.org', '@type': 'Service', name: 'MIA | Events & Experiences', serviceType: 'Corporate events, team experiences, corporate gifts, CSR', url: site.url + '/events/', description: events.seo_description, provider: { '@type': 'Organization', name: site.name, url: site.url, logo: site.url + '/assets/mia-logo.png' } } | json }}"
+  jsonld: "{{ { '@context': 'https://schema.org', '@type': 'Service', name: 'MIA | Events & Experiences', serviceType: 'Corporate events, team experiences, corporate gifts, CSR', url: site.url + '/events/', description: events.seo_description, provider: { '@type': 'Organization', name: site.name, url: site.url, logo: site.url + '/assets/mia-logo.png' } } | json | safe }}"
 ---
 {%- set projects = collections.eventProjects %}
 {%- set media = projects | eventMedia %}
