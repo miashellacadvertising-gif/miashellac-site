@@ -23,17 +23,17 @@ sitemap_images:
 seo:
   verbatim: true
   seo_title: "Marketing Agency in Bucharest, Romania | MIA Shellac"
-  meta_description: "MIA Shellac is a marketing agency in Bucharest, Romania, next to Cișmigiu Park: social media, branding, content, Meta Ads and web for local and international brands."
+  meta_description: "MIA Shellac is a marketing agency in Bucharest, next to Cișmigiu Park: social media, branding, content and Meta Ads for brands from Romania, the UK, France, Italy and Switzerland."
   og_title: "The red door next to Cișmigiu: MIA Shellac, marketing agency in Bucharest"
   og_description: "Social media, branding, content and campaigns for brands in Romania and brands entering the Romanian market from the UK, France and Italy."
   published_time: "2026-12-03T17:00:00+02:00"
-  modified_time: "2026-12-03T17:00:00+02:00"
+  modified_time: "2026-12-03T17:50:00+02:00"
   og_image: /assets/blog/red-door-mia-shellac-marketing-agency-bucharest-og.jpg
   og_image_width: 1200
   og_image_height: 630
   og_image_alt: "The red door next to Cișmigiu. MIA Shellac, Strada Sfântul Constantin 24, Bucharest"
   keyword: "marketing agency Bucharest"
-  keywords: ["marketing agency Bucharest", "marketing agency Romania", "digital marketing agency Bucharest", "social media agency Romania", "branding agency Bucharest", "entering the Romanian market", "marketing agency for UK companies in Romania", "marketing agency for French companies in Romania", "marketing agency for Italian companies in Romania", "MIA Shellac", "Marketing in Action"]
+  keywords: ["marketing agency Bucharest", "marketing agency Romania", "digital marketing agency Bucharest", "social media agency Romania", "branding agency Bucharest", "entering the Romanian market", "marketing agency for UK companies in Romania", "marketing agency for French companies in Romania", "marketing agency for Italian companies in Romania", "marketing agency for Swiss companies in Romania", "marketing agency Bucharest near airport", "marketing agency Zurich Geneva Romania", "MIA Shellac", "Marketing in Action"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@ seo:
           "description": "MIA Shellac is a marketing agency in Bucharest, Romania, next to Cișmigiu Park: social media, branding, content, Meta Ads and web for local and international brands.",
           "inLanguage": "en-GB",
           "datePublished": "2026-12-03T17:00:00+02:00",
-          "dateModified": "2026-12-03T17:00:00+02:00",
+          "dateModified": "2026-12-03T17:50:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/red-door-mia-shellac-marketing-agency-bucharest.webp",
             "https://miashellac.com/assets/blog/red-door-mia-shellac-marketing-agency-bucharest-og.jpg"
@@ -66,7 +66,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "marketing agency Bucharest, marketing agency Romania, digital marketing agency Bucharest, social media agency Romania, branding agency Bucharest, entering the Romanian market, marketing agency for UK companies in Romania, marketing agency for French companies in Romania, marketing agency for Italian companies in Romania, MIA Shellac, Marketing in Action",
+          "keywords": "marketing agency Bucharest, marketing agency Romania, digital marketing agency Bucharest, social media agency Romania, branding agency Bucharest, entering the Romanian market, marketing agency for UK companies in Romania, marketing agency for French companies in Romania, marketing agency for Italian companies in Romania, marketing agency for Swiss companies in Romania, marketing agency Bucharest near airport, MIA Shellac, Marketing in Action",
           "about": {
             "@id": "https://miashellac.com/#business"
           },
@@ -116,7 +116,10 @@ seo:
             "Romania",
             "United Kingdom",
             "France",
-            "Italy"
+            "Italy",
+            "Switzerland",
+            "Zurich",
+            "Geneva"
           ],
           "sameAs": [
             "https://www.instagram.com/miashellac",
@@ -178,7 +181,7 @@ seo:
             },
             {
               "@type": "Question",
-              "name": "Do you work with companies from the UK, France and Italy?",
+              "name": "Do you work with companies from the UK, France, Italy and Switzerland?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Yes. We help foreign brands launch and grow in Romania with Romanian-language content, local campaigns and a team in Bucharest. Meetings can take place at our office or online, in English."
@@ -218,7 +221,7 @@ seo:
 </div>
 
 <div class="tldr bq-tldr">
-  <strong>In short:</strong> MIA Shellac | Marketing in Action is a marketing agency in Bucharest, Romania, with an office at Strada Sfântul Constantin 24, Sector 1, next to Cișmigiu Park. We do strategy, social media, content, branding, Meta Ads campaigns and web coordination for Romanian brands and for companies from the UK, France and Italy entering the Romanian market. Monthly packages start at €1,500.
+  <strong>In short:</strong> MIA Shellac | Marketing in Action is a marketing agency in Bucharest, Romania, with an office at Strada Sfântul Constantin 24, Sector 1, next to Cișmigiu Park. We do strategy, social media, content, branding, Meta Ads campaigns and web coordination for Romanian brands and for companies from the UK, France, Italy and Switzerland entering the Romanian market. Monthly packages start at €1,500.
 </div>
 
 <nav class="toc" aria-label="Contents">
@@ -229,6 +232,7 @@ seo:
     <li><a href="#romania">Entering the Romanian market</a></li>
     <li><a href="#services">What MIA Shellac does</a></li>
     <li><a href="#packages">Packages and prices</a></li>
+    <li><a href="#fly-in">Fly in for a meeting</a></li>
     <li><a href="#find-us">How to find the office</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ol>
@@ -246,7 +250,7 @@ seo:
   <li class="bq-reveal"><strong>Can I visit the office?</strong>A real office where you can have coffee with the team says a lot. Ours has a red door.</li>
 </ol>
 
-<h2 id="romania">Entering the Romanian market from the UK, France or Italy</h2>
+<h2 id="romania">Entering the Romanian market from the UK, France, Italy or Switzerland</h2>
 <p>Romania is one of the fastest-growing markets in the European Union, and Bucharest is its business capital. Foreign brands that succeed here usually do three things: they speak to customers in Romanian, they adapt prices and offers to local habits, and they work with a local team that knows the platforms people actually use. We create Romanian-language content, run local Meta Ads campaigns and coordinate launches, while reporting to you in English. If you work in property, read our guide to <a href="/en/blog/real-estate-marketing-2027-europe/">real estate marketing in 2027</a>.</p>
 
 <h2 id="services">What MIA Shellac does for your brand</h2>
@@ -271,6 +275,15 @@ seo:
 </div>
 <p><small>Media spend paid to Meta or Google is separate from the agency fee.</small></p>
 
+<h2 id="fly-in">Fly in for a meeting: from the airport to the red door</h2>
+<p>Many of our international clients plan a first visit to Bucharest before they launch in Romania. <strong>Henri Coandă International Airport (OTP)</strong> has direct flights from <strong>London, Paris, Milan, Rome, Zurich and Geneva</strong>, most of them under three hours. From the airport, a taxi or Bolt ride brings you to Strada Sfântul Constantin, next to Cișmigiu Park, in the city centre. Land in the morning, have coffee and a strategy session with us at the red door, and fly home the same evening.</p>
+<ul>
+  <li><strong>United Kingdom:</strong> London, for brands from the UK entering Romania.</li>
+  <li><strong>France:</strong> Paris, for French companies launching in Bucharest.</li>
+  <li><strong>Italy:</strong> Milan and Rome, for Italian brands, hospitality and property.</li>
+  <li><strong>Switzerland:</strong> Zurich and Geneva, for Swiss companies, clinics, finance and premium brands.</li>
+</ul>
+
 <h2 id="find-us">How to find the MIA Shellac office</h2>
 <p><strong>Address:</strong> Strada Sfântul Constantin 24, Sector 1, Bucharest 010219, Romania, next to Cișmigiu Park.</p>
 <ol>
@@ -288,7 +301,7 @@ seo:
 <p>Marketing strategy, social media, content creation (posts, stories, Reels), branding and visual identity, Meta Ads campaigns, website coordination, newsletters, PR and consultancy, as monthly packages or tailored projects.</p>
 <h3>How much does a marketing agency in Bucharest cost?</h3>
 <p>At MIA Shellac, monthly packages start at €1,500 (MIA Essential), €2,900 (MIA Signature) and €4,500 (MIA 360°). Large companies get a custom proposal through MIA Atelier. Media spend paid to Meta or Google is separate.</p>
-<h3>Do you work with companies from the UK, France and Italy?</h3>
+<h3>Do you work with companies from the UK, France, Italy and Switzerland?</h3>
 <p>Yes. We help foreign brands launch and grow in Romania with Romanian-language content, local campaigns and a team in Bucharest. Meetings can take place at our office or online, in English.</p>
 <h3>Can I visit the office?</h3>
 <p>Yes, please call or write first, at +40 755 108 889 or contact@miashellac.com, so someone from the team is there to welcome you.</p>
@@ -309,7 +322,7 @@ seo:
     <div><label for="bq-e">Email *</label><input id="bq-e" name="Email" type="email" required autocomplete="email"></div>
     <div><label for="bq-p">Phone *</label><input id="bq-p" name="Phone" type="tel" required autocomplete="tel"></div>
     <div><label for="bq-c">Company or brand</label><input id="bq-c" name="Company"></div>
-    <div><label for="bq-g">What do you need?</label><select id="bq-g" name="Goal"><option>Entering the Romanian market</option><option>Social media and content</option><option>Branding and identity</option><option>Meta Ads campaigns</option><option>360° marketing</option></select></div>
+    <div><label for="bq-g">What do you need?</label><select id="bq-g" name="Goal"><option>Entering the Romanian market</option><option>Visiting Bucharest for a meeting</option><option>Social media and content</option><option>Branding and identity</option><option>Meta Ads campaigns</option><option>360° marketing</option></select></div>
     <div><label for="bq-v">A few words about your brand</label><textarea id="bq-v" name="Vision" rows="3"></textarea></div>
     <button type="submit">Book a coffee with MIA</button>
     <p class="bq-small">Your details are only used to reply to you.</p>
