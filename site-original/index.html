@@ -222,6 +222,130 @@ a[style*="min-height:48px"]:active,button[type=submit]:active{transform:translat
 <div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center"><a href="mailto:contact@miashellac.com" style="display:inline-flex;align-items:center;min-height:48px;padding:0 32px;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;text-decoration:none;background:#9E1B24;color:#FFFFFF"><span class="en">Write to me</span><span class="ro">Scrie-mi</span></a><a href="https://wa.me/40755108889" style="display:inline-flex;align-items:center;min-height:48px;padding:0 32px;font-size:13px;letter-spacing:0.2em;text-transform:uppercase;font-weight:600;text-decoration:none;border:2px solid #0E0E0E;color:#0E0E0E">WhatsApp</a></div><p style="margin:24px 0 0;font-size:15px"><a href="tel:+40755108889" style="display:inline-flex;align-items:center;min-height:44px">0755 108 889</a> · <a href="mailto:contact@miashellac.com" style="display:inline-flex;align-items:center;min-height:44px">contact@miashellac.com</a></p><p style="margin:10px 0 0;font-size:15px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px">📍 Strada Sfântul Constantin 24, București <span class="en">&nbsp;(near Cișmigiu Park)</span><span class="ro">&nbsp;(lângă Parcul Cișmigiu)</span></a></p>
 </div>
 
+<section id="birou" aria-labelledby="mia-office-title" class="mo">
+<style>
+.mo{background:#F6EBDD;color:#0E0E0E;padding:clamp(64px,9vw,112px) 24px;font-family:Montserrat,Arial,sans-serif;overflow:hidden}
+.mo__in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,64px);align-items:center}
+.mo__eye{margin:0 0 14px;font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:#9E1B24}
+.mo__title{font-family:'Playfair Display',Georgia,serif;font-weight:400;font-size:clamp(34px,4.6vw,54px);line-height:1.08;margin:0}
+.mo__title em{font-style:italic;color:#9E1B24}
+.mo__rule{display:block;width:70px;height:2px;background:#9E1B24;margin:26px 0;transform-origin:left;animation:moLine 1.2s cubic-bezier(.2,.7,.2,1) both}
+.mo__addr{font-family:'Playfair Display',Georgia,serif;font-size:24px;line-height:1.35;margin:0 0 6px}
+.mo__sub{margin:0 0 26px;color:#3a3533;font-size:15.5px;line-height:1.65}
+.mo__steps{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:12px}
+.mo__steps li{display:flex;gap:14px;align-items:flex-start;font-size:15px;line-height:1.55;opacity:0;transform:translateY(12px);animation:moUp .8s cubic-bezier(.2,.7,.2,1) forwards}
+.mo__steps li:nth-child(2){animation-delay:.15s}.mo__steps li:nth-child(3){animation-delay:.3s}
+.mo__steps b{flex:none;width:30px;height:30px;border-radius:50%;background:#9E1B24;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.mo__btns{display:flex;flex-wrap:wrap;gap:10px}
+.mo__btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid #0E0E0E;color:#0E0E0E;transition:background .3s,color .3s,transform .3s}
+.mo__btn:hover{background:#0E0E0E;color:#F6EBDD;transform:translateY(-2px)}
+.mo__btn--main{background:#9E1B24;border-color:#9E1B24;color:#fff}.mo__btn--main:hover{background:#5E0F18;border-color:#5E0F18}
+.mo__card{position:relative;background:#FBF5EC;border:1px solid rgba(14,14,14,.12);box-shadow:0 30px 70px -40px rgba(94,15,24,.55)}
+.mo__card svg{display:block;width:100%;height:auto}
+.mo__tag{position:absolute;left:18px;top:18px;background:#0E0E0E;color:#F6EBDD;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;padding:8px 12px}
+.mo__map{margin-top:14px;border:1px solid rgba(14,14,14,.12);height:220px;background:#EFE1CF}
+.mo__map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.35) sepia(.15)}
+.mo .route{stroke-dasharray:6 7;animation:moDash 1.4s linear infinite}
+.mo .walker{offset-path:path('M150 250 C 210 250, 250 300, 300 300 S 395 280, 418 232');animation:moWalk 6s ease-in-out infinite}
+.mo .pin{transform-origin:418px 214px;animation:moBounce 2.4s cubic-bezier(.3,1.6,.5,1) infinite}
+.mo .pulse{transform-origin:418px 236px;animation:moPulse 2.4s ease-out infinite}
+.mo .pulse2{animation-delay:1.2s}
+.mo .tree{transform-box:fill-box;transform-origin:50% 100%;animation:moSway 4s ease-in-out infinite}
+.mo .tree:nth-of-type(2n){animation-delay:-1.3s}.mo .tree:nth-of-type(3n){animation-delay:-2.4s}
+.mo .lake{animation:moShimmer 5s ease-in-out infinite}
+@keyframes moLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes moUp{to{opacity:1;transform:none}}
+@keyframes moDash{to{stroke-dashoffset:-26}}
+@keyframes moWalk{0%{offset-distance:0%;opacity:0}8%{opacity:1}85%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@keyframes moBounce{0%,100%{transform:translateY(0)}12%{transform:translateY(-14px)}24%{transform:translateY(0)}}
+@keyframes moPulse{0%{transform:scale(.3);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+@keyframes moSway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+@keyframes moShimmer{0%,100%{opacity:.85}50%{opacity:1}}
+@media (max-width:860px){.mo__in{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.mo *{animation:none!important}.mo__steps li{opacity:1;transform:none}.mo .walker{display:none}}
+</style>
+<div class="mo__in">
+  <div>
+    <p class="mo__eye"><span class="en">Visit us</span><span class="ro">Vino la noi</span></p>
+    <h2 id="mia-office-title" class="mo__title"><span class="en">Coffee at <em>MIA Shellac</em>, next to Cișmigiu.</span><span class="ro">O cafea la <em>MIA Shellac</em>, lângă Cișmigiu.</span></h2>
+    <span class="mo__rule" aria-hidden="true"></span>
+    <p class="mo__addr">Strada Sfântul Constantin 24<br>Sector 1, București 010219</p>
+    <p class="mo__sub"><span class="en">Search <strong>“MIA Shellac”</strong> on Google Maps, Waze or Bolt. We are a few minutes' walk from Cișmigiu Park, in the heart of Bucharest.</span><span class="ro">Caută <strong>„MIA Shellac”</strong> pe Google Maps, Waze sau Bolt. Suntem la câteva minute de mers pe jos de Parcul Cișmigiu, în centrul Bucureștiului.</span></p>
+    <ol class="mo__steps">
+      <li><b>1</b><span><span class="en">Start from Cișmigiu Park, the west entrance.</span><span class="ro">Pornește din Parcul Cișmigiu, de la intrarea dinspre vest.</span></span></li>
+      <li><b>2</b><span><span class="en">Walk to Strada Sfântul Constantin, about 5 minutes.</span><span class="ro">Mergi până pe Strada Sfântul Constantin, cam 5 minute.</span></span></li>
+      <li><b>3</b><span><span class="en">Number 24: ring MIA Shellac. We have the coffee ready.</span><span class="ro">La numărul 24 sună la MIA Shellac. Cafeaua e pregătită.</span></span></li>
+    </ol>
+    <div class="mo__btns">
+      <a class="mo__btn mo__btn--main" href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" target="_blank" rel="noopener">Google Maps</a>
+      <a class="mo__btn" href="https://waze.com/ul?ll=44.4364235,26.0853905&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+      <a class="mo__btn" href="https://maps.apple.com/?q=MIA+Shellac&amp;ll=44.4364235,26.0853905" target="_blank" rel="noopener">Apple Maps</a>
+      <a class="mo__btn" href="tel:+40755108889"><span class="en">Call us</span><span class="ro">Sună-ne</span></a>
+    </div>
+  </div>
+  <div>
+    <div class="mo__card">
+      <span class="mo__tag"><span class="en">Illustrated map</span><span class="ro">Hartă ilustrată</span></span>
+      <svg viewBox="0 0 600 420" role="img" aria-label="Hartă ilustrată: biroul MIA Shellac pe Strada Sfântul Constantin 24, lângă Parcul Cișmigiu, București">
+        <rect width="600" height="420" fill="#FBF5EC"/>
+        <g transform="translate(600 0) scale(-1 1)">
+        <g stroke="#E6D5C1" stroke-width="2" fill="none" opacity=".7">
+          <path d="M0 60H600M0 140H600M0 360H600M60 0V420M520 0V420M240 0V420"/>
+        </g>
+        <g stroke="#E3CDB4" stroke-width="16" stroke-linecap="round" fill="none">
+          <path d="M-10 92 C 160 86, 380 96, 610 88"/>
+          <path d="M-10 338 C 170 344, 400 334, 610 342"/>
+          <path d="M440 -10 C 432 120, 426 260, 432 430"/>
+        </g>
+        <g stroke="#FFF8EE" stroke-width="3" stroke-dasharray="10 10" fill="none" opacity=".9">
+          <path d="M-10 92 C 160 86, 380 96, 610 88"/>
+          <path d="M-10 338 C 170 344, 400 334, 610 342"/>
+        </g>
+        
+        <path d="M40 140 C 70 118, 200 112, 255 128 C 300 140, 320 190, 300 250 C 285 300, 230 318, 150 314 C 80 312, 42 290, 34 240 C 28 200, 24 160, 40 140Z" fill="#CFE0C3"/>
+        <path d="M40 140 C 70 118, 200 112, 255 128 C 300 140, 320 190, 300 250 C 285 300, 230 318, 150 314 C 80 312, 42 290, 34 240 C 28 200, 24 160, 40 140Z" fill="none" stroke="#A9C39A" stroke-width="2"/>
+        <ellipse class="lake" cx="160" cy="215" rx="70" ry="36" fill="#AFCFD4"/>
+        <ellipse cx="148" cy="208" rx="30" ry="9" fill="#C9E1E4" opacity=".8"/>
+        <g fill="#7FA36C">
+          <g class="tree"><circle cx="70" cy="170" r="13"/><rect x="68" y="180" width="4" height="10" fill="#7a5a3c"/></g>
+          <g class="tree"><circle cx="248" cy="160" r="12"/><rect x="246" y="169" width="4" height="10" fill="#7a5a3c"/></g>
+          <g class="tree"><circle cx="268" cy="262" r="14"/><rect x="266" y="273" width="4" height="10" fill="#7a5a3c"/></g>
+          <g class="tree"><circle cx="86" cy="280" r="12"/><rect x="84" y="289" width="4" height="10" fill="#7a5a3c"/></g>
+          <g class="tree"><circle cx="210" cy="292" r="10"/><rect x="208" y="299" width="4" height="9" fill="#7a5a3c"/></g>
+          <g class="tree"><circle cx="110" cy="150" r="10"/><rect x="108" y="157" width="4" height="9" fill="#7a5a3c"/></g>
+        </g>
+        
+        <path class="route" d="M150 250 C 210 250, 250 300, 300 300 S 395 280, 418 232" fill="none" stroke="#9E1B24" stroke-width="3.5" stroke-linecap="round"/>
+        <circle class="walker" r="7" fill="#0E0E0E" stroke="#FBF5EC" stroke-width="2.5"/>
+        <circle class="pulse" cx="418" cy="236" r="16" fill="#9E1B24" opacity=".5"/>
+        <circle class="pulse pulse2" cx="418" cy="236" r="16" fill="#9E1B24" opacity=".5"/>
+        <g class="pin">
+          <path d="M418 236 C 404 214, 396 204, 396 192 A 22 22 0 1 1 440 192 C 440 204, 432 214, 418 236Z" fill="#9E1B24"/>
+          <circle cx="418" cy="192" r="9" fill="#FBF5EC"/>
+        </g>
+        
+        </g>
+        <g font-family="Montserrat,Arial,sans-serif" font-size="11" letter-spacing="2" fill="#8a7a6c" font-weight="600">
+          <text x="360" y="80">STR. ȘTIRBEI VODĂ</text>
+          <text x="330" y="370">BD. M. KOGĂLNICEANU</text>
+          <text x="196" y="404">↑ STR. SFÂNTUL CONSTANTIN</text>
+        </g>
+        <text x="362" y="282" font-family="'Playfair Display',Georgia,serif" font-style="italic" font-size="20" fill="#4d6a40">Parcul Cișmigiu</text>
+        <g transform="translate(22 128)">
+          <rect width="134" height="56" fill="#0E0E0E"/>
+          <text x="14" y="24" font-family="'Playfair Display',Georgia,serif" font-size="17" fill="#F6EBDD">MIA Shellac</text>
+          <text x="14" y="42" font-family="Montserrat,Arial,sans-serif" font-size="9" letter-spacing="1.2" fill="#d8b98a">SF. CONSTANTIN 24</text>
+        </g>
+        <g transform="translate(548 392)" font-family="Montserrat,Arial,sans-serif" font-size="10" font-weight="700" fill="#8a7a6c"><path d="M0 -26 L6 -8 L0 -12 L-6 -8Z" fill="#9E1B24"/><text x="-4" y="4">N</text></g>
+      </svg>
+    </div>
+    <div class="mo__map">
+      <iframe title="Google Maps: MIA Shellac, Strada Sfântul Constantin 24, București" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Strada%20Sf%C3%A2ntul%20Constantin%2024%2C%20Bucure%C8%99ti&amp;z=16&amp;output=embed"></iframe>
+    </div>
+  </div>
+</div>
+</section>
+
 <div style="background:#0E0E0E;color:#F6EBDD">
 <div style="max-width:1120px;margin:0 auto;padding:32px 24px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:0.15em;text-transform:uppercase">
 <div>© MIA – Marketing in Action</div>
