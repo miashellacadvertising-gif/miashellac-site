@@ -237,6 +237,12 @@ a[style*="min-height:48px"]:active,button[type=submit]:active{transform:translat
 .mo__steps li:nth-child(2){animation-delay:.15s}.mo__steps li:nth-child(3){animation-delay:.3s}
 .mo__steps b{flex:none;width:30px;height:30px;border-radius:50%;background:#9E1B24;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
 .mo__btns{display:flex;flex-wrap:wrap;gap:10px}
+.mo__story{display:flex;gap:16px;align-items:flex-start;margin:0 0 28px;padding:18px 20px;background:#FBF5EC;border-left:3px solid #9E1B24}
+.mo__story p{margin:0;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:16.5px;line-height:1.6;color:#3a3533}
+.mo__story strong{font-style:normal;color:#9E1B24}
+.mo__thread{flex:none;width:96px;height:auto;margin-top:4px}
+.mo__thread path{stroke-dasharray:160;stroke-dashoffset:160;animation:moDraw 2.6s ease-in-out infinite alternate}
+@keyframes moDraw{to{stroke-dashoffset:0}}
 .mo__btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid #0E0E0E;color:#0E0E0E;transition:background .3s,color .3s,transform .3s}
 .mo__btn:hover{background:#0E0E0E;color:#F6EBDD;transform:translateY(-2px)}
 .mo__btn--main{background:#9E1B24;border-color:#9E1B24;color:#fff}.mo__btn--main:hover{background:#5E0F18;border-color:#5E0F18}
@@ -262,20 +268,24 @@ a[style*="min-height:48px"]:active,button[type=submit]:active{transform:translat
 @keyframes moSway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
 @keyframes moShimmer{0%,100%{opacity:.85}50%{opacity:1}}
 @media (max-width:860px){.mo__in{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.mo *{animation:none!important}.mo__steps li{opacity:1;transform:none}.mo .walker{display:none}}
+@media (prefers-reduced-motion:reduce){.mo .mo__thread path{stroke-dashoffset:0}.mo *{animation:none!important}.mo__steps li{opacity:1;transform:none}.mo .walker{display:none}}
 </style>
 <div class="mo__in">
   <div>
     <p class="mo__eye"><span class="en">Visit us</span><span class="ro">Vino la noi</span></p>
-    <h2 id="mia-office-title" class="mo__title"><span class="en">Coffee at <em>MIA Shellac</em>, next to Cișmigiu.</span><span class="ro">O cafea la <em>MIA Shellac</em>, lângă Cișmigiu.</span></h2>
+    <h2 id="mia-office-title" class="mo__title"><span class="en">The <em>red door</em> next to Cișmigiu.</span><span class="ro"><em>Ușa roșie</em> de lângă Cișmigiu.</span></h2>
     <span class="mo__rule" aria-hidden="true"></span>
     <p class="mo__addr">Strada Sfântul Constantin 24<br>Sector 1, București 010219</p>
     <p class="mo__sub"><span class="en">Search <strong>“MIA Shellac”</strong> on Google Maps, Waze or Bolt. We are a few minutes' walk from Cișmigiu Park, in the heart of Bucharest.</span><span class="ro">Caută <strong>„MIA Shellac”</strong> pe Google Maps, Waze sau Bolt. Suntem la câteva minute de mers pe jos de Parcul Cișmigiu, în centrul Bucureștiului.</span></p>
     <ol class="mo__steps">
       <li><b>1</b><span><span class="en">Start from Cișmigiu Park, the west entrance.</span><span class="ro">Pornește din Parcul Cișmigiu, de la intrarea dinspre vest.</span></span></li>
       <li><b>2</b><span><span class="en">Walk to Strada Sfântul Constantin, about 5 minutes.</span><span class="ro">Mergi până pe Strada Sfântul Constantin, cam 5 minute.</span></span></li>
-      <li><b>3</b><span><span class="en">Number 24: ring MIA Shellac. We have the coffee ready.</span><span class="ro">La numărul 24 sună la MIA Shellac. Cafeaua e pregătită.</span></span></li>
+      <li><b>3</b><span><span class="en">At number 24, look for <strong style="color:#9E1B24">the red door</strong>. Ring MIA Shellac, the coffee is ready.</span><span class="ro">La numărul 24 caută <strong style="color:#9E1B24">ușa roșie</strong>. Sună la MIA Shellac, cafeaua e pregătită.</span></span></li>
     </ol>
+    <div class="mo__story">
+      <svg class="mo__thread" viewBox="0 0 120 60" aria-hidden="true"><path d="M2 40 C 22 10, 40 58, 62 30 S 92 8, 100 26" fill="none" stroke="#9E1B24" stroke-width="2.5" stroke-linecap="round"/><rect x="100" y="14" width="16" height="40" rx="1.5" fill="#9E1B24"/><circle cx="111" cy="35" r="1.6" fill="#F6E3A1"/></svg>
+      <p><span class="en"><strong>The red thread led us here.</strong> Burgundy is the MIA colour and the red thread is our symbol: the line between an idea and the people who choose it. When we found our office at Sfântul Constantin 24, the street door was... red. Coincidence or not, the thread took us exactly where we belong. See you at the red door.</span><span class="ro"><strong>Firul roșu ne-a adus aici.</strong> Burgundy e culoarea MIA, iar firul roșu e simbolul nostru: legătura dintre o idee și oamenii care o aleg. Când am găsit biroul de pe Sfântul Constantin 24, ușa de la intrare era... roșie. Coincidență sau nu, firul ne-a dus exact unde trebuia. Te așteptăm la ușa roșie.</span></p>
+    </div>
     <div class="mo__btns">
       <a class="mo__btn mo__btn--main" href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" target="_blank" rel="noopener">Google Maps</a>
       <a class="mo__btn" href="https://waze.com/ul?ll=44.4364235,26.0853905&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
@@ -331,10 +341,11 @@ a[style*="min-height:48px"]:active,button[type=submit]:active{transform:translat
           <text x="196" y="404">↑ STR. SFÂNTUL CONSTANTIN</text>
         </g>
         <text x="362" y="282" font-family="'Playfair Display',Georgia,serif" font-style="italic" font-size="20" fill="#4d6a40">Parcul Cișmigiu</text>
+        <g transform="translate(198 200)"><rect width="16" height="28" rx="1.5" fill="#9E1B24" stroke="#5E0F18" stroke-width="1.5"/><circle cx="12" cy="15" r="1.6" fill="#F6E3A1"/></g>
         <g transform="translate(22 128)">
           <rect width="134" height="56" fill="#0E0E0E"/>
           <text x="14" y="24" font-family="'Playfair Display',Georgia,serif" font-size="17" fill="#F6EBDD">MIA Shellac</text>
-          <text x="14" y="42" font-family="Montserrat,Arial,sans-serif" font-size="9" letter-spacing="1.2" fill="#d8b98a">SF. CONSTANTIN 24</text>
+          <text x="14" y="42" font-family="Montserrat,Arial,sans-serif" font-size="9" letter-spacing="1.2" fill="#d8b98a">NR. 24 · UȘA ROȘIE</text>
         </g>
         <g transform="translate(548 392)" font-family="Montserrat,Arial,sans-serif" font-size="10" font-weight="700" fill="#8a7a6c"><path d="M0 -26 L6 -8 L0 -12 L-6 -8Z" fill="#9E1B24"/><text x="-4" y="4">N</text></g>
       </svg>
