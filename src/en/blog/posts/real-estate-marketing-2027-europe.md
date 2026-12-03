@@ -25,8 +25,8 @@ sitemap_images:
   - /assets/blog/remote-video-viewing-international-buyer.webp
 seo:
   verbatim: true
-  seo_title: "Real Estate Marketing 2027: Europe Housing Market Guide | MIA"
-  meta_description: "What European housing data shows before 2027 and how property developers and real estate agencies can turn marketing into viewings and signed contracts."
+  seo_title: "Real Estate Marketing 2027: London, France and Italy | MIA"
+  meta_description: "Real estate marketing for 2027 in London, France and Italy: housing data, international buyers and 12 ideas that turn marketing into viewings and contracts."
   og_title: "Real estate in 2027: what a developer sells while buyers wait"
   og_description: "Prices up, transactions down. What developers sell in 2027 and how marketing brings the buyer to the viewing."
   published_time: "2026-12-03T10:00:00+02:00"
@@ -36,7 +36,7 @@ seo:
   og_image_height: 630
   og_image_alt: "Real estate 2027: who still sells? Prices up, transactions down. The easiest project to choose wins."
   keyword: "real estate marketing 2027"
-  keywords: ["European housing market 2027", "property developer marketing", "real estate marketing agency", "real estate SEO", "real estate lead generation", "personal branding for real estate agents", "remote property viewings", "marketing for real estate agencies"]
+  keywords: ["European housing market 2027", "real estate marketing London", "property marketing agency London", "real estate marketing France", "real estate marketing Italy", "property marketing Paris", "real estate marketing Milan", "property developer marketing", "real estate marketing agency", "real estate SEO", "real estate lead generation", "personal branding for real estate agents", "remote property viewings", "marketing for real estate agencies"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@ seo:
         {
           "@type": "BlogPosting",
           "headline": "Real estate in 2027: what a developer sells while buyers wait",
-          "description": "What European housing data shows before 2027 and how property developers and real estate agencies can turn marketing into viewings and signed contracts.",
+          "description": "Real estate marketing for 2027 in London, France and Italy: housing data, international buyers and 12 ideas that turn marketing into viewings and contracts.",
           "inLanguage": "en-GB",
           "datePublished": "2026-12-03T10:00:00+02:00",
           "dateModified": "2026-12-03T10:00:00+02:00",
@@ -77,7 +77,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "real estate marketing 2027, European housing market 2027, property developer marketing, real estate marketing agency, real estate SEO, real estate lead generation, personal branding for real estate agents, remote property viewings, marketing for real estate agencies",
+          "keywords": "real estate marketing 2027, European housing market 2027, real estate marketing London, property marketing agency London, real estate marketing France, real estate marketing Italy, property marketing Paris, real estate marketing Milan, property developer marketing, real estate marketing agency, real estate SEO, real estate lead generation, personal branding for real estate agents, remote property viewings, marketing for real estate agencies",
           "about": [
             {
               "@type": "Thing",
@@ -88,13 +88,61 @@ seo:
               "name": "Housing market 2027"
             }
           ],
+          "spatialCoverage": [
+            {
+              "@type": "Place",
+              "name": "Europe"
+            },
+            {
+              "@type": "City",
+              "name": "London"
+            },
+            {
+              "@type": "Country",
+              "name": "France"
+            },
+            {
+              "@type": "Country",
+              "name": "Italy"
+            },
+            {
+              "@type": "City",
+              "name": "Paris"
+            },
+            {
+              "@type": "City",
+              "name": "Milan"
+            }
+          ],
           "audience": {
             "@type": "BusinessAudience",
             "audienceType": "property developers, real estate agencies and real estate agents",
-            "geographicArea": {
-              "@type": "Place",
-              "name": "Europe"
-            }
+            "geographicArea": [
+              {
+                "@type": "Place",
+                "name": "Europe"
+              },
+              {
+                "@type": "City",
+                "name": "London"
+              },
+              {
+                "@type": "Country",
+                "name": "France"
+              },
+              {
+                "@type": "Country",
+                "name": "Italy"
+              },
+              {
+                "@type": "City",
+                "name": "Paris"
+              },
+              {
+                "@type": "City",
+                "name": "Milan"
+              }
+            ]
           },
           "isPartOf": {
             "@type": "Blog",
@@ -169,6 +217,14 @@ seo:
             },
             {
               "@type": "Question",
+              "name": "Does MIA work with developers and agencies in London, France and Italy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. MIA takes on real estate projects across Europe, including London, Paris and Milan. We produce content in English and Romanian, and build campaigns, SEO pages and videos around the city and neighbourhood of each project."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "How do I choose a real estate marketing agency?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -202,6 +258,7 @@ seo:
   <ol>
     <li><a href="#market-figures">The housing market in numbers</a></li>
     <li><a href="#what-it-means">What the numbers mean for 2027</a></li>
+    <li><a href="#london-france-italy">London, France and Italy</a></li>
     <li><a href="#remaining-units">Start with the homes you still have to sell</a></li>
     <li><a href="#cost-per-viewing">Where buyers drop off</a></li>
     <li><a href="#marketing-vs-agent">Marketing or a sales agent?</a></li>
@@ -234,7 +291,9 @@ seo:
 <tr><td>Romania</td><td>+12.1%</td></tr>
 <tr><td>Spain</td><td>+12.1%</td></tr>
 <tr><td>European Union</td><td>+4.7%</td></tr>
+<tr><td>Italy</td><td>+4.0%</td></tr>
 <tr><td>Germany</td><td>+0.6%</td></tr>
+<tr><td>France</td><td>−0.8%</td></tr>
 <tr><td>Finland</td><td>−2.7%</td></tr>
 </tbody>
 </table>
@@ -258,6 +317,24 @@ seo:
 <span>Project launches</span><span>Remaining units</span><span>International buyers</span><span>Personal branding for agents</span><span>Real estate SEO</span><span>Video viewings</span><span>Social media content</span>
 <span>Project launches</span><span>Remaining units</span><span>International buyers</span><span>Personal branding for agents</span><span>Real estate SEO</span><span>Video viewings</span><span>Social media content</span>
 </div></div>
+
+<h2 id="london-france-italy">Real estate marketing in London, France and Italy</h2>
+<p>Three of Europe's most important property markets are heading into 2027 at very different speeds, and each one needs a different marketing approach:</p>
+
+<div class="table-wrap bq-reveal">
+<table class="re-vs">
+<caption>Annual house price change, latest official data</caption>
+<thead><tr><th>Market</th><th>Annual change</th><th>What works in marketing</th></tr></thead>
+<tbody>
+<tr><td>London</td><td><strong>−3.5%</strong> (flats −6.3%), to Sept 2026</td><td>Unit-level campaigns, total cost of ownership, video walk-throughs for off-plan flats</td></tr>
+<tr><td>France</td><td>−0.8%, Q2 2026</td><td>Neighbourhood SEO, honest pricing, agents with a strong local personal brand</td></tr>
+<tr><td>Italy</td><td>+4.0%, Q2 2026</td><td>Fast launches, lifestyle video, international buyers and investors</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>In <strong>London</strong>, average prices fell 3.5% in the year to September 2026 and flats fell for the 14th month in a row. A falling market does not stop sales, it lengthens them: buyers compare more and need more reasons to book a viewing, which is exactly where unit-level marketing earns its budget. In <strong>France</strong>, prices are broadly flat, so the projects that move are the ones easiest to understand online, from Paris to the regional cities. <strong>Italy</strong> is growing, with prices up 4% in a year, and developers in Milan and Rome compete for the same domestic and international buyers.</p>
+<p>London, Paris and Milan are also home to large Romanian communities and to investors looking at Central and Eastern Europe. For a developer selling in Romania, these cities are natural first markets for an international campaign: the buyers are already there, they search in English or Romanian, and a video viewing turns a long-distance enquiry into a real appointment.</p>
 
 <h2 id="remaining-units">Start with the homes you still have to sell</h2>
 <p>Picture a development that sold its two-bedroom flats quickly in phase one. In January, what is left is mostly four-room apartments. The launch campaign can still bring cheap enquiries from people attracted by the launch price, but the sales team ends up explaining, call after call, that the home they want is already gone.</p>
@@ -336,7 +413,7 @@ seo:
 
 <h2 id="real-estate-seo">Real estate SEO and remote viewings for international buyers</h2>
 <p>A developer searches for their project by name. A buyer may start with “three-bedroom apartment near the metro, north of the city”. The right page for that search shows available apartments, orientation, price and the real route to the station. Your sales team's most frequent questions are a good starting point: if five people asked whether parking is included, put the answer right next to the price.</p>
-<p>A buyer in Brussels or Milan has to decide whether an apartment is worth the trip. Send them the dimensioned plan, one continuous video from the front door to the living room window and a dated construction update. Offer a video viewing with a consultant who can show them what the balcony looks out on.</p>
+<p>A buyer in London, Paris or Milan has to decide whether an apartment is worth the trip. Send them the dimensioned plan, one continuous video from the front door to the living room window and a dated construction update. Offer a video viewing with a consultant who can show them what the balcony looks out on.</p>
 
 <figure class="fig fig--wide bq-reveal">
   <img src="/assets/blog/remote-video-viewing-international-buyer.webp" width="1600" height="900" loading="lazy" alt="Remote video viewing of an apartment for an international buyer: the consultant shows the balcony on a video call">
@@ -402,6 +479,8 @@ seo:
 <p>The agent closes the sale, but cannot call people who never heard about the property. Marketing fills the viewing calendar, and the agent's personal brand makes the buyer choose to talk to them rather than someone else.</p>
 <h3>How do I attract international buyers to a residential project?</h3>
 <p>Send a dimensioned floor plan, one continuous video from the front door to the living room window and dated construction updates, then offer a live video viewing with a consultant. Start with one market that already sends relevant enquiries and whose language you can continue the conversation in.</p>
+<h3>Does MIA work with developers and agencies in London, France and Italy?</h3>
+<p>Yes. MIA takes on real estate projects across Europe, including London, Paris and Milan. We produce content in English and Romanian, and build campaigns, SEO pages and videos around the city and neighbourhood of each project.</p>
 <h3>How do I choose a real estate marketing agency?</h3>
 <p>Choose an agency that starts from your inventory, not from a standard package: one that asks which units you want to sell in the next 90 days, measures viewings and contracts rather than clicks, and produces video content for both the project and your agents. MIA | Marketing in Action works this way and offers a free first review.</p>
 </div>
@@ -443,6 +522,6 @@ seo:
   </div>
 </div>
 
-<p class="sources"><small>Sources: <a href="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01102026-bp" rel="noopener">Eurostat, House Price Index Q2 2026</a>, <a href="https://startupcafe.ro/tranzactiile-imobiliare-s-au-prabusit-in-romania-bucurestiul-in-scadere-cu-36-iar-intr-un-mare-judet-vanzarile-au-picat-cu-peste-60-analiza-109038" rel="noopener">ANCPI data obtained by Storia (StartupCafe, October 2026)</a>, <a href="https://www.capital.ro/piata-rezidentiala-incetineste-in-bucuresti-scadere-puternica-a-tranzactiilor-cu-apartamente.html" rel="noopener">Capital, Romanian residential market 2026</a>. Campaigns A and B are an illustrative MIA scenario.</small></p>
+<p class="sources"><small>Sources: <a href="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01102026-bp" rel="noopener">Eurostat, House Price Index Q2 2026</a>, <a href="https://startupcafe.ro/tranzactiile-imobiliare-s-au-prabusit-in-romania-bucurestiul-in-scadere-cu-36-iar-intr-un-mare-judet-vanzarile-au-picat-cu-peste-60-analiza-109038" rel="noopener">ANCPI data obtained by Storia (StartupCafe, October 2026)</a>, <a href="https://www.capital.ro/piata-rezidentiala-incetineste-in-bucuresti-scadere-puternica-a-tranzactiilor-cu-apartamente.html" rel="noopener">Capital, Romanian residential market 2026</a>, <a href="https://www.gov.uk/government/statistics/uk-house-price-index-for-september-2026/uk-house-price-index-england-september-2026" rel="noopener">HM Land Registry and ONS, UK House Price Index, September 2026</a>. Campaigns A and B are an illustrative MIA scenario.</small></p>
 
 <script src="/assets/budget-tools.js" defer></script>

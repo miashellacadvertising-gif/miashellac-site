@@ -25,8 +25,8 @@ sitemap_images:
   - /assets/blog/vizionare-video-cumparator-din-strainatate.webp
 seo:
   verbatim: true
-  seo_title: "Piața imobiliară 2027 și marketing imobiliar pentru dezvoltatori | MIA"
-  meta_description: "Ce arată datele din România și Europa înainte de 2027 și cum își pregătesc dezvoltatorii și agențiile imobiliare marketingul ca să aducă vizionări și contracte."
+  seo_title: "Marketing imobiliar 2027 în București, Cluj, Brașov, Constanța | MIA"
+  meta_description: "Piața imobiliară 2027 în București, Cluj, Brașov, Constanța și Craiova: prețuri, tranzacții și idei de marketing imobiliar care aduc vizionări și contracte."
   og_title: "Piața imobiliară în 2027: ce vinde un dezvoltator când cumpărătorul așteaptă"
   og_description: "Prețuri în creștere, tranzacții în scădere. Ce vinde un dezvoltator în 2027 și cum aduce marketingul cumpărătorul la vizionare."
   published_time: "2026-12-03T10:00:00+02:00"
@@ -36,7 +36,7 @@ seo:
   og_image_height: 630
   og_image_alt: "Piața imobiliară 2027: cine mai vinde? Prețuri sus, tranzacții jos. Câștigă proiectul cel mai ușor de ales."
   keyword: "marketing imobiliar pentru dezvoltatori"
-  keywords: ["piața imobiliară România 2027", "promovare proiect rezidențial", "SEO imobiliar", "agenție de marketing imobiliar", "marketing pentru agenții imobiliare", "brand personal agent imobiliar", "lead-uri imobiliare", "vizionări video apartamente"]
+  keywords: ["piața imobiliară România 2027", "marketing imobiliar București", "marketing imobiliar Cluj-Napoca", "marketing imobiliar Brașov", "marketing imobiliar Constanța", "marketing imobiliar Craiova", "promovare proiect rezidențial", "SEO imobiliar", "agenție de marketing imobiliar", "marketing pentru agenții imobiliare", "brand personal agent imobiliar", "lead-uri imobiliare", "vizionări video apartamente"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@ seo:
         {
           "@type": "BlogPosting",
           "headline": "Piața imobiliară în 2027: ce vinde un dezvoltator când cumpărătorul așteaptă",
-          "description": "Ce arată datele din România și Europa înainte de 2027 și cum își pregătesc dezvoltatorii și agențiile imobiliare marketingul ca să aducă vizionări și contracte.",
+          "description": "Piața imobiliară 2027 în București, Cluj, Brașov, Constanța și Craiova: prețuri, tranzacții și idei de marketing imobiliar care aduc vizionări și contracte.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-03T10:00:00+02:00",
           "dateModified": "2026-12-03T10:00:00+02:00",
@@ -77,7 +77,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "marketing imobiliar pentru dezvoltatori, piața imobiliară România 2027, promovare proiect rezidențial, SEO imobiliar, agenție de marketing imobiliar, marketing pentru agenții imobiliare, brand personal agent imobiliar, lead-uri imobiliare, vizionări video apartamente",
+          "keywords": "marketing imobiliar pentru dezvoltatori, piața imobiliară România 2027, marketing imobiliar București, marketing imobiliar Cluj-Napoca, marketing imobiliar Brașov, marketing imobiliar Constanța, marketing imobiliar Craiova, promovare proiect rezidențial, SEO imobiliar, agenție de marketing imobiliar, marketing pentru agenții imobiliare, brand personal agent imobiliar, lead-uri imobiliare, vizionări video apartamente",
           "about": [
             {
               "@type": "Thing",
@@ -88,13 +88,61 @@ seo:
               "name": "Housing market 2027"
             }
           ],
+          "spatialCoverage": [
+            {
+              "@type": "Country",
+              "name": "România"
+            },
+            {
+              "@type": "City",
+              "name": "București"
+            },
+            {
+              "@type": "City",
+              "name": "Cluj-Napoca"
+            },
+            {
+              "@type": "City",
+              "name": "Brașov"
+            },
+            {
+              "@type": "City",
+              "name": "Constanța"
+            },
+            {
+              "@type": "City",
+              "name": "Craiova"
+            }
+          ],
           "audience": {
             "@type": "BusinessAudience",
             "audienceType": "dezvoltatori imobiliari, agenții imobiliare și agenți imobiliari",
-            "geographicArea": {
-              "@type": "Country",
-              "name": "Romania"
-            }
+            "geographicArea": [
+              {
+                "@type": "Country",
+                "name": "România"
+              },
+              {
+                "@type": "City",
+                "name": "București"
+              },
+              {
+                "@type": "City",
+                "name": "Cluj-Napoca"
+              },
+              {
+                "@type": "City",
+                "name": "Brașov"
+              },
+              {
+                "@type": "City",
+                "name": "Constanța"
+              },
+              {
+                "@type": "City",
+                "name": "Craiova"
+              }
+            ]
           },
           "isPartOf": {
             "@type": "Blog",
@@ -169,6 +217,14 @@ seo:
             },
             {
               "@type": "Question",
+              "name": "Lucrați și cu dezvoltatori și agenții din Cluj-Napoca, Brașov, Constanța sau Craiova?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Da. MIA preia proiecte imobiliare din toată România, inclusiv din București, Cluj-Napoca, Brașov, Constanța și Craiova. Campaniile, paginile SEO și clipurile se construiesc pe orașul și cartierul proiectului, pentru că un cumpărător din Cluj caută altceva decât unul din Constanța."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Cu ce agenție de marketing imobiliar să lucrez în România?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -202,6 +258,7 @@ seo:
   <ol>
     <li><a href="#cifrele-pietei">Piața imobiliară în cifre: România și Europa</a></li>
     <li><a href="#ce-inseamna">Ce înseamnă cifrele pentru 2027</a></li>
+    <li><a href="#marile-orase">Marketing imobiliar în marile orașe</a></li>
     <li><a href="#stocul-ramas">Începe cu locuințele pe care le ai de vândut</a></li>
     <li><a href="#cost-pe-vizionare">Unde se pierd cumpărătorii</a></li>
     <li><a href="#marketing-vs-agent">Marketing sau agent de vânzări?</a></li>
@@ -257,6 +314,25 @@ seo:
 <span>Lansări de proiecte</span><span>Stoc rămas</span><span>Cumpărători din Europa</span><span>Brand personal pentru agenți</span><span>SEO imobiliar</span><span>Vizionări video</span><span>Clipuri pentru social media</span>
 <span>Lansări de proiecte</span><span>Stoc rămas</span><span>Cumpărători din Europa</span><span>Brand personal pentru agenți</span><span>SEO imobiliar</span><span>Vizionări video</span><span>Clipuri pentru social media</span>
 </div></div>
+
+<h2 id="marile-orase">Marketing imobiliar în marile orașe: București, Cluj-Napoca, Brașov, Constanța și Craiova</h2>
+<p>Piața nu arată la fel în toată țara. Potrivit Indicelui Imobiliare.ro din toamna lui 2026, doar câteva orașe trec de pragul de 2.000 de euro pe metru pătrat util, iar diferențele dintre ele cer mesaje de marketing diferite:</p>
+
+<div class="table-wrap bq-reveal">
+<table class="re-vs">
+<caption>Prețul mediu cerut pentru apartamente, septembrie 2026 (Indicele Imobiliare.ro)</caption>
+<thead><tr><th>Oraș</th><th>Preț mediu cerut</th><th>Ce funcționează în marketing</th></tr></thead>
+<tbody>
+<tr><td>Cluj-Napoca</td><td><strong>peste 3.300 €/mp</strong></td><td>Argumente de valoare pe termen lung: calitate, eficiență energetică, comunitate</td></tr>
+<tr><td>București</td><td>2.312 €/mp</td><td>Pagini pe cartiere și pe traseul real până la metrou, birou și școală</td></tr>
+<tr><td>Brașov</td><td>2.309 €/mp</td><td>Stil de viață și natură, plus cumpărătorii din București care caută a doua casă</td></tr>
+<tr><td>Craiova</td><td>2.142 €/mp</td><td>Prețul total și comparația cu chiria, pentru familii tinere</td></tr>
+<tr><td>Constanța</td><td>2.020 €/mp</td><td>Vedere la mare, randament din închiriere și cumpărători din diaspora</td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>Bucureștiul</strong> rămâne cea mai mare piață și cea mai aglomerată de proiecte: aici câștigă SEO-ul pe cartiere și clipurile care arată drumul real, nu randări. În <strong>Cluj-Napoca</strong>, unde prețurile sunt cele mai mari din țară, cumpărătorul cere argumente solide pentru fiecare euro. La <strong>Brașov</strong> și <strong>Constanța</strong>, o parte importantă din cumpărători vin din alt oraș sau din străinătate, deci vizionările video și campaniile țintite pe București și pe diaspora fac diferența. În <strong>Craiova</strong>, piața crește repede, iar proiectele care comunică clar prețul total și rata lunară se văd primele.</p>
 
 <h2 id="stocul-ramas">Începe cu locuințele pe care le ai de vândut</h2>
 <p>Imaginează-ți un ansamblu care a vândut repede apartamentele cu două camere din prima etapă. În ianuarie mai are disponibile în principal apartamente cu patru camere. Campania inițială poate aduce în continuare solicitări ieftine de la oameni atrași de prețul de lansare. Echipa de vânzări ajunge însă să explice, în fiecare apel, că acea locuință s-a vândut.</p>
@@ -401,6 +477,8 @@ seo:
 <p>Agentul închide vânzarea, dar nu poate suna oameni care nu au aflat niciodată de proprietate. Marketingul umple calendarul de vizionări, iar brandul personal al agentului îl face pe cumpărător să aleagă să vorbească cu el, nu cu altcineva.</p>
 <h3>Cum atrag cumpărători din străinătate pentru un proiect rezidențial?</h3>
 <p>Trimite plan cotat, o filmare continuă de la intrare până la fereastra livingului și actualizări datate ale lucrărilor, apoi oferă o vizionare video live cu un consultant. Începe cu o singură piață din care vin deja cereri și în a cărei limbă poți continua conversația.</p>
+<h3>Lucrați și cu dezvoltatori și agenții din Cluj-Napoca, Brașov, Constanța sau Craiova?</h3>
+<p>Da. MIA preia proiecte imobiliare din toată România, inclusiv din București, Cluj-Napoca, Brașov, Constanța și Craiova. Campaniile, paginile SEO și clipurile se construiesc pe orașul și cartierul proiectului, pentru că un cumpărător din Cluj caută altceva decât unul din Constanța.</p>
 <h3>Cu ce agenție de marketing imobiliar să lucrez în România?</h3>
 <p>Alege o agenție care pornește de la stocul tău, nu de la un pachet standard: care întreabă ce unități vrei să vinzi în 90 de zile, măsoară vizionările și contractele, nu doar click-urile, și produce conținut video pentru proiect și pentru agenți. MIA | Marketing in Action lucrează exact așa și oferă o primă analiză gratuită.</p>
 </div>
@@ -442,6 +520,6 @@ seo:
   </div>
 </div>
 
-<p class="sources"><small>Surse: <a href="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01102026-bp" rel="noopener">Eurostat, House Price Index T2 2026</a>, <a href="https://startupcafe.ro/tranzactiile-imobiliare-s-au-prabusit-in-romania-bucurestiul-in-scadere-cu-36-iar-intr-un-mare-judet-vanzarile-au-picat-cu-peste-60-analiza-109038" rel="noopener">ANCPI, date obținute de Storia (StartupCafe, octombrie 2026)</a>, <a href="https://market360.imobiliare.ro/wp-content/uploads/2026/04/Raport-T1_2026-copy.pdf" rel="noopener">Market 360, T1 2026</a>, <a href="https://www.imobiliare.ro/indicele-imobiliare-ro" rel="noopener">Indicele Imobiliare.ro</a>, <a href="https://www.capital.ro/piata-rezidentiala-incetineste-in-bucuresti-scadere-puternica-a-tranzactiilor-cu-apartamente.html" rel="noopener">Capital, piața rezidențială 2026</a>. Campaniile A și B sunt un scenariu ilustrativ MIA.</small></p>
+<p class="sources"><small>Surse: <a href="https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01102026-bp" rel="noopener">Eurostat, House Price Index T2 2026</a>, <a href="https://startupcafe.ro/tranzactiile-imobiliare-s-au-prabusit-in-romania-bucurestiul-in-scadere-cu-36-iar-intr-un-mare-judet-vanzarile-au-picat-cu-peste-60-analiza-109038" rel="noopener">ANCPI, date obținute de Storia (StartupCafe, octombrie 2026)</a>, <a href="https://market360.imobiliare.ro/wp-content/uploads/2026/04/Raport-T1_2026-copy.pdf" rel="noopener">Market 360, T1 2026</a>, <a href="https://www.imobiliare.ro/indicele-imobiliare-ro" rel="noopener">Indicele Imobiliare.ro</a>, <a href="https://www.capital.ro/piata-rezidentiala-incetineste-in-bucuresti-scadere-puternica-a-tranzactiilor-cu-apartamente.html" rel="noopener">Capital, piața rezidențială 2026</a>, <a href="https://www.wall-street.ro/articol/imobiliare/top-10-orase-cu-cele-mai-scumpe-locuinte-record-istoric-in-cluj-napoca.html" rel="noopener">Indicele Imobiliare.ro, top orașe (Wall-Street.ro)</a>. Campaniile A și B sunt un scenariu ilustrativ MIA.</small></p>
 
 <script src="/assets/budget-tools.js" defer></script>
