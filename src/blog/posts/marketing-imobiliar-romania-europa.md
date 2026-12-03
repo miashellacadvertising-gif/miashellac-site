@@ -451,7 +451,7 @@ seo:
 </div>
 
 <p>La MIA | Marketing in Action, încep discuția cu orice dezvoltator de la două întrebări. <strong>Ce locuințe vrei să vinzi în următoarele 90 de zile? Ce mai are nevoie să afle cumpărătorul ca să programeze o vizionare?</strong> De acolo construim tot restul: clipuri pentru social media, campanii Meta și Google, pagini de proiect optimizate SEO, materiale pentru agenți și evenimente de prezentare.</p>
-<p>Într-o colaborare pe termen lung, marketingul și vânzările analizează lunar stocul disponibil, vizionările și motivele amânării rezervărilor. Asta înseamnă buget mutat acolo unde vin contractele, nu acolo unde vin like-urile. Vezi și <a href="/portofoliu/">portofoliul MIA</a>, cu clipurile pe care le producem.</p>
+<p>Într-o colaborare pe termen lung, marketingul și vânzările analizează lunar stocul disponibil, vizionările și motivele amânării rezervărilor. Asta înseamnă buget mutat acolo unde vin contractele, nu acolo unde vin like-urile. Vezi și <a href="/portofoliu/">portofoliul MIA</a> sau vino să ne cunoști la <a href="/blog/agentie-de-marketing-bucuresti-cismigiu/">biroul nostru de lângă Cișmigiu</a>, cu clipurile pe care le producem.</p>
 
 <h2 id="test-2027">Este marketingul tău imobiliar pregătit pentru 2027?</h2>
 <div class="bq-tool bq-reveal">
