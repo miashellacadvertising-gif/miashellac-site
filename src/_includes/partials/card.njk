@@ -8,7 +8,7 @@
 {%- set summary = d.summary if isPress else d.excerpt %}
 {%- set enCard = lang == "en" %}
 <article class="card card--{{ variant or 'grid' }} reveal" data-cat="{{ cat }}" data-date="{{ d.date | isoDate }}">
-  <a class="card__media" href="{{ href }}"{% if isPress %} target="_blank" rel="noopener noreferrer"{% endif %} tabindex="-1" aria-hidden="true">
+  <a class="card__media" href="{{ href }}"{% if d.card_position %} style="--pos:{{ d.card_position }}"{% endif %}{% if isPress %} target="_blank" rel="noopener noreferrer"{% endif %} tabindex="-1" aria-hidden="true">
     {%- if img %}
       {% img img, alt, ("(min-width: 1000px) 60vw, 100vw" if variant == "lead" else "(min-width: 1000px) 33vw, (min-width: 640px) 50vw, 100vw"), "card__img", (variant == "lead") %}
     {%- else %}

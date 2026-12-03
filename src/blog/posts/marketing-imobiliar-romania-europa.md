@@ -1,11 +1,12 @@
 ---
-title: "Piața imobiliară în 2027: ce vinde un dezvoltator când cumpărătorul așteaptă"
+title: "Piața imobiliară 2027 și marketing imobiliar: ce vinde un dezvoltator când cumpărătorul așteaptă"
 subtitle: "Cifrele din România și Europa, 12 idei de marketing imobiliar pentru 2027 și de ce un agent bun de vânzări are nevoie, înainte de orice, de un marketing bun."
 slug: marketing-imobiliar-romania-europa
 status: published
 date: 2026-12-03T10:00:00+02:00
 category: mia-insights
-featured: false
+featured: true
+card_position: "20% center"
 author: "Iulia Andreea Petrică"
 cover: /assets/blog/piata-imobiliara-2027-marketing-imobiliar.webp
 cover_alt: "Piața imobiliară 2027: cine mai vinde? Prețuri sus, tranzacții jos. Câștigă proiectul cel mai ușor de ales."
@@ -27,7 +28,7 @@ seo:
   verbatim: true
   seo_title: "Marketing imobiliar 2027 în București, Cluj, Brașov, Constanța | MIA"
   meta_description: "Piața imobiliară 2027 în București, Cluj, Brașov, Constanța și Craiova: prețuri, tranzacții și idei de marketing imobiliar care aduc vizionări și contracte."
-  og_title: "Piața imobiliară în 2027: ce vinde un dezvoltator când cumpărătorul așteaptă"
+  og_title: "Cine mai vinde în 2027? Piața imobiliară și marketingul care aduce vizionări"
   og_description: "Prețuri în creștere, tranzacții în scădere. Ce vinde un dezvoltator în 2027 și cum aduce marketingul cumpărătorul la vizionare."
   published_time: "2026-12-03T10:00:00+02:00"
   modified_time: "2026-12-03T10:00:00+02:00"
@@ -43,7 +44,7 @@ seo:
       "@graph": [
         {
           "@type": "BlogPosting",
-          "headline": "Piața imobiliară în 2027: ce vinde un dezvoltator când cumpărătorul așteaptă",
+          "headline": "Piața imobiliară 2027 și marketing imobiliar: ce vinde un dezvoltator când cumpărătorul așteaptă",
           "description": "Piața imobiliară 2027 în București, Cluj, Brașov, Constanța și Craiova: prețuri, tranzacții și idei de marketing imobiliar care aduc vizionări și contracte.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-03T10:00:00+02:00",
@@ -168,7 +169,7 @@ seo:
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Piața imobiliară în 2027: ce vinde un dezvoltator când cumpărătorul așteaptă"
+              "name": "Piața imobiliară 2027 și marketing imobiliar: ce vinde un dezvoltator când cumpărătorul așteaptă"
             }
           ]
         },

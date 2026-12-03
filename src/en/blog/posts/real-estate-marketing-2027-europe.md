@@ -1,11 +1,12 @@
 ---
-title: "Real estate in 2027: what a developer sells while buyers wait"
+title: "Real estate marketing 2027: what developers sell while buyers wait"
 subtitle: "European and Romanian housing data, 12 real estate marketing ideas for 2027 and why even the best sales agent needs strong marketing first."
 slug: real-estate-marketing-2027-europe
 status: published
 date: 2026-12-03T10:00:00+02:00
 category: mia-insights
 featured: false
+card_position: "20% center"
 author: "Iulia Andreea Petrică"
 cover: /assets/blog/real-estate-marketing-2027-europe.webp
 cover_alt: "Real estate 2027: who still sells? Prices up, transactions down. The easiest project to choose wins."
@@ -27,7 +28,7 @@ seo:
   verbatim: true
   seo_title: "Real Estate Marketing 2027: London, France and Italy | MIA"
   meta_description: "Real estate marketing for 2027 in London, France and Italy: housing data, international buyers and 12 ideas that turn marketing into viewings and contracts."
-  og_title: "Real estate in 2027: what a developer sells while buyers wait"
+  og_title: "Who still sells in 2027? Real estate marketing that brings viewings"
   og_description: "Prices up, transactions down. What developers sell in 2027 and how marketing brings the buyer to the viewing."
   published_time: "2026-12-03T10:00:00+02:00"
   modified_time: "2026-12-03T10:00:00+02:00"
@@ -43,7 +44,7 @@ seo:
       "@graph": [
         {
           "@type": "BlogPosting",
-          "headline": "Real estate in 2027: what a developer sells while buyers wait",
+          "headline": "Real estate marketing 2027: what developers sell while buyers wait",
           "description": "Real estate marketing for 2027 in London, France and Italy: housing data, international buyers and 12 ideas that turn marketing into viewings and contracts.",
           "inLanguage": "en-GB",
           "datePublished": "2026-12-03T10:00:00+02:00",
@@ -168,7 +169,7 @@ seo:
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Real estate in 2027: what a developer sells while buyers wait"
+              "name": "Real estate marketing 2027: what developers sell while buyers wait"
             }
           ]
         },
