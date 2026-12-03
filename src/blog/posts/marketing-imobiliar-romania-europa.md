@@ -6,7 +6,7 @@ status: published
 date: 2026-12-03T10:00:00+02:00
 category: mia-insights
 featured: false
-author: "Diana Sima"
+author: "Iulia Andreea Petrică"
 cover: /assets/blog/piata-imobiliara-2027-marketing-imobiliar.webp
 cover_alt: "Piața imobiliară 2027: cine mai vinde? Prețuri sus, tranzacții jos. Câștigă proiectul cel mai ușor de ales."
 excerpt: "Prețurile cresc, tranzacțiile scad. Ce arată cifrele din România și Europa pentru 2027 și 12 idei de marketing imobiliar care aduc vizionări, nu doar like-uri."
@@ -58,9 +58,9 @@ seo:
           "mainEntityOfPage": "https://miashellac.com/blog/marketing-imobiliar-romania-europa/",
           "author": {
             "@type": "Person",
-            "name": "Diana Sima",
-            "jobTitle": "Co-fondatoare MIA | Marketing in Action",
-            "image": "https://miashellac.com/assets/blog/diana-sima-mia-marketing-in-action.webp",
+            "name": "Iulia Andreea Petrică",
+            "jobTitle": "CEO & Founder, MIA Shellac",
+            "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-mia-shellac.webp",
             "worksFor": {
               "@type": "Organization",
               "name": "MIA | Marketing in Action",
@@ -187,8 +187,8 @@ seo:
 <p class="lead">În decembrie, un cumpărător și un dezvoltator pot privi același apartament și pot avea două întrebări foarte diferite. Cumpărătorul se întreabă: <strong>„Dacă aștept până în primăvară, îl găsesc mai ieftin?”</strong> Dezvoltatorul se uită la bugetul pentru primul trimestru din 2027 și se întreabă: <strong>„Ce l-ar convinge pe omul acesta să revină la a doua vizionare?”</strong></p>
 
 <div class="re-byline">
-  <img src="/assets/blog/diana-sima-mia-marketing-in-action.webp" width="64" height="64" alt="Diana Sima, co-fondatoare MIA | Marketing in Action">
-  <p><strong>Diana Sima</strong>Co-fondatoare MIA | Marketing in Action · strategie de marketing imobiliar pentru dezvoltatori și agenții</p>
+  <img src="/assets/blog/iulia-andreea-petrica-mia-shellac.webp" width="64" height="64" alt="Iulia Andreea Petrică, CEO și fondatoare MIA Shellac">
+  <p><strong>Iulia Andreea Petrică</strong>CEO &amp; Founder, MIA Shellac | Marketing in Action</p>
 </div>
 
 <p>Răspunsul la a doua întrebare nu e o reducere de preț și nici încă un agent la telefon. Este <strong>marketingul imobiliar</strong> făcut pe stocul real, pe cifre reale și pe întrebările reale ale cumpărătorilor. În articolul acesta găsești ce arată piața în România și în Europa înainte de 2027, unde se pierd cumpărătorii între anunț și contract și 12 idei pe care le poți pune în practică din ianuarie.</p>
@@ -250,7 +250,7 @@ seo:
 
 <figure class="pullquote bq-reveal">
   <blockquote>Un agent vinde un apartament. Marketingul aduce oamenii care îl cumpără.</blockquote>
-  <figcaption>Diana Sima · MIA | Marketing in Action</figcaption>
+  <figcaption>Iulia Andreea Petrică · MIA Shellac</figcaption>
 </figure>
 
 <div class="re-ticker" aria-hidden="true"><div class="re-ticker__track">
@@ -433,12 +433,12 @@ seo:
 </section>
 
 <div class="re-author">
-  <img src="/assets/blog/diana-sima-mia-marketing-in-action.webp" width="120" height="120" loading="lazy" alt="Diana Sima, co-fondatoare MIA | Marketing in Action">
+  <img src="/assets/blog/iulia-andreea-petrica-mia-shellac.webp" width="120" height="120" loading="lazy" alt="Iulia Andreea Petrică, CEO și fondatoare MIA Shellac">
   <div>
     <p class="re-author__k">Despre autoare</p>
-    <p class="re-author__n">Diana Sima</p>
-    <p class="re-author__r">Co-fondatoare MIA | Marketing in Action</p>
-    <p>Lucrează în marketing imobiliar și e-commerce, cu experiență alături de One United Properties, Redport și R&amp;D Advisers. La MIA construiește strategii de marketing pentru dezvoltatori, agenții imobiliare și branduri care vor rezultate măsurabile: vizionări, clienți și contracte.</p>
+    <p class="re-author__n">Iulia Andreea Petrică</p>
+    <p class="re-author__r">CEO &amp; Founder, MIA Shellac | Marketing in Action</p>
+    <p>A lucrat în marketing imobiliar alături de One United Properties, Redport și R&amp;D Advisers. Ca fondatoare MIA Shellac, construiește strategii de marketing pentru dezvoltatori, agenții imobiliare și branduri care vor rezultate măsurabile: vizionări, clienți și contracte.</p>
   </div>
 </div>
 

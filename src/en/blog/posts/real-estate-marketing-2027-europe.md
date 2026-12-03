@@ -6,7 +6,7 @@ status: published
 date: 2026-12-03T10:00:00+02:00
 category: mia-insights
 featured: false
-author: "Diana Sima"
+author: "Iulia Andreea Petrică"
 cover: /assets/blog/real-estate-marketing-2027-europe.webp
 cover_alt: "Real estate 2027: who still sells? Prices up, transactions down. The easiest project to choose wins."
 excerpt: "Prices are rising, transactions are falling. What European housing data means for 2027, plus 12 real estate marketing ideas that bring viewings, not just likes."
@@ -58,9 +58,9 @@ seo:
           "mainEntityOfPage": "https://miashellac.com/en/blog/real-estate-marketing-2027-europe/",
           "author": {
             "@type": "Person",
-            "name": "Diana Sima",
-            "jobTitle": "Co-founder, MIA | Marketing in Action",
-            "image": "https://miashellac.com/assets/blog/diana-sima-mia-marketing-in-action.webp",
+            "name": "Iulia Andreea Petrică",
+            "jobTitle": "CEO & Founder, MIA Shellac",
+            "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-mia-shellac.webp",
             "worksFor": {
               "@type": "Organization",
               "name": "MIA | Marketing in Action",
@@ -187,8 +187,8 @@ seo:
 <p class="lead">In December, a buyer and a developer can look at the same apartment and ask two very different questions. The buyer wonders: <strong>“If I wait until spring, will I find it cheaper?”</strong> The developer looks at the budget for the first quarter of 2027 and asks: <strong>“What would convince this person to come back for a second viewing?”</strong></p>
 
 <div class="re-byline">
-  <img src="/assets/blog/diana-sima-mia-marketing-in-action.webp" width="64" height="64" alt="Diana Sima, co-founder of MIA | Marketing in Action">
-  <p><strong>Diana Sima</strong>Co-founder, MIA | Marketing in Action · real estate marketing strategy for developers and agencies</p>
+  <img src="/assets/blog/iulia-andreea-petrica-mia-shellac.webp" width="64" height="64" alt="Iulia Andreea Petrică, CEO and founder of MIA Shellac">
+  <p><strong>Iulia Andreea Petrică</strong>CEO &amp; Founder, MIA Shellac | Marketing in Action</p>
 </div>
 
 <p>The answer to the second question is not a price cut, and it is not one more agent on the phone. It is <strong>real estate marketing</strong> built on real inventory, real numbers and the real questions buyers ask. In this article you will find what the European housing market shows before 2027, where buyers drop off between the listing and the contract, and 12 ideas you can put to work from January.</p>
@@ -251,7 +251,7 @@ seo:
 
 <figure class="pullquote bq-reveal">
   <blockquote>An agent sells an apartment. Marketing brings the people who buy it.</blockquote>
-  <figcaption>Diana Sima · MIA | Marketing in Action</figcaption>
+  <figcaption>Iulia Andreea Petrică · MIA Shellac</figcaption>
 </figure>
 
 <div class="re-ticker" aria-hidden="true"><div class="re-ticker__track">
@@ -434,12 +434,12 @@ seo:
 </section>
 
 <div class="re-author">
-  <img src="/assets/blog/diana-sima-mia-marketing-in-action.webp" width="120" height="120" loading="lazy" alt="Diana Sima, co-founder of MIA | Marketing in Action">
+  <img src="/assets/blog/iulia-andreea-petrica-mia-shellac.webp" width="120" height="120" loading="lazy" alt="Iulia Andreea Petrică, CEO and founder of MIA Shellac">
   <div>
     <p class="re-author__k">About the author</p>
-    <p class="re-author__n">Diana Sima</p>
-    <p class="re-author__r">Co-founder, MIA | Marketing in Action</p>
-    <p>Diana works in real estate and e-commerce marketing, with experience alongside One United Properties, Redport and R&amp;D Advisers. At MIA she builds marketing strategies for developers, real estate agencies and brands that want measurable results: viewings, clients and contracts.</p>
+    <p class="re-author__n">Iulia Andreea Petrică</p>
+    <p class="re-author__r">CEO &amp; Founder, MIA Shellac | Marketing in Action</p>
+    <p>Iulia has worked in real estate marketing alongside One United Properties, Redport and R&amp;D Advisers. As founder of MIA Shellac, she builds marketing strategies for developers, real estate agencies and brands that want measurable results: viewings, clients and contracts.</p>
   </div>
 </div>
 
