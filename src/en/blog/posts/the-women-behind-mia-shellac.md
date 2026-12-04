@@ -36,7 +36,7 @@ seo:
   og_image_height: 630
   og_image_alt: "The women behind MIA: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador"
   keyword: "MIA Shellac founder"
-  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "MIA Shellac founder", "MIA Shellac co-founder", "MIA Shellac team", "Marketing in Action", "marketing agency Bucharest", "international marketing agency Romania", "women-led marketing agency", "about MIA Shellac"]
+  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "MIA Shellac founder", "MIA Shellac co-founder", "MIA Shellac team", "Marketing in Action", "marketing agency Bucharest", "international marketing agency Romania", "ASE Bucharest marketing", "women-led marketing agency", "about MIA Shellac"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -68,7 +68,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, MIA Shellac founder, MIA Shellac co-founder, MIA Shellac team, Marketing in Action, marketing agency Bucharest, international marketing agency Romania, women-led marketing agency, about MIA Shellac",
+          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, MIA Shellac founder, MIA Shellac co-founder, MIA Shellac team, Marketing in Action, marketing agency Bucharest, international marketing agency Romania, ASE Bucharest marketing, women-led marketing agency, about MIA Shellac",
           "about": [
             {
               "@id": "https://miashellac.com/#iulia-andreea-petrica"
@@ -211,6 +211,14 @@ seo:
             },
             {
               "@type": "Question",
+              "name": "What did the founders of MIA Shellac study?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Iulia Andreea Petrică and Diana Maria Sima both graduated from the Bucharest University of Economic Studies (ASE), with a bachelor’s and a master’s degree in marketing."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Does MIA Shellac work with clients outside Romania?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -245,7 +253,17 @@ seo:
           "knowsLanguage": [
             "ro",
             "en"
-          ]
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Academia de Studii Economice din București",
+            "alternateName": [
+              "ASE București",
+              "Bucharest University of Economic Studies"
+            ],
+            "url": "https://www.ase.ro/",
+            "sameAs": "https://en.wikipedia.org/wiki/Bucharest_University_of_Economic_Studies"
+          }
         },
         {
           "@type": "Person",
@@ -265,7 +283,17 @@ seo:
           "knowsLanguage": [
             "ro",
             "en"
-          ]
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Academia de Studii Economice din București",
+            "alternateName": [
+              "ASE București",
+              "Bucharest University of Economic Studies"
+            ],
+            "url": "https://www.ase.ro/",
+            "sameAs": "https://en.wikipedia.org/wiki/Bucharest_University_of_Economic_Studies"
+          }
         }
       ]
     }
@@ -313,22 +341,23 @@ seo:
 .fm-photo figcaption{font-size:13px;color:#7A5A3C;margin-top:10px;text-align:center}
 .fm-world{margin:30px 0;background:radial-gradient(ellipse at 50% 30%,#8E1A24,#2A070C);border-radius:6px;padding:24px 22px;color:#FBF6F1;text-align:center;overflow:hidden}
 .fm-world svg{width:100%;height:auto;display:block}
-.fm-world .route{stroke-dasharray:1;stroke-dashoffset:1}
+.fm-world .route,.fm-inf .route{stroke-dasharray:1;stroke-dashoffset:1}
 .fm-world p{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;margin:6px 0 0;color:#F6EBDD}
 .fm-team{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.fm-team div{background:linear-gradient(160deg,#5E0F18,#2A070C);color:#FBF6F1;padding:16px;border-radius:6px;border-top:3px solid #E0404C}.fm-team b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:18px}.fm-team span{display:block;font-size:13px;color:#F6E3A1;margin-top:4px}@media (max-width:640px){.fm-team{grid-template-columns:1fr 1fr}}
+.fm-inf{margin:26px 0;background:radial-gradient(ellipse at 50% 40%,#8E1A24,#2A070C);border-radius:6px;padding:18px 20px;text-align:center}.fm-inf svg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}.fm-inf p{font-family:'Playfair Display',serif;font-style:italic;font-size:19px;color:#F6EBDD;margin:4px 0 0}
 .fm-scene{border-left:3px solid #9E1B24;padding:6px 0 6px 20px;font-family:'Playfair Display',serif;font-size:20px;line-height:1.5;color:#3A0A10;margin:30px 0}
 .fm-rv{opacity:1}
 @supports (animation-timeline:view()){
  .fm-rv{animation:fmUp linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
  .fm-l{animation-name:fmL}.fm-r{animation-name:fmR}
- .fm-knot path,.fm-split svg path,.fm-world .route{animation:fmDraw linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+ .fm-knot path,.fm-split svg path,.fm-world .route,.fm-inf .route{animation:fmDraw linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
 }
-@supports not (animation-timeline:view()){.fm-knot path,.fm-split svg path,.fm-world .route{animation:fmDraw 2.4s 1s ease forwards}}
+@supports not (animation-timeline:view()){.fm-knot path,.fm-split svg path,.fm-world .route,.fm-inf .route{animation:fmDraw 2.4s 1s ease forwards}}
 @keyframes fmUp{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
 @keyframes fmL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
 @keyframes fmR{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
 @media (max-width:640px){.fm-duo{grid-template-columns:1fr}.fm-knot{display:none}.fm-split{grid-template-columns:1fr}.fm-split svg{height:50px}}
-@media (prefers-reduced-motion:reduce){.fm-hero *,.fm-rv,.fm-knot path,.fm-split svg path,.fm-world .route{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){.fm-hero *,.fm-rv,.fm-knot path,.fm-split svg path,.fm-world .route,.fm-inf .route{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
 </style>
 <p class="lead">Before MIA Shellac existed, <strong>Iulia Andreea Petrică</strong> and <strong>Diana Maria Sima</strong> were already working together. Iulia brought the strategy and the questions for the client. Diana had the instinct to sense which part of a conversation deserved to become a reel. When Iulia created <strong>MIA Shellac | Marketing in Action</strong>, she already knew who she wanted by her side: Diana became co-founder and the face of the agency.</p>
 
@@ -339,10 +368,11 @@ seo:
 <rect width="1800" height="1000" fill="url(#fmBg)"/>
 <circle cx="540" cy="400" r="420" fill="rgba(246,227,161,.07)"/><circle cx="1300" cy="380" r="420" fill="rgba(246,227,161,.06)"/>
 <path class="dot" d="M -40 620.0 C 450.0 50.0, 1260.0 20.0, 1840 450.0" fill="none" stroke="rgba(240,180,172,.3)" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
-<g fill="none" stroke-linecap="round"><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 795.8777777777777 295.1666666666667 C 867.8222222222222 352.72222222222223, 990.1277777777779 295.1666666666667, 961.35 223.22222222222223 C 932.5722222222223 158.4722222222222, 824.6555555555556 172.8611111111111, 853.4333333333334 252.0 C 882.2111111111111 323.94444444444446, 1026.1000000000001 323.94444444444446, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#E0404C" stroke-width="18" opacity=".5" filter="url(#fmG)"/><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 795.8777777777777 295.1666666666667 C 867.8222222222222 352.72222222222223, 990.1277777777779 295.1666666666667, 961.35 223.22222222222223 C 932.5722222222223 158.4722222222222, 824.6555555555556 172.8611111111111, 853.4333333333334 252.0 C 882.2111111111111 323.94444444444446, 1026.1000000000001 323.94444444444446, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="url(#fmRib)" stroke-width="9"/><path class="shine" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 795.8777777777777 295.1666666666667 C 867.8222222222222 352.72222222222223, 990.1277777777779 295.1666666666667, 961.35 223.22222222222223 C 932.5722222222223 158.4722222222222, 824.6555555555556 172.8611111111111, 853.4333333333334 252.0 C 882.2111111111111 323.94444444444446, 1026.1000000000001 323.94444444444446, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#FFE3DC" stroke-width="5"/></g>
+<g fill="none" stroke-linecap="round"><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 866.0236111111111 288.69166666666666 C 881.3118055555556 270.34583333333336, 890.4847222222222 258.1152777777778, 896.6 252.0 C 933.2916666666667 203.07777777777778, 1000.5597222222223 200.02013888888888, 1000.5597222222223 252.0 C 1000.5597222222223 303.9798611111111, 933.2916666666667 300.9222222222222, 896.6 252.0 C 859.9083333333333 203.07777777777778, 792.6402777777778 200.02013888888888, 792.6402777777778 252.0 C 792.6402777777778 303.9798611111111, 859.9083333333333 300.9222222222222, 896.6 252.0 C 933.2916666666667 300.9222222222222, 1006.6750000000001 349.84444444444443, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#E0404C" stroke-width="18" opacity=".5" filter="url(#fmG)"/><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 866.0236111111111 288.69166666666666 C 881.3118055555556 270.34583333333336, 890.4847222222222 258.1152777777778, 896.6 252.0 C 933.2916666666667 203.07777777777778, 1000.5597222222223 200.02013888888888, 1000.5597222222223 252.0 C 1000.5597222222223 303.9798611111111, 933.2916666666667 300.9222222222222, 896.6 252.0 C 859.9083333333333 203.07777777777778, 792.6402777777778 200.02013888888888, 792.6402777777778 252.0 C 792.6402777777778 303.9798611111111, 859.9083333333333 300.9222222222222, 896.6 252.0 C 933.2916666666667 300.9222222222222, 1006.6750000000001 349.84444444444443, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="url(#fmRib)" stroke-width="9"/><path class="shine" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 866.0236111111111 288.69166666666666 C 881.3118055555556 270.34583333333336, 890.4847222222222 258.1152777777778, 896.6 252.0 C 933.2916666666667 203.07777777777778, 1000.5597222222223 200.02013888888888, 1000.5597222222223 252.0 C 1000.5597222222223 303.9798611111111, 933.2916666666667 300.9222222222222, 896.6 252.0 C 859.9083333333333 203.07777777777778, 792.6402777777778 200.02013888888888, 792.6402777777778 252.0 C 792.6402777777778 303.9798611111111, 859.9083333333333 300.9222222222222, 896.6 252.0 C 933.2916666666667 300.9222222222222, 1006.6750000000001 349.84444444444443, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#FFE3DC" stroke-width="5"/></g>
 <image class="p" href="/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac-cutout.webp" x="40" y="30" width="895" height="992"/>
 <image class="p p2" href="/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac-cutout.webp" x="880" y="43.3" width="880" height="979"/>
 <path class="tie" pathLength="1" d="M 386.32000000000005 885.2344444444444 A 11.182222222222222 21.665555555555553 0 1 0 386.32000000000005 928.5655555555555 A 11.182222222222222 21.665555555555553 0 1 0 386.32000000000005 885.2344444444444 M 393.0293333333334 922.0658888888888 C 408.68444444444447 941.5648888888888, 391.91111111111115 950.2311111111111, 413.1573333333334 958.8973333333333 M 393.0293333333334 922.0658888888888 C 415.3937777777778 930.7321111111111, 422.10311111111116 945.898, 426.576 941.5648888888888 M 1211.52 946.6544444444445 A 11.182222222222222 21.665555555555553 0 1 0 1211.52 989.9855555555556 A 11.182222222222222 21.665555555555553 0 1 0 1211.52 946.6544444444445 M 1218.2293333333332 983.4858888888889 C 1233.8844444444444 1002.9848888888889, 1217.111111111111 1011.6511111111112, 1238.3573333333334 1020.3173333333334 M 1218.2293333333332 983.4858888888889 C 1240.5937777777779 992.1521111111111, 1247.303111111111 1007.3180000000001, 1251.776 1002.9848888888889" fill="none" stroke="#C42A36" stroke-width="5" stroke-linecap="round"/>
+<image class="lg" href="/assets/mia-logo.png" x="1640" y="30" width="120" height="120" clip-path="circle(60px at 60px 60px)"/>
 <g class="tag t1"><rect x="60" y="700" width="380" height="90" fill="rgba(30,6,10,.7)"/><rect x="60" y="700" width="4" height="90" fill="#D8B98A"/><text x="84" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Iulia Andreea Petrică</text><text x="84" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">FOUNDER &amp; CEO</text></g>
 <g class="tag t2"><rect x="1180" y="700" width="560" height="90" fill="rgba(30,6,10,.7)"/><rect x="1180" y="700" width="4" height="90" fill="#D8B98A"/><text x="1204" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Diana Maria Sima</text><text x="1204" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">CO-FOUNDER &amp; BRAND AMBASSADOR</text></g>
 </svg></figure>
@@ -353,6 +383,7 @@ seo:
 <li><a href="#iulia-andreea-petrica">Iulia Andreea Petrică, founder of MIA Shellac</a></li>
 <li><a href="#diana-maria-sima">Diana Maria Sima, co-founder and the face of MIA Shellac</a></li>
 <li><a href="#a-decade-apart">A decade apart: millennial and Gen Z</a></li>
+<li><a href="#ase">Marketing to the power of infinity: ASE Bucharest</a></li>
 <li><a href="#team">Behind MIA: a whole team</a></li>
 <li><a href="#international">Why we wanted to work internationally from day one</a></li>
 <li><a href="#faq">FAQ</a></li>
@@ -383,6 +414,12 @@ seo:
 <svg viewBox="0 0 60 200" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 30 C 40 30, 20 100, 30 100 C 40 100, 20 170, 60 170" fill="none" stroke="#9E1B24" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
 <div class="c fm-rv fm-r"><b>Diana</b><small>Gen Z · The how</small><p>She can listen to that message and find the opening line of a reel. She senses <strong>how</strong> to open the conversation so that people stay to listen.</p></div>
 </div>
+
+<h2 id="ase">Marketing to the power of infinity: ASE Bucharest</h2>
+<p>We both graduated from the <strong>Bucharest University of Economic Studies (ASE)</strong>, with a <strong>bachelor's and a master's degree in marketing</strong>. At ASE we learned why a brand works. In the field, with entrepreneurs, we learned how. The bachelor's gave us the foundations, the master's gave us strategy, and our daily work turned both into results for our clients.</p>
+<div class="fm-inf fm-rv"><svg viewBox="0 0 600 220" aria-hidden="true"><path class="route" pathLength="1" d="M300 110 C 340 50, 450 45, 450 110 C 450 175, 340 170, 300 110 C 260 50, 150 45, 150 110 C 150 175, 260 170, 300 110" fill="none" stroke="#E0404C" stroke-width="10" stroke-linecap="round"/>
+<g font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3" fill="#F6E3A1" text-anchor="middle"><text x="150" y="205">BACHELOR'S</text><text x="450" y="205">MASTER</text><text x="300" y="30">MARKETING · ASE BUCHAREST</text></g></svg><p>Bachelor’s and master’s in marketing. Marketing to the power of infinity.</p></div>
+<p>That is why, in our story, the loop of the red thread between us draws an <strong>infinity</strong> sign. Marketing to the power of infinity: we keep learning, keep testing, keep growing.</p>
 
 <h2 id="team">Behind MIA: a whole team</h2>
 <p>Iulia and Diana are the two ends of the thread. Between them, it runs through the people who keep MIA moving every day: strategists, designers, video creators, ads specialists and web people. Every project has a dedicated team, and every brand gets the same attention, from the first question to the last frame we film.</p>
@@ -417,6 +454,8 @@ seo:
 <p>Iulia Andreea Petrică is the Founder and CEO of MIA Shellac. She runs the agency, builds brand strategy and works directly with entrepreneurs on the positioning and identity of their brands.</p>
 <h3>Who is Diana Maria Sima?</h3>
 <p>Diana Maria Sima is Co-founder and Brand Ambassador of MIA Shellac, the face and voice of the agency in its video content. She works with short-form video, tests new digital tools and brings a Gen Z perspective to the team.</p>
+<h3>What did the founders of MIA Shellac study?</h3>
+<p>Iulia Andreea Petrică and Diana Maria Sima both graduated from the Bucharest University of Economic Studies (ASE), with a bachelor’s and a master’s degree in marketing.</p>
 <h3>Does MIA Shellac work with clients outside Romania?</h3>
 <p>Yes. We already run international projects and want more: we work with entrepreneurs from other countries, help Romanian brands present themselves to new audiences and act as the marketing partner in Romania for international projects.</p>
 <h3>Where is the MIA Shellac office?</h3>

@@ -36,7 +36,7 @@ seo:
   og_image_height: 630
   og_image_alt: "Fetele din spatele MIA: Iulia Andreea Petrică, fondatoare și CEO, și Diana Maria Sima, co-fondatoare și brand ambassador"
   keyword: "Iulia Andreea Petrică"
-  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "fondatoare MIA Shellac", "co-fondatoare MIA Shellac", "echipa MIA Shellac", "Marketing in Action", "agenție de marketing București", "agenție de marketing internațională", "femei antreprenor marketing", "despre noi MIA Shellac"]
+  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "fondatoare MIA Shellac", "co-fondatoare MIA Shellac", "echipa MIA Shellac", "Marketing in Action", "agenție de marketing București", "agenție de marketing internațională", "ASE București marketing", "absolvente ASE", "femei antreprenor marketing", "despre noi MIA Shellac"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -68,7 +68,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, fondatoare MIA Shellac, co-fondatoare MIA Shellac, echipa MIA Shellac, Marketing in Action, agenție de marketing București, agenție de marketing internațională, femei antreprenor marketing, despre noi MIA Shellac",
+          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, fondatoare MIA Shellac, co-fondatoare MIA Shellac, echipa MIA Shellac, Marketing in Action, agenție de marketing București, agenție de marketing internațională, ASE București marketing, absolvente ASE, femei antreprenor marketing, despre noi MIA Shellac",
           "about": [
             {
               "@id": "https://miashellac.com/#iulia-andreea-petrica"
@@ -211,6 +211,14 @@ seo:
             },
             {
               "@type": "Question",
+              "name": "Ce studii au fondatoarele MIA Shellac?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Iulia Andreea Petrică și Diana Maria Sima au absolvit amândouă Academia de Studii Economice din București (ASE), cu licență și master în marketing."
+              }
+            },
+            {
+              "@type": "Question",
               "name": "Lucrează MIA Shellac și cu clienți din alte țări?",
               "acceptedAnswer": {
                 "@type": "Answer",
@@ -245,7 +253,17 @@ seo:
           "knowsLanguage": [
             "ro",
             "en"
-          ]
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Academia de Studii Economice din București",
+            "alternateName": [
+              "ASE București",
+              "Bucharest University of Economic Studies"
+            ],
+            "url": "https://www.ase.ro/",
+            "sameAs": "https://en.wikipedia.org/wiki/Bucharest_University_of_Economic_Studies"
+          }
         },
         {
           "@type": "Person",
@@ -265,7 +283,17 @@ seo:
           "knowsLanguage": [
             "ro",
             "en"
-          ]
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Academia de Studii Economice din București",
+            "alternateName": [
+              "ASE București",
+              "Bucharest University of Economic Studies"
+            ],
+            "url": "https://www.ase.ro/",
+            "sameAs": "https://en.wikipedia.org/wiki/Bucharest_University_of_Economic_Studies"
+          }
         }
       ]
     }
@@ -313,22 +341,23 @@ seo:
 .fm-photo figcaption{font-size:13px;color:#7A5A3C;margin-top:10px;text-align:center}
 .fm-world{margin:30px 0;background:radial-gradient(ellipse at 50% 30%,#8E1A24,#2A070C);border-radius:6px;padding:24px 22px;color:#FBF6F1;text-align:center;overflow:hidden}
 .fm-world svg{width:100%;height:auto;display:block}
-.fm-world .route{stroke-dasharray:1;stroke-dashoffset:1}
+.fm-world .route,.fm-inf .route{stroke-dasharray:1;stroke-dashoffset:1}
 .fm-world p{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;margin:6px 0 0;color:#F6EBDD}
 .fm-team{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.fm-team div{background:linear-gradient(160deg,#5E0F18,#2A070C);color:#FBF6F1;padding:16px;border-radius:6px;border-top:3px solid #E0404C}.fm-team b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:18px}.fm-team span{display:block;font-size:13px;color:#F6E3A1;margin-top:4px}@media (max-width:640px){.fm-team{grid-template-columns:1fr 1fr}}
+.fm-inf{margin:26px 0;background:radial-gradient(ellipse at 50% 40%,#8E1A24,#2A070C);border-radius:6px;padding:18px 20px;text-align:center}.fm-inf svg{width:100%;max-width:560px;height:auto;display:block;margin:0 auto}.fm-inf p{font-family:'Playfair Display',serif;font-style:italic;font-size:19px;color:#F6EBDD;margin:4px 0 0}
 .fm-scene{border-left:3px solid #9E1B24;padding:6px 0 6px 20px;font-family:'Playfair Display',serif;font-size:20px;line-height:1.5;color:#3A0A10;margin:30px 0}
 .fm-rv{opacity:1}
 @supports (animation-timeline:view()){
  .fm-rv{animation:fmUp linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
  .fm-l{animation-name:fmL}.fm-r{animation-name:fmR}
- .fm-knot path,.fm-split svg path,.fm-world .route{animation:fmDraw linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
+ .fm-knot path,.fm-split svg path,.fm-world .route,.fm-inf .route{animation:fmDraw linear both;animation-timeline:view();animation-range:entry 20% cover 45%}
 }
-@supports not (animation-timeline:view()){.fm-knot path,.fm-split svg path,.fm-world .route{animation:fmDraw 2.4s 1s ease forwards}}
+@supports not (animation-timeline:view()){.fm-knot path,.fm-split svg path,.fm-world .route,.fm-inf .route{animation:fmDraw 2.4s 1s ease forwards}}
 @keyframes fmUp{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
 @keyframes fmL{from{opacity:0;transform:translateX(-60px)}to{opacity:1;transform:none}}
 @keyframes fmR{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:none}}
 @media (max-width:640px){.fm-duo{grid-template-columns:1fr}.fm-knot{display:none}.fm-split{grid-template-columns:1fr}.fm-split svg{height:50px}}
-@media (prefers-reduced-motion:reduce){.fm-hero *,.fm-rv,.fm-knot path,.fm-split svg path,.fm-world .route{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
+@media (prefers-reduced-motion:reduce){.fm-hero *,.fm-rv,.fm-knot path,.fm-split svg path,.fm-world .route,.fm-inf .route{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
 </style>
 <p class="lead">Înainte să existe MIA Shellac, <strong>Iulia Andreea Petrică</strong> și <strong>Diana Maria Sima</strong> lucrau deja împreună. Iulia venea cu strategia și cu întrebările pentru client. Diana avea instinctul de a simți ce parte dintr-o conversație merită transformată într-un reel. Când Iulia a creat <strong>MIA Shellac | Marketing in Action</strong>, știa deja pe cine își dorește alături: Diana a devenit co-fondatoare și imaginea agenției.</p>
 
@@ -339,10 +368,11 @@ seo:
 <rect width="1800" height="1000" fill="url(#fmBg)"/>
 <circle cx="540" cy="400" r="420" fill="rgba(246,227,161,.07)"/><circle cx="1300" cy="380" r="420" fill="rgba(246,227,161,.06)"/>
 <path class="dot" d="M -40 620.0 C 450.0 50.0, 1260.0 20.0, 1840 450.0" fill="none" stroke="rgba(240,180,172,.3)" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
-<g fill="none" stroke-linecap="round"><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 795.8777777777777 295.1666666666667 C 867.8222222222222 352.72222222222223, 990.1277777777779 295.1666666666667, 961.35 223.22222222222223 C 932.5722222222223 158.4722222222222, 824.6555555555556 172.8611111111111, 853.4333333333334 252.0 C 882.2111111111111 323.94444444444446, 1026.1000000000001 323.94444444444446, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#E0404C" stroke-width="18" opacity=".5" filter="url(#fmG)"/><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 795.8777777777777 295.1666666666667 C 867.8222222222222 352.72222222222223, 990.1277777777779 295.1666666666667, 961.35 223.22222222222223 C 932.5722222222223 158.4722222222222, 824.6555555555556 172.8611111111111, 853.4333333333334 252.0 C 882.2111111111111 323.94444444444446, 1026.1000000000001 323.94444444444446, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="url(#fmRib)" stroke-width="9"/><path class="shine" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 795.8777777777777 295.1666666666667 C 867.8222222222222 352.72222222222223, 990.1277777777779 295.1666666666667, 961.35 223.22222222222223 C 932.5722222222223 158.4722222222222, 824.6555555555556 172.8611111111111, 853.4333333333334 252.0 C 882.2111111111111 323.94444444444446, 1026.1000000000001 323.94444444444446, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#FFE3DC" stroke-width="5"/></g>
+<g fill="none" stroke-linecap="round"><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 866.0236111111111 288.69166666666666 C 881.3118055555556 270.34583333333336, 890.4847222222222 258.1152777777778, 896.6 252.0 C 933.2916666666667 203.07777777777778, 1000.5597222222223 200.02013888888888, 1000.5597222222223 252.0 C 1000.5597222222223 303.9798611111111, 933.2916666666667 300.9222222222222, 896.6 252.0 C 859.9083333333333 203.07777777777778, 792.6402777777778 200.02013888888888, 792.6402777777778 252.0 C 792.6402777777778 303.9798611111111, 859.9083333333333 300.9222222222222, 896.6 252.0 C 933.2916666666667 300.9222222222222, 1006.6750000000001 349.84444444444443, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#E0404C" stroke-width="18" opacity=".5" filter="url(#fmG)"/><path class="th" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 866.0236111111111 288.69166666666666 C 881.3118055555556 270.34583333333336, 890.4847222222222 258.1152777777778, 896.6 252.0 C 933.2916666666667 203.07777777777778, 1000.5597222222223 200.02013888888888, 1000.5597222222223 252.0 C 1000.5597222222223 303.9798611111111, 933.2916666666667 300.9222222222222, 896.6 252.0 C 859.9083333333333 203.07777777777778, 792.6402777777778 200.02013888888888, 792.6402777777778 252.0 C 792.6402777777778 303.9798611111111, 859.9083333333333 300.9222222222222, 896.6 252.0 C 933.2916666666667 300.9222222222222, 1006.6750000000001 349.84444444444443, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="url(#fmRib)" stroke-width="9"/><path class="shine" pathLength="1" d="M -80 653.2444444444445 C -24.13333333333334 550.4666666666667, 410.0 519.2222222222222, 866.0236111111111 288.69166666666666 C 881.3118055555556 270.34583333333336, 890.4847222222222 258.1152777777778, 896.6 252.0 C 933.2916666666667 203.07777777777778, 1000.5597222222223 200.02013888888888, 1000.5597222222223 252.0 C 1000.5597222222223 303.9798611111111, 933.2916666666667 300.9222222222222, 896.6 252.0 C 859.9083333333333 203.07777777777778, 792.6402777777778 200.02013888888888, 792.6402777777778 252.0 C 792.6402777777778 303.9798611111111, 859.9083333333333 300.9222222222222, 896.6 252.0 C 933.2916666666667 300.9222222222222, 1006.6750000000001 349.84444444444443, 1398.0 437.0 C 1731.0 519.2222222222222, 1740 450.0, 1880 50.0" stroke="#FFE3DC" stroke-width="5"/></g>
 <image class="p" href="/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac-cutout.webp" x="40" y="30" width="895" height="992"/>
 <image class="p p2" href="/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac-cutout.webp" x="880" y="43.3" width="880" height="979"/>
 <path class="tie" pathLength="1" d="M 386.32000000000005 885.2344444444444 A 11.182222222222222 21.665555555555553 0 1 0 386.32000000000005 928.5655555555555 A 11.182222222222222 21.665555555555553 0 1 0 386.32000000000005 885.2344444444444 M 393.0293333333334 922.0658888888888 C 408.68444444444447 941.5648888888888, 391.91111111111115 950.2311111111111, 413.1573333333334 958.8973333333333 M 393.0293333333334 922.0658888888888 C 415.3937777777778 930.7321111111111, 422.10311111111116 945.898, 426.576 941.5648888888888 M 1211.52 946.6544444444445 A 11.182222222222222 21.665555555555553 0 1 0 1211.52 989.9855555555556 A 11.182222222222222 21.665555555555553 0 1 0 1211.52 946.6544444444445 M 1218.2293333333332 983.4858888888889 C 1233.8844444444444 1002.9848888888889, 1217.111111111111 1011.6511111111112, 1238.3573333333334 1020.3173333333334 M 1218.2293333333332 983.4858888888889 C 1240.5937777777779 992.1521111111111, 1247.303111111111 1007.3180000000001, 1251.776 1002.9848888888889" fill="none" stroke="#C42A36" stroke-width="5" stroke-linecap="round"/>
+<image class="lg" href="/assets/mia-logo.png" x="1640" y="30" width="120" height="120" clip-path="circle(60px at 60px 60px)"/>
 <g class="tag t1"><rect x="60" y="700" width="380" height="90" fill="rgba(30,6,10,.7)"/><rect x="60" y="700" width="4" height="90" fill="#D8B98A"/><text x="84" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Iulia Andreea Petrică</text><text x="84" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">FONDATOARE &amp; CEO</text></g>
 <g class="tag t2"><rect x="1180" y="700" width="560" height="90" fill="rgba(30,6,10,.7)"/><rect x="1180" y="700" width="4" height="90" fill="#D8B98A"/><text x="1204" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Diana Maria Sima</text><text x="1204" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">CO-FONDATOARE &amp; BRAND AMBASSADOR</text></g>
 </svg></figure>
@@ -353,6 +383,7 @@ seo:
 <li><a href="#iulia-andreea-petrica">Iulia Andreea Petrică, fondatoarea MIA Shellac</a></li>
 <li><a href="#diana-maria-sima">Diana Maria Sima, co-fondatoare și imaginea MIA Shellac</a></li>
 <li><a href="#un-deceniu">Un deceniu între ele: millennial și Gen Z</a></li>
+<li><a href="#ase">Marketing la puterea infinit: ASE București</a></li>
 <li><a href="#echipa">În spatele MIA: o echipă întreagă</a></li>
 <li><a href="#international">De ce ne-am dorit, de la început, să lucrăm internațional</a></li>
 <li><a href="#intrebari-frecvente">Întrebări frecvente</a></li>
@@ -383,6 +414,12 @@ seo:
 <svg viewBox="0 0 60 200" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 30 C 40 30, 20 100, 30 100 C 40 100, 20 170, 60 170" fill="none" stroke="#9E1B24" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
 <div class="c fm-rv fm-r"><b>Diana</b><small>Gen Z · Cum</small><p>Poate asculta acel mesaj și poate găsi prima replică a unui reel. Simte <strong>cum</strong> să deschidă conversația, astfel încât oamenii să rămână să-l asculte.</p></div>
 </div>
+
+<h2 id="ase">Marketing la puterea infinit: ASE București</h2>
+<p>Amândouă am absolvit <strong>Academia de Studii Economice din București (ASE)</strong>, cu <strong>licență și master în marketing</strong>. La ASE am învățat de ce funcționează un brand. Pe teren, cu antreprenorii, am învățat cum. Licența ne-a dat bazele, masterul ne-a dat strategia, iar munca de zi cu zi le-a transformat în rezultate pentru clienți.</p>
+<div class="fm-inf fm-rv"><svg viewBox="0 0 600 220" aria-hidden="true"><path class="route" pathLength="1" d="M300 110 C 340 50, 450 45, 450 110 C 450 175, 340 170, 300 110 C 260 50, 150 45, 150 110 C 150 175, 260 170, 300 110" fill="none" stroke="#E0404C" stroke-width="10" stroke-linecap="round"/>
+<g font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3" fill="#F6E3A1" text-anchor="middle"><text x="150" y="205">LICENȚĂ</text><text x="450" y="205">MASTER</text><text x="300" y="30">MARKETING · ASE BUCUREȘTI</text></g></svg><p>Licență și master în marketing. Marketing la puterea infinit.</p></div>
+<p>De aceea, în povestea noastră, bucla firului roșu dintre noi desenează un <strong>infinit</strong>. Marketing la puterea infinit: învățăm continuu, testăm continuu, creștem continuu.</p>
 
 <h2 id="echipa">În spatele MIA: o echipă întreagă</h2>
 <p>Iulia și Diana sunt capetele firului. Între ele, firul trece prin oamenii care fac MIA să se miște în fiecare zi: strategi, designeri, creatori video, specialiști în reclame și oameni de web. Fiecare proiect are o echipă dedicată, iar fiecare brand primește aceeași atenție, de la prima întrebare până la ultimul cadru filmat.</p>
@@ -417,6 +454,8 @@ seo:
 <p>Iulia Andreea Petrică este fondatoarea și CEO-ul MIA Shellac. Conduce agenția, construiește strategia de brand și lucrează direct cu antreprenorii la poziționarea și identitatea brandurilor lor.</p>
 <h3>Cine este Diana Maria Sima?</h3>
 <p>Diana Maria Sima este co-fondatoare și brand ambassador MIA Shellac, imaginea și vocea agenției în conținutul video. Lucrează cu formate video scurte, testează instrumente digitale noi și aduce în echipă perspectiva Gen Z.</p>
+<h3>Ce studii au fondatoarele MIA Shellac?</h3>
+<p>Iulia Andreea Petrică și Diana Maria Sima au absolvit amândouă Academia de Studii Economice din București (ASE), cu licență și master în marketing.</p>
 <h3>Lucrează MIA Shellac și cu clienți din alte țări?</h3>
 <p>Da. Avem deja proiecte internaționale și ne dorim mai multe: lucrăm cu antreprenori din alte țări, ajutăm branduri românești să se prezinte unui public nou și suntem partenerul de marketing din România pentru proiecte internaționale.</p>
 <h3>Unde se află biroul MIA Shellac?</h3>
