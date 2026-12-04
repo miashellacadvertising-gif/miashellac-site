@@ -227,7 +227,7 @@ seo:
 </nav>
 
 <h2 id="beverly-hills">A început în Beverly Hills</h2>
-<p>Primul capăt al firului este în <strong>Beverly Hills</strong>, sub un soare care apune auriu peste palmieri. Acolo s-a născut <strong>Manicure in Action</strong>: un brand despre răbdare, precizie și grija pentru cel mai mic detaliu. Pentru că o manichiură perfectă nu se face în grabă. Se face strat cu strat.</p>
+<p>Primul capăt al firului este în <strong>Beverly Hills</strong>, sub un soare care apune auriu peste palmieri. Acolo s-a născut <strong>Manicure in Action</strong>: un concept de frumusețe pe patru roți, care nu aștepta să fie căutat. Pleca la drum și ajungea la oameni, aducându-le frumusețea, confortul și puțină grijă chiar la ușă. Un brand despre răbdare și precizie, pentru că o manichiură perfectă nu se face în grabă. Se face strat cu strat.</p>
 <p>Apoi firul a tras. Ne-a purtat peste ocean, până în România. Și aici am înțeles că tot ce făceam pentru o mână putem face pentru un brand întreg: să-l îngrijim, să-l facem să strălucească, să-l facem să reziste. Așa am devenit <strong>Marketing in Action</strong>. Am păstrat <strong>MIA</strong>. Am păstrat <strong>Shellac</strong>. Și am păstrat firul.</p>
 <figure class="re-figure" style="margin:28px auto;max-width:420px"><video src="/assets/blog/panglica-burgundy-mia-shellac.mp4" autoplay muted loop playsinline style="width:100%;border-radius:4px;display:block"></video><figcaption style="font-size:13px;color:#7A5A3C;margin-top:8px">Firul roșu: panglica burgundy care trece prin fiecare brand MIA.</figcaption></figure>
 
@@ -244,7 +244,7 @@ seo:
 </ul>
 
 <h2 id="usa-rosie">Ușa roșie de lângă Cișmigiu</h2>
-<p>Iar firul ne-a adus aici: la o <strong>ușă roșie</strong> pe <strong>Strada Sfântul Constantin 24</strong>, în Sector 1, la câțiva pași de Parcul Cișmigiu. Nu am ales-o noi. Ne-a ales ea. De atunci, le spunem clienților un singur lucru: <em>„Caută ușa roșie.”</em></p>
+<p>Iar firul ne-a adus aici: la o <strong>ușă roșie</strong> pe <strong>Strada Sfântul Constantin 24</strong>, în Sector 1, la câțiva pași de Parcul Cișmigiu. Cândva, MIA ducea frumusețea la ușa oamenilor. Acum firul îi aduce pe oameni la ușa noastră. Nu am ales-o noi. Ne-a ales ea. De atunci, le spunem clienților un singur lucru: <em>„Caută ușa roșie.”</em></p>
 <p>Despre birou, servicii și pachete am scris pe larg în articolul <a href="/blog/agentie-de-marketing-bucuresti-cismigiu/">Agenție de marketing în București: MIA Shellac, la ușa roșie de lângă Cișmigiu</a>.</p>
 <p class="re-ctas"><a class="bq-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" target="_blank" rel="noopener">Deschide în Google Maps</a> <a class="bq-btn bq-btn--ghost" href="https://waze.com/ul?ll=44.4364235,26.0853905&amp;navigate=yes" target="_blank" rel="noopener">Navighează cu Waze</a> <a class="bq-btn bq-btn--ghost" href="tel:+40755108889">Sună: 0755 108 889</a></p>
 

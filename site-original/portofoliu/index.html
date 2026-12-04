@@ -88,8 +88,24 @@ html[lang=ro] [data-en]{display:none!important}
 html[lang=en] [data-ro]{display:none!important}
 .photo{min-height:0!important;aspect-ratio:1672/941;background-position:center!important;background-size:cover!important;margin-top:30px}.photo:after{display:none}.photo h2{display:none}
 </style>
+<style>
+.mia-progress{position:fixed;left:0;top:0;width:3px;height:100vh;background:linear-gradient(#9E1B24,#D8B98A);transform-origin:top;transform:scaleY(0);z-index:60;pointer-events:none;animation:miaProg linear both;animation-timeline:scroll(root)}
+@keyframes miaProg{to{transform:scaleY(1)}}
+.mia-thread{position:relative;background:#140C0D;color:#F6EBDD;overflow:hidden;padding:64px 24px 60px;text-align:center}
+.mia-thread__line{position:absolute;left:0;top:18px;width:100%;height:120px;pointer-events:none}
+.mia-thread__line path{fill:none;stroke:#9E1B24;stroke-width:5;stroke-linecap:round;stroke-dasharray:1600;stroke-dashoffset:1600;animation:miaDraw linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+@keyframes miaDraw{to{stroke-dashoffset:0}}
+.mia-thread__in{position:relative;max-width:760px;margin:0 auto}
+.mia-thread__eye{margin:0 0 10px;font-size:12px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:#F6E3A1}
+.mia-thread__q{margin:0 0 24px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(22px,3vw,32px);line-height:1.3;color:#FBF6F1}
+.mia-thread__q em{color:#E3A7A0}
+.mia-thread__a{display:inline-flex;align-items:center;min-height:46px;padding:0 28px;border:2px solid #D8B98A;color:#F6E3A1;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;text-decoration:none}
+.mia-thread__a:hover{background:#D8B98A;color:#140C0D}
+@media (prefers-reduced-motion:reduce){.mia-progress{display:none}.mia-thread__line path{stroke-dashoffset:0}}
+</style>
 </head>
 <body>
+<div class="mia-progress" aria-hidden="true"></div>
 <nav><div class="wrap">
 <a class="logo" href="/">MI<i>A</i><small>MARKETING IN ACTION</small></a>
 <div class="nr"><div class="langs"><button type="button" data-l="ro">RO</button><span>|</span><button type="button" data-l="en">EN</button></div><a class="btn" href="https://wa.me/40755108889" target="_blank" rel="noopener"><span data-ro>Hai să vorbim</span><span data-en>Let's talk</span></a></div>
@@ -163,6 +179,14 @@ html[lang=en] [data-ro]{display:none!important}
 <span>© 2026 MIA · Marketing in Action</span>
 </div></footer>
 <div class="lb" id="lb"><span>&times;</span><img alt=""></div>
+<section class="mia-thread" aria-label="Povestea MIA">
+  <svg class="mia-thread__line" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 110 C 240 100, 380 40, 600 52 S 960 30, 1210 8"/></svg>
+  <div class="mia-thread__in">
+    <p class="mia-thread__eye">Firul roșu · The red thread</p>
+    <p class="mia-thread__q">Din Beverly Hills până la o <em>ușă roșie</em> lângă Cișmigiu. Fiecare proiect de aici e legat de același fir.</p>
+    <a class="mia-thread__a" href="/blog/povestea-mia-shellac-firul-rosu/">Citește povestea MIA</a> <a class="mia-thread__a" href="/en/blog/mia-shellac-story-red-thread/">Read our story</a>
+  </div>
+</section>
 <script>
 (function(){
 var root=document.documentElement, lb2=document.querySelectorAll('.langs button');

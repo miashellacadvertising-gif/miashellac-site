@@ -227,7 +227,7 @@ seo:
 </nav>
 
 <h2 id="beverly-hills">It started in Beverly Hills</h2>
-<p>The first end of the thread is in <strong>Beverly Hills</strong>, under a golden sun setting over the palm trees. That is where <strong>Manicure in Action</strong> was born: a brand about patience, precision and care for the smallest detail. Because a perfect manicure is never rushed. It is built layer by layer.</p>
+<p>The first end of the thread is in <strong>Beverly Hills</strong>, under a golden sun setting over the palm trees. That is where <strong>Manicure in Action</strong> was born: a beauty concept on four wheels that did not wait for people to come to it. It went to them, bringing beauty, convenience and a moment of care right to their door. A brand about patience and precision, because a perfect manicure is never rushed. It is built layer by layer.</p>
 <p>Then the thread pulled. It carried us across the ocean, all the way to Romania. And here we understood that what we did for one hand, we could do for an entire brand: care for it, make it shine, make it last. That is how we became <strong>Marketing in Action</strong>. We kept <strong>MIA</strong>. We kept <strong>Shellac</strong>. And we kept the thread.</p>
 <figure class="re-figure" style="margin:28px auto;max-width:420px"><video src="/assets/blog/panglica-burgundy-mia-shellac.mp4" autoplay muted loop playsinline style="width:100%;border-radius:4px;display:block"></video><figcaption style="font-size:13px;color:#7A5A3C;margin-top:8px">The red thread: the burgundy ribbon that runs through every MIA brand.</figcaption></figure>
 
@@ -244,7 +244,7 @@ seo:
 </ul>
 
 <h2 id="red-door">The red door next to Cișmigiu</h2>
-<p>And the thread led us here: to a <strong>red door</strong> at <strong>Strada Sfântul Constantin 24</strong>, Sector 1, a few steps from Cișmigiu Park in Bucharest. We did not choose it. It chose us. Since then, we tell our clients one thing: <em>“Look for the red door.”</em> Flying in? Bucharest Henri Coandă Airport has direct flights from London, Paris, Milan, Rome, Zurich and Geneva.</p>
+<p>And the thread led us here: to a <strong>red door</strong> at <strong>Strada Sfântul Constantin 24</strong>, Sector 1, a few steps from Cișmigiu Park in Bucharest. MIA once took beauty to people's doors. Now the thread brings people to ours. We did not choose it. It chose us. Since then, we tell our clients one thing: <em>“Look for the red door.”</em> Flying in? Bucharest Henri Coandă Airport has direct flights from London, Paris, Milan, Rome, Zurich and Geneva.</p>
 <p>More about the office, our services and packages in <a href="/en/blog/marketing-agency-bucharest-romania/">Marketing agency in Bucharest, Romania: MIA Shellac, the red door next to Cișmigiu</a>.</p>
 <p class="re-ctas"><a class="bq-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" target="_blank" rel="noopener">Open in Google Maps</a> <a class="bq-btn bq-btn--ghost" href="https://waze.com/ul?ll=44.4364235,26.0853905&amp;navigate=yes" target="_blank" rel="noopener">Drive with Waze</a> <a class="bq-btn bq-btn--ghost" href="tel:+40755108889">Call +40 755 108 889</a></p>
 

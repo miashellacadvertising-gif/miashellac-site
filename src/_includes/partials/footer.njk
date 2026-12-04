@@ -1,3 +1,11 @@
+<section class="mia-thread" aria-label="{{ 'The MIA story' if lang == 'en' else 'Povestea MIA' }}">
+  <svg class="mia-thread__line" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 110 C 240 100, 380 40, 600 52 S 960 30, 1210 8"/></svg>
+  <div class="mia-thread__in">
+    <p class="mia-thread__eye">{{ "The red thread" if lang == "en" else "Firul roșu" }}</p>
+    <p class="mia-thread__q">{% if lang == "en" %}From Beverly Hills to a <em>red door</em> next to Cișmigiu. Nothing is a coincidence.{% else %}Din Beverly Hills până la o <em>ușă roșie</em> lângă Cișmigiu. Nimic nu e întâmplare.{% endif %}</p>
+    <a class="mia-thread__a" href="{{ '/en/blog/mia-shellac-story-red-thread/' if lang == 'en' else '/blog/povestea-mia-shellac-firul-rosu/' }}">{{ "Read our story" if lang == "en" else "Citește povestea MIA" }}</a>
+  </div>
+</section>
 <footer class="foot">
   <div class="foot__in">
     <a href="/" class="foot__brand">MIA <span>| Marketing in Action</span></a>
