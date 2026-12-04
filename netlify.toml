@@ -26,3 +26,18 @@
   for = "/assets/*"
   [headers.values]
     Access-Control-Allow-Origin = "*"
+
+[[redirects]]
+  from = "/review"
+  to = "/recenzie/"
+  status = 301
+
+[[redirects]]
+  from = "/review/"
+  to = "/recenzie/"
+  status = 301
+
+[[redirects]]
+  from = "/recenzie"
+  to = "/recenzie/"
+  status = 301
