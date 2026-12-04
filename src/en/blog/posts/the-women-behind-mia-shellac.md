@@ -25,10 +25,10 @@ sitemap_images:
   - /assets/blog/fetele-mia-shellac-eveniment-ziarul-financiar.webp
 seo:
   verbatim: true
-  seo_title: "The women behind MIA Shellac: co-founders Iulia Andreea Petrică and Diana Maria Sima"
-  meta_description: "Meet the founders of MIA Shellac: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. The team behind MIA | Marketing in Action, Bucharest."
+  seo_title: "The women behind MIA Shellac: Iulia Andreea Petrică and Diana Maria Sima, ASE graduates"
+  meta_description: "Meet the founders of MIA Shellac, Iulia Andreea Petrică (CEO) and Diana Maria Sima (Co-founder), ASE Bucharest graduates with a BA and MA in marketing. The story of the MIA | Marketing in Action team."
   og_title: "The women behind MIA Shellac | Marketing in Action"
-  og_description: "Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. Tied by the same red thread."
+  og_description: "Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. ASE Bucharest graduates. Tied by the same red thread."
   published_time: "2026-12-04T15:00:00+02:00"
   modified_time: "2026-12-04T15:00:00+02:00"
   og_image: /assets/blog/the-women-behind-mia-shellac-og.jpg
@@ -36,7 +36,7 @@ seo:
   og_image_height: 630
   og_image_alt: "The women behind MIA: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador"
   keyword: "MIA Shellac founder"
-  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "MIA Shellac founder", "MIA Shellac co-founder", "MIA Shellac team", "Marketing in Action", "marketing agency Bucharest", "international marketing agency Romania", "ASE Bucharest marketing", "women-led marketing agency", "about MIA Shellac"]
+  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "MIA Shellac founder", "MIA Shellac co-founder", "MIA Shellac team", "Marketing in Action", "marketing agency Bucharest", "international marketing agency Romania", "ASE Bucharest marketing", "Bucharest University of Economic Studies", "marketing master ASE", "women-led marketing agency", "about MIA Shellac"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@ seo:
         {
           "@type": "BlogPosting",
           "headline": "The women behind MIA Shellac: Iulia Andreea Petrică and Diana Maria Sima, tied by the same red thread",
-          "description": "Meet the founders of MIA Shellac: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. The team behind MIA | Marketing in Action, Bucharest.",
+          "description": "Meet the founders of MIA Shellac, Iulia Andreea Petrică (CEO) and Diana Maria Sima (Co-founder), ASE Bucharest graduates with a BA and MA in marketing. The story of the MIA | Marketing in Action team.",
           "inLanguage": "en-GB",
           "datePublished": "2026-12-04T15:00:00+02:00",
           "dateModified": "2026-12-04T15:00:00+02:00",
@@ -68,7 +68,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, MIA Shellac founder, MIA Shellac co-founder, MIA Shellac team, Marketing in Action, marketing agency Bucharest, international marketing agency Romania, ASE Bucharest marketing, women-led marketing agency, about MIA Shellac",
+          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, MIA Shellac founder, MIA Shellac co-founder, MIA Shellac team, Marketing in Action, marketing agency Bucharest, international marketing agency Romania, ASE Bucharest marketing, Bucharest University of Economic Studies, marketing master ASE, women-led marketing agency, about MIA Shellac",
           "about": [
             {
               "@id": "https://miashellac.com/#iulia-andreea-petrica"

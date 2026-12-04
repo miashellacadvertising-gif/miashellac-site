@@ -25,10 +25,10 @@ sitemap_images:
   - /assets/blog/fetele-mia-shellac-eveniment-ziarul-financiar.webp
 seo:
   verbatim: true
-  seo_title: "Fetele din spatele MIA Shellac: fondatoarele Iulia Andreea Petrică și Diana Maria Sima"
-  meta_description: "Cine sunt fondatoarele MIA Shellac: Iulia Andreea Petrică, fondatoare și CEO, și Diana Maria Sima, co-fondatoare și brand ambassador. Povestea echipei MIA | Marketing in Action din București."
+  seo_title: "Fetele din spatele MIA Shellac: Iulia Andreea Petrică și Diana Maria Sima, absolvente ASE"
+  meta_description: "Fondatoarele MIA Shellac, Iulia Andreea Petrică (CEO) și Diana Maria Sima (co-fondatoare), absolvente ASE București, licență și master în marketing. Povestea echipei MIA | Marketing in Action."
   og_title: "Fetele din spatele MIA Shellac | Marketing in Action"
-  og_description: "Iulia Andreea Petrică, fondatoare și CEO, și Diana Maria Sima, co-fondatoare și brand ambassador. Legate de același fir roșu."
+  og_description: "Iulia Andreea Petrică, fondatoare și CEO, și Diana Maria Sima, co-fondatoare și brand ambassador. Absolvente ASE București. Legate de același fir roșu."
   published_time: "2026-12-04T15:00:00+02:00"
   modified_time: "2026-12-04T15:00:00+02:00"
   og_image: /assets/blog/fetele-din-spatele-mia-shellac-og.jpg
@@ -36,7 +36,7 @@ seo:
   og_image_height: 630
   og_image_alt: "Fetele din spatele MIA: Iulia Andreea Petrică, fondatoare și CEO, și Diana Maria Sima, co-fondatoare și brand ambassador"
   keyword: "Iulia Andreea Petrică"
-  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "fondatoare MIA Shellac", "co-fondatoare MIA Shellac", "echipa MIA Shellac", "Marketing in Action", "agenție de marketing București", "agenție de marketing internațională", "ASE București marketing", "absolvente ASE", "femei antreprenor marketing", "despre noi MIA Shellac"]
+  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "fondatoare MIA Shellac", "co-fondatoare MIA Shellac", "echipa MIA Shellac", "Marketing in Action", "agenție de marketing București", "agenție de marketing internațională", "ASE București marketing", "absolvente ASE", "Academia de Studii Economice din București", "master marketing ASE", "femei antreprenor marketing", "despre noi MIA Shellac"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@ seo:
         {
           "@type": "BlogPosting",
           "headline": "Fetele din spatele MIA Shellac: Iulia Andreea Petrică și Diana Maria Sima, legate de același fir roșu",
-          "description": "Cine sunt fondatoarele MIA Shellac: Iulia Andreea Petrică, fondatoare și CEO, și Diana Maria Sima, co-fondatoare și brand ambassador. Povestea echipei MIA | Marketing in Action din București.",
+          "description": "Fondatoarele MIA Shellac, Iulia Andreea Petrică (CEO) și Diana Maria Sima (co-fondatoare), absolvente ASE București, licență și master în marketing. Povestea echipei MIA | Marketing in Action.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-04T15:00:00+02:00",
           "dateModified": "2026-12-04T15:00:00+02:00",
@@ -68,7 +68,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, fondatoare MIA Shellac, co-fondatoare MIA Shellac, echipa MIA Shellac, Marketing in Action, agenție de marketing București, agenție de marketing internațională, ASE București marketing, absolvente ASE, femei antreprenor marketing, despre noi MIA Shellac",
+          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, fondatoare MIA Shellac, co-fondatoare MIA Shellac, echipa MIA Shellac, Marketing in Action, agenție de marketing București, agenție de marketing internațională, ASE București marketing, absolvente ASE, Academia de Studii Economice din București, master marketing ASE, femei antreprenor marketing, despre noi MIA Shellac",
           "about": [
             {
               "@id": "https://miashellac.com/#iulia-andreea-petrica"
