@@ -63,7 +63,7 @@ bodyClass: page-post
     {%- if hreflang %}{% include "partials/lang-switch.njk" %}{% endif %}
   </header>
 
-  {%- if cover %}
+  {%- if cover and not cover_hidden %}
   <figure class="post__cover wrap{% if cover_narrow %} post__cover--narrow{% endif %}">
     {% img cover, (cover_alt or title), "(min-width: 1200px) 1120px, 100vw", "post__cover-img", true %}
     {%- if cover_caption %}<figcaption>{{ cover_caption }}</figcaption>{% endif %}
