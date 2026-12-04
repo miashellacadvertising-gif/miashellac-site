@@ -44,8 +44,11 @@ seo:
           "description": "MIA Shellac is a marketing agency in Bucharest, Romania, next to Cișmigiu Park: social media, branding, content, Meta Ads and web for local and international brands.",
           "inLanguage": "en-GB",
           "datePublished": "2026-12-03T17:00:00+02:00",
-          "dateModified": "2026-12-03T17:50:00+02:00",
+          "dateModified": "2026-12-04T14:30:00+02:00",
           "image": [
+            "https://miashellac.com/assets/mia-brand-1x1.jpg",
+            "https://miashellac.com/assets/mia-brand-4x3.jpg",
+            "https://miashellac.com/assets/mia-brand-16x9.jpg",
             "https://miashellac.com/assets/blog/red-door-mia-shellac-marketing-agency-bucharest.webp",
             "https://miashellac.com/assets/blog/red-door-mia-shellac-marketing-agency-bucharest-og.jpg"
           ],
@@ -62,7 +65,7 @@ seo:
             "url": "https://miashellac.com/",
             "logo": {
               "@type": "ImageObject",
-              "url": "https://miashellac.com/assets/mia-logo.png"
+              "url": "https://miashellac.com/assets/mia-brand-1x1.jpg"
             }
           },
           "articleSection": "MIA Insights",
@@ -91,7 +94,7 @@ seo:
           "telephone": "+40755108889",
           "email": "contact@miashellac.com",
           "image": "https://miashellac.com/assets/blog/red-door-mia-shellac-marketing-agency-bucharest-og.jpg",
-          "logo": "https://miashellac.com/assets/mia-logo.png",
+          "logo": "https://miashellac.com/assets/mia-brand-1x1.jpg",
           "priceRange": "€€€",
           "address": {
             "@type": "PostalAddress",
