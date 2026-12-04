@@ -21,3 +21,8 @@
   from = "/blog/category/"
   to = "/blog/"
   status = 301
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
