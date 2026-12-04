@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Contemplation Genève · Mini-audit MIA Shellac</title><meta property="og:title" content="Contemplation Genève, vue par MIA"><meta property="og:description" content="Mini-audit, 3 idées et propositions préparés pour Contemplation Genève par MIA Shellac."><meta property="og:image" content="https://miashellac.com/pour/contemplation/og.jpg">
+<style>
+@font-face{font-family:PF;src:url(playfair-display-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:PF;src:url(playfair-display-latin-400-italic.woff2);font-weight:400;font-style:italic}
+@font-face{font-family:PF;src:url(playfair-display-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:PF;src:url(playfair-display-latin-500-italic.woff2);font-weight:500;font-style:italic}
+@font-face{font-family:MS;src:url(montserrat-latin-300-normal.woff2);font-weight:300}
+@font-face{font-family:MS;src:url(montserrat-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:MS;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:MS;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+:root{--bur:#9E1B24;--deep:#5E0F18;--ink:#0E0E0E;--cream:#FBF6F1;--sand:#F6EBDD;--gold:#D8B98A;--line:#D8CBBB}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:MS;color:var(--ink);font-size:10.5pt;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--cream);page-break-after:always;padding:22mm 20mm 20mm}
+.pg:last-child{page-break-after:auto}
+h1,h2,h3{font-family:PF;font-weight:400;line-height:1.12}
+h2{font-size:27pt;margin-bottom:5mm}
+h2 em{color:var(--bur);font-style:italic}
+h3{font-size:14pt;margin-bottom:2mm}
+.eye{font-size:7.5pt;letter-spacing:.32em;text-transform:uppercase;color:var(--bur);font-weight:600;margin-bottom:4mm}
+.lead{font-size:11.5pt;color:#3a2a2a;max-width:150mm;margin-bottom:8mm;font-weight:300}
+.foot{position:absolute;left:20mm;right:20mm;bottom:11mm;display:flex;justify-content:space-between;font-size:7pt;letter-spacing:.2em;text-transform:uppercase;color:#8a7a70;border-top:.3mm solid var(--line);padding-top:3mm}
+.rib{position:absolute;pointer-events:none}
+.num{font-family:PF;font-size:30pt;color:var(--bur);line-height:1}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin:6mm 0 9mm}
+.stat{background:#fff;border:.3mm solid var(--line);padding:5mm 4mm;border-radius:1.5mm}
+.stat small{display:block;font-size:7.5pt;color:#6b5a52;margin-top:2mm;letter-spacing:.02em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+.card{background:#fff;border:.3mm solid var(--line);border-radius:2mm;padding:6mm}
+.card.dark{background:var(--ink);color:#f3e9e0;border:none}
+.card.dark h3{color:#fff}
+ul.l{list-style:none}
+ul.l li{padding:2.2mm 0 2.2mm 6mm;position:relative;border-bottom:.25mm solid #eee3d8}
+ul.l li:last-child{border:none}
+ul.l li:before{content:"";position:absolute;left:0;top:4.4mm;width:2.4mm;height:.5mm;background:var(--bur)}
+.card.dark ul.l li{border-color:#2a2424}
+.quote{font-family:PF;font-style:italic;font-size:15pt;color:var(--deep);border-left:.8mm solid var(--bur);padding:1mm 0 1mm 6mm;margin:6mm 0}
+.quote small{display:block;font-family:MS;font-style:normal;font-size:7.5pt;letter-spacing:.2em;text-transform:uppercase;color:#8a7a70;margin-top:2mm}
+.tag{display:inline-block;font-size:7pt;letter-spacing:.18em;text-transform:uppercase;padding:1mm 2.5mm;border-radius:5mm;background:var(--sand);color:var(--deep);font-weight:600}
+.tag.red{background:var(--bur);color:#fff}
+/* cover */
+.cover{background:var(--ink);color:#f5ece3;padding:0}
+.cover .in{position:absolute;inset:0;padding:24mm 22mm}
+.cover .logo{width:62mm;background:var(--cream);padding:5mm 6mm;border-radius:1mm}
+.cover h1{font-size:50pt;color:#fff;margin-top:62mm;letter-spacing:-.01em}
+.cover h1 em{display:block;font-size:24pt;color:var(--gold);margin-top:3mm}
+.cover .sub{margin-top:10mm;font-size:9pt;letter-spacing:.35em;text-transform:uppercase;color:#cdb9a8}
+.cover .bottom{position:absolute;left:22mm;right:22mm;bottom:20mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:8pt;color:#b9a79a;letter-spacing:.08em}
+.cover .bottom b{font-family:PF;font-weight:400;font-size:13pt;color:#fff;letter-spacing:0;display:block;margin-bottom:1mm}
+/* ideas */
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin-top:4mm}
+.idea{background:#fff;border:.3mm solid var(--line);border-radius:2mm;overflow:hidden}
+.idea .ph{height:62mm;background:linear-gradient(160deg,var(--deep),var(--ink));position:relative;color:#fff;padding:5mm;display:flex;flex-direction:column;justify-content:flex-end}
+.idea .ph .n{position:absolute;top:4mm;left:5mm;font-family:PF;font-size:34pt;color:rgba(255,255,255,.18)}
+.idea .ph .t{font-family:PF;font-size:15pt;line-height:1.15}
+.idea .ph .f{position:absolute;top:4mm;right:4mm;font-size:6.5pt;letter-spacing:.2em;border:.3mm solid rgba(255,255,255,.4);padding:.8mm 2mm;border-radius:3mm}
+.idea .tx{padding:4.5mm;font-size:9pt}
+.idea .tx b{color:var(--bur);font-weight:600}
+/* offers */
+.offers{display:grid;grid-template-columns:1fr 1.08fr 1fr;gap:4mm;margin-top:3mm;align-items:stretch}
+.of{background:#fff;border:.3mm solid var(--line);border-radius:2mm;padding:6mm 5mm;position:relative;display:flex;flex-direction:column}
+.of.rec{background:var(--ink);color:#efe4da;border:none;transform:translateY(-3mm)}
+.of h3{font-size:17pt}
+.of.rec h3{color:#fff}
+.of .pr{font-family:PF;font-size:23pt;color:var(--bur);margin:3mm 0 0}
+.of.rec .pr{color:var(--gold)}
+.of .per{font-size:7.5pt;letter-spacing:.15em;text-transform:uppercase;color:#8a7a70;margin-bottom:4mm}
+.of ul.l{font-size:8.6pt;flex:1}
+.of ul.l li{padding:1.6mm 0 1.6mm 5mm}
+.of ul.l li:before{top:3.6mm;width:2mm}
+.of .badge{position:absolute;top:-3mm;left:5mm}
+.of .for{font-size:8pt;font-style:italic;font-family:PF;color:#6b5a52;margin-top:3mm}
+.of.rec .for{color:#cdb9a8}
+.carte{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin-top:7mm}
+.carte div{border-top:.5mm solid var(--bur);padding-top:3mm;font-size:8.6pt}
+.carte b{font-family:PF;font-weight:400;font-size:12pt;display:block}
+.carte span{color:var(--bur);font-weight:600}
+.note{font-size:8pt;color:#6b5a52;margin-top:6mm;line-height:1.5}
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:6mm;position:relative}
+.tl .st{padding:0 5mm 0 0}
+.tl .st .d{font-size:7.5pt;letter-spacing:.25em;text-transform:uppercase;color:var(--bur);font-weight:600;margin:5mm 0 2mm}
+.tl .st h3{font-size:15pt}
+.tl .st p{font-size:9pt;color:#3a2a2a}
+.tl .bar{position:absolute;top:0;left:0;right:0;height:.6mm;background:linear-gradient(90deg,var(--bur),var(--gold))}
+.tl .dot{width:3.2mm;height:3.2mm;border-radius:50%;background:var(--bur);margin-top:-1.3mm}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:4mm}
+.pp{display:flex;gap:4mm;align-items:center;background:#fff;border:.3mm solid var(--line);border-radius:2mm;padding:4mm;overflow:hidden}
+.pp img{width:30mm;height:36mm;object-fit:cover;object-position:top;border-radius:1mm;background:var(--sand)}
+.pp b{font-family:PF;font-weight:400;font-size:12.5pt;display:block}
+.pp small{font-size:7.5pt;letter-spacing:.12em;text-transform:uppercase;color:var(--bur)}
+.cta{background:var(--bur);color:#fff;border-radius:2mm;padding:8mm;margin-top:8mm;display:flex;justify-content:space-between;align-items:center}
+.cta h3{color:#fff;font-size:19pt;margin:0}
+.cta .c{text-align:right;font-size:9.5pt;line-height:1.7}
+.shot{width:100%;border-radius:2mm;border:.3mm solid var(--line);display:block}
+.kpi{display:flex;gap:5mm;margin:4mm 0}
+.kpi div{flex:1;border-left:.6mm solid var(--bur);padding-left:3mm;font-size:8.5pt}
+.kpi b{font-family:PF;font-weight:400;font-size:18pt;display:block;color:var(--ink)}
+
+@media screen{
+ body{background:#1a1414;padding:6vh 0}
+ .pg{margin:0 auto 5vh;box-shadow:0 30px 80px rgba(0,0,0,.45);border-radius:3px}
+ @media (max-width:820px){body{padding:0;overflow-x:hidden}.pg{margin-bottom:12px;border-radius:0}}
+ .rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+ .rv.in{opacity:1;transform:none}
+ .cover h1,.cover .sub,.cover .logo,.cover .bottom{animation:up 1.4s cubic-bezier(.2,.7,.2,1) both}
+ .cover .sub{animation-delay:.5s}.cover .bottom{animation-delay:.8s}.cover h1{animation-delay:.25s}
+ .cover .rib path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s .4s ease forwards}
+ .tl .bar{transform-origin:left;transform:scaleX(0);transition:transform 1.6s ease}
+ .tl.in .bar{transform:scaleX(1)}
+ .of.rec{animation:glow 3s ease-in-out infinite alternate}
+ .idea .ph{background-size:200% 200%!important;animation:sheen 8s ease infinite}
+ .dl{position:fixed;right:22px;bottom:22px;z-index:9;background:#9E1B24;color:#fff;font:600 12px MS;letter-spacing:.15em;text-transform:uppercase;padding:14px 20px;border-radius:40px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes glow{from{box-shadow:0 0 0 rgba(216,185,138,0)}to{box-shadow:0 0 28px rgba(216,185,138,.35)}}
+@keyframes sheen{0%,100%{background-position:0 0}50%{background-position:100% 100%}}
+@media print{.dl{display:none}}
+</style></head><body>
+
+<!-- 1 COVER -->
+<section class="pg cover">
+<svg class="rib" style="left:0;top:0" width="210mm" height="297mm" viewBox="0 0 210 297">
+ <path d="M-10 262 C 40 250, 70 272, 104 250 S 150 196, 120 200 S 104 232, 146 226 S 196 170, 228 150" fill="none" stroke="#9E1B24" stroke-width="2.2" pathLength="1" stroke-linecap="round" opacity=".95"/>
+ <path d="M-10 266 C 40 254, 70 276, 104 254 S 150 200, 120 204 S 104 236, 146 230 S 196 174, 228 154" fill="none" stroke="#5E0F18" stroke-width=".7" pathLength="1" opacity=".9"/>
+</svg>
+<div class="in">
+ <img class="logo" src="logo-crop.png">
+ <h1>Contemplation<em>Genève, vue par MIA</em></h1>
+ <div class="sub">Mini-audit · 3 idées · Propositions</div>
+ <div class="bottom">
+  <div><b>Préparé pour Contemplation Genève</b>Rue Robert-Céard 5, 1204 Genève</div>
+  <div style="text-align:right"><b>Décembre 2026</b>MIA Shellac | Marketing in Action</div>
+ </div>
+</div>
+</section>
+
+<!-- 2 CE QUE NOUS AVONS VU -->
+<section class="pg">
+<div class="eye">01 · Ce que vous avez déjà</div>
+<h2>Une adresse rare, <em>qui mérite d'être vue</em></h2>
+<p class="lead">Avant de proposer quoi que ce soit, nous avons regardé Contemplation comme le ferait une cliente : votre boutique, votre site, votre Instagram et ce que l'on dit de vous. Le constat est simple : tout ce qu'il faut pour briller est déjà là.</p>
+<div class="grid4">
+ <div class="stat"><div class="num">25</div><small>créateurs indépendants, choisis un à un</small></div>
+ <div class="stat"><div class="num">4,8</div><small>étoiles sur Google, des avis enthousiastes</small></div>
+ <div class="stat"><div class="num">7 871</div><small>abonnés Instagram, 367 publications</small></div>
+ <div class="stat"><div class="num" style="font-size:22pt;padding-top:2mm">80-500</div><small>CHF : le luxe accessible, idéal pour offrir</small></div>
+</div>
+<div class="two">
+ <div>
+  <h3>Vos vraies forces</h3>
+  <ul class="l">
+   <li><b>L'emplacement.</b> Rue Robert-Céard, à deux pas de la rue du Rhône, dans la rue même des Salons de Genève de Van Cleef &amp; Arpels.</li>
+   <li><b>La sélection.</b> Des pièces uniques et des éditions limitées que l'on ne trouve pas ailleurs à Genève.</li>
+   <li><b>L'équipe.</b> Vos clientes citent vos conseillères par leur prénom, Nouara et Leeloo. C'est le signe d'un vrai service.</li>
+   <li><b>Une boutique en ligne en 4 langues</b>, avec des prix en CHF et la livraison offerte.</li>
+  </ul>
+ </div>
+ <div>
+  <div class="quote">« A wonderful boutique with a beautiful and original selection. »<small>Avis Google d'une cliente de passage à Genève</small></div>
+  <div class="card dark">
+   <h3>Notre lecture</h3>
+   <p style="font-size:9.5pt">Contemplation n'est pas une simple boutique, c'est une expérience. Aujourd'hui, cette expérience se vit surtout en boutique. L'enjeu est de la faire ressentir <b style="color:var(--gold)">avant</b> que la cliente pousse la porte : sur Instagram, sur Google et sur votre site.</p>
+  </div>
+ </div>
+</div>
+<div class="foot"><span>Contemplation Genève · Mini-audit</span><span>MIA Shellac</span><span>02</span></div>
+</section>
+
+<!-- 3 INSTAGRAM -->
+<section class="pg">
+<div class="eye">02 · Instagram</div>
+<h2>Un bel écrin, <em>il manque la voix</em></h2>
+<img class="shot" src="ig.png" style="height:92mm;object-fit:cover;object-position:top">
+<div class="kpi">
+ <div><b>7 871</b>abonnés</div>
+ <div><b>1 714</b>abonnements : un ratio à rééquilibrer</div>
+ <div><b>15+</b>stories à la une, très bien classées par créateur</div>
+</div>
+<div class="two" style="margin-top:3mm">
+ <div class="card">
+  <h3>Ce qui fonctionne</h3>
+  <ul class="l">
+   <li>Une identité visuelle propre et des « à la une » par créateur (Joar, Ivarene, BAYA, Céline Daoust…).</li>
+   <li>Des bijoux photographiés portés, au poignet et au cou : exactement ce qui fait vendre.</li>
+   <li>Une rubrique « Customers » : vos clientes deviennent ambassadrices.</li>
+  </ul>
+ </div>
+ <div class="card dark">
+  <h3>Ce que nous ajouterions</h3>
+  <ul class="l">
+   <li><b style="color:var(--gold)">Des visages</b> : vos conseillères en Reels, la personne derrière chaque conseil.</li>
+   <li><b style="color:var(--gold)">Des Reels courts et réguliers</b> (try-on, unboxing, histoire d'un créateur), plutôt que des photos seules.</li>
+   <li><b style="color:var(--gold)">L'anglais</b> en sous-titres, pour les visiteurs internationaux de Genève.</li>
+  </ul>
+ </div>
+</div>
+<div class="foot"><span>Contemplation Genève · Mini-audit</span><span>MIA Shellac</span><span>03</span></div>
+</section>
+
+<!-- 4 GOOGLE & SITE -->
+<section class="pg">
+<div class="eye">03 · Google &amp; site web</div>
+<h2>Être trouvée <em>par celles qui cherchent</em></h2>
+<p class="lead">Une partie de vos futures clientes tape aujourd'hui « bijoux créateurs Genève » ou « jewelry store Geneva » sur son téléphone, souvent à quelques rues de chez vous. Voici ce qui fera la différence.</p>
+<div class="two">
+ <div class="card">
+  <span class="tag red">Priorité 1</span>
+  <h3 style="margin-top:3mm">Les avis Google</h3>
+  <p style="font-size:9.5pt;margin-bottom:3mm">Une note de 4,8 est excellente, mais avec 18 avis seulement, elle pèse peu face aux grandes maisons voisines. Chaque avis compte pour apparaître sur la carte.</p>
+  <ul class="l">
+   <li>Une carte élégante avec QR code, remise avec chaque achat.</li>
+   <li>Un message de remerciement après chaque commande en ligne.</li>
+   <li><b>Objectif : 100 avis en 6 mois.</b></li>
+  </ul>
+ </div>
+ <div class="card">
+  <span class="tag">Priorité 2</span>
+  <h3 style="margin-top:3mm">Votre site, techniquement</h3>
+  <p style="font-size:9.5pt;margin-bottom:3mm">Le site est beau et la boutique en ligne fonctionne. Quelques réglages invisibles l'aideraient à mieux remonter sur Google :</p>
+  <ul class="l">
+   <li>4 langues proposées, mais pas de balises <i>hreflang</i> : Google ne sait pas quelle version montrer.</li>
+   <li>Pas de données structurées (bijouterie, adresse, horaires, produits).</li>
+   <li>De nombreuses images sans texte alternatif, et des fichiers encore nommés « maquette ».</li>
+   <li>Un titre de page et un titre principal différents ; un nom de créatrice mal orthographié dans une adresse (sylvia / Silvia).</li>
+  </ul>
+ </div>
+</div>
+<div class="quote" style="margin-top:9mm">Ce sont des corrections rapides. Bien faites, elles travaillent pour vous chaque jour, sans budget publicitaire.<small>Notre recommandation</small></div>
+<div class="foot"><span>Contemplation Genève · Mini-audit</span><span>MIA Shellac</span><span>04</span></div>
+</section>
+
+<!-- 5 IDEES -->
+<section class="pg">
+<div class="eye">04 · Trois idées de contenu</div>
+<h2>Trois idées, <em>prêtes à tourner</em></h2>
+<p class="lead">Comme promis, trois formats pensés pour Contemplation, pour Instagram, TikTok et votre site. Ils demandent peu de temps à votre équipe et parlent autant aux Genevoises qu'aux visiteurs.</p>
+<div class="ideas">
+ <div class="idea"><div class="ph"><span class="n">1</span><span class="f">REEL · 20 s</span><div class="t">« Trois poignets, trois histoires »</div></div>
+  <div class="tx">Un même poignet, trois accumulations : <b>moins de 300 CHF</b>, <b>pour elle</b>, <b>pour soi</b>. La main bouge, la lumière accroche l'or. Parfait en ce moment pour les fêtes, puis pour la Saint-Valentin.</div></div>
+ <div class="idea"><div class="ph" style="background:linear-gradient(160deg,#2b2320,#0E0E0E)"><span class="n">2</span><span class="f">SÉRIE · MENSUELLE</span><div class="t">« Le créateur du mois »</div></div>
+  <div class="tx">Vous choisissez déjà vos coups de cœur chaque mois. Nous en faisons une série : l'atelier, la matière, l'intention, puis la pièce portée en boutique, racontée par Nouara ou Leeloo. <b>Une histoire par créateur.</b></div></div>
+ <div class="idea"><div class="ph" style="background:linear-gradient(160deg,#9E1B24,#5E0F18)"><span class="n">3</span><span class="f">FILM · FR / EN</span><div class="t">« À deux pas du Rhône »</div></div>
+  <div class="tx">Une promenade filmée depuis la rue du Rhône jusqu'à votre porte, pour les visiteurs de Genève. Sous-titrée en anglais, elle sert aussi d'épingle sur votre fiche Google. <b>La boutique que l'on découvre par hasard, et que l'on n'oublie pas.</b></div></div>
+</div>
+<div class="card" style="margin-top:8mm;display:flex;gap:6mm;align-items:center">
+ <div class="num" style="font-size:24pt">+</div>
+ <div style="font-size:9.5pt"><b>Bonus fêtes :</b> un guide cadeaux « Contemplation sous le sapin », par budget (100, 200, 300 CHF et carte cadeau), en story à la une et sur votre site. Vos cartes cadeaux existent déjà : il suffit de les mettre en lumière.</div>
+</div>
+<div class="foot"><span>Contemplation Genève · Mini-audit</span><span>MIA Shellac</span><span>05</span></div>
+</section>
+
+<!-- 6 PLAN -->
+<section class="pg">
+<div class="eye">05 · Les 90 prochains jours</div>
+<h2>Un plan simple, <em>une saison à la fois</em></h2>
+<p class="lead">Nous travaillons par saisons, au rythme d'une boutique : on prépare, on raconte, on mesure.</p>
+<div class="tl"><div class="bar"></div>
+ <div class="st"><div class="dot"></div><div class="d">Décembre</div><h3>Les fêtes</h3><p>Guide cadeaux, Reels « trois poignets », cartes avis Google en boutique, corrections techniques du site.</p></div>
+ <div class="st"><div class="dot"></div><div class="d">Janvier · Février</div><h3>La Saint-Valentin</h3><p>Premier « créateur du mois », tournage en boutique avec l'équipe, campagne locale ciblée sur Genève et les visiteurs.</p></div>
+ <div class="st"><div class="dot"></div><div class="d">Mars</div><h3>Le printemps</h3><p>Film « À deux pas du Rhône », soirée créateurs en boutique, bilan chiffré : abonnés, avis, visites, ventes en ligne.</p></div>
+</div>
+<div class="two" style="margin-top:14mm">
+ <div class="card"><h3>Ce que nous mesurons</h3>
+  <ul class="l"><li>Avis Google et position sur la carte</li><li>Portée et vues des Reels</li><li>Visites et ventes de la boutique en ligne</li><li>Demandes en message et visites en boutique</li></ul></div>
+ <div class="card dark"><h3>Ce que vous faites</h3>
+  <ul class="l"><li>Nous ouvrir la boutique pour les tournages</li><li>Valider le calendrier une fois par mois</li><li>Nous transmettre vos nouveautés et coups de cœur</li><li>Le reste, nous nous en occupons.</li></ul></div>
+</div>
+<div class="foot"><span>Contemplation Genève · Mini-audit</span><span>MIA Shellac</span><span>06</span></div>
+</section>
+
+<!-- 7 OFFRES -->
+<section class="pg">
+<div class="eye">06 · Nos propositions</div>
+<h2>Trois façons <em>de travailler ensemble</em></h2>
+<p class="lead" style="margin-bottom:9mm">Prix en francs suisses, hors TVA. Les tournages à Genève et nos déplacements sont inclus.</p>
+<div class="offers">
+ <div class="of">
+  <h3>Essentiel</h3><div class="pr">CHF 1 390</div><div class="per">par mois · 3 mois minimum</div>
+  <ul class="l">
+   <li>12 Reels par mois, montés à partir de vos images et de nos tournages</li>
+   <li>1 journée de tournage à Genève par trimestre</li>
+   <li>Stories et calendrier éditorial FR / EN</li>
+   <li>Programme avis Google (cartes QR incluses)</li>
+   <li>Rapport mensuel</li>
+  </ul>
+  <div class="for">Pour une présence régulière et soignée.</div>
+ </div>
+ <div class="of rec">
+  <span class="tag red badge">Recommandé</span>
+  <h3>Signature</h3><div class="pr">CHF 2 750</div><div class="per" style="color:#b9a79a">par mois · 3 mois minimum</div>
+  <ul class="l">
+   <li>1 journée de tournage par mois en boutique</li>
+   <li>20 vidéos courtes par mois et photos produits</li>
+   <li>Série « Le créateur du mois »</li>
+   <li>Gestion des campagnes Meta (Instagram et Facebook), budget média en sus</li>
+   <li>Corrections techniques du site et fiche Google</li>
+   <li>Programme avis Google</li>
+  </ul>
+  <div class="for">Pour faire de Contemplation l'adresse dont Genève parle.</div>
+ </div>
+ <div class="of">
+  <h3>Prestige</h3><div class="pr">CHF 18 400</div><div class="per">forfait saison · 3 mois</div>
+  <ul class="l">
+   <li>Tout Signature, pendant 3 mois</li>
+   <li>Film de marque Contemplation (60 s + 6 déclinaisons)</li>
+   <li>Soirée « Les créateurs » en boutique, organisée de A à Z</li>
+   <li>Programme d'influence : 5 créatrices de Genève et Lausanne</li>
+   <li>Relations presse locales</li>
+   <li>Campagnes Meta et Google, référencement multilingue complet</li>
+  </ul>
+  <div class="for">Pour une saison qui change d'échelle.</div>
+ </div>
+</div>
+<div class="carte">
+ <div><b>Audit &amp; corrections du site</b><span>CHF 1 200</span> · une fois</div>
+ <div><b>Film de marque seul</b><span>CHF 4 500</span> · tournage et montage</div>
+ <div><b>Shooting produits, 1 jour</b><span>CHF 1 600</span> · photos retouchées</div>
+</div>
+<p class="note">Tarifs de lancement valables pour une signature avant le 22 décembre 2026. Budget publicitaire payé directement aux plateformes, sur votre compte. Résiliation possible à la fin de chaque période de 3 mois.</p>
+<div class="foot"><span>Contemplation Genève · Propositions</span><span>MIA Shellac</span><span>07</span></div>
+</section>
+
+<!-- 8 MIA -->
+<section class="pg">
+<div class="eye">07 · Qui sommes-nous</div>
+<h2>MIA Shellac, <em>Marketing in Action</em></h2>
+<div>
+ <div>
+  <p style="font-size:10.5pt;margin-bottom:4mm">Le <b>shellac</b> est une résine naturelle que l'on recueille sur l'écorce des arbres et qui devient un vernis qui protège et fait briller. C'est notre métier : prendre une marque « dès l'écorce » et l'amener jusqu'à l'éclat.</p>
+  <p style="font-size:10.5pt;margin-bottom:4mm">Notre symbole est un fil rouge, celui du destin, qui relie chaque marque à ceux qui l'attendent. Il nous a menées jusqu'à une porte rouge, rue Sfântul Constantin, près du parc Cișmigiu à Bucarest. Depuis Bucarest, nous ouvrons aujourd'hui notre fil rouge vers Londres, Paris, Monaco, Milan et Genève.</p>
+  <div class="team">
+   <div class="pp"><img src="iulia.webp"><div><b>Iulia Andreea Petrică</b><small>Fondatrice &amp; CEO</small></div></div>
+   <div class="pp"><img src="diana.webp"><div><b>Diana Maria Sima</b><small>Co-fondatrice &amp; Brand Ambassador</small></div></div>
+  </div>
+  <p style="font-size:9pt;color:#6b5a52;margin-top:4mm">Toutes deux diplômées d'une licence et d'un master en marketing de l'Académie d'études économiques de Bucarest (ASE), entourées d'une équipe de vidéastes, designers et spécialistes des campagnes. Parmi nos références : Jona Clinic, cliniques dentaires à Bucarest, Craiova et Sibiu.</p>
+ </div>
+</div>
+<div class="grid4" style="grid-template-columns:repeat(3,1fr);margin-top:10mm">
+ <div class="stat" style="background:var(--ink);color:#efe4da;border:none"><div class="num" style="font-size:20pt;color:var(--gold)">Genève</div><small style="color:#cdb9a8">Tournages en boutique et déplacements inclus dans nos offres.</small></div>
+ <div class="stat" style="background:var(--ink);color:#efe4da;border:none"><div class="num" style="font-size:20pt;color:var(--gold)">FR · EN</div><small style="color:#cdb9a8">Contenus pensés pour les Genevoises et pour les visiteurs du monde entier.</small></div>
+ <div class="stat" style="background:var(--ink);color:#efe4da;border:none"><div class="num" style="font-size:20pt;color:var(--gold)">Une équipe</div><small style="color:#cdb9a8">Un seul interlocuteur, des réponses rapides, un rapport clair chaque mois.</small></div>
+</div>
+<div class="quote" style="margin-top:9mm">Strategy First. Impact Follows.<small>La promesse MIA</small></div>
+<div class="cta">
+ <div><h3>Prenons un café, même en visio.</h3><div style="font-size:9pt;opacity:.85;margin-top:2mm">Nous vous présentons ce plan en 20 minutes, sans engagement.</div></div>
+ <div class="c">contact@miashellac.com<br>+40 755 108 889 · WhatsApp<br><b>miashellac.com</b></div>
+</div>
+<div class="foot"><span>Strategy First. Impact Follows.</span><span>MIA Shellac</span><span>08</span></div>
+</section>
+<a class="dl" href="Contemplation-Geneve-Mini-audit-MIA-Shellac.pdf" download>Télécharger le PDF</a>
+<script>
+function fit(){var w=innerWidth,p=document.querySelector('.pg'),z=w<820?w/p.offsetWidth:1;document.querySelectorAll('.pg').forEach(function(g){g.style.zoom=z})}fit();addEventListener('resize',fit);
+const els=document.querySelectorAll('.pg:not(.cover) h2,.pg:not(.cover) .lead,.stat,.card,.quote,.idea,.of,.carte>div,.tl,.pp,.cta,.shot,.kpi>div,.eye');
+els.forEach((e,i)=>{e.classList.add('rv');e.style.transitionDelay=(i%4)*0.12+'s'});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+els.forEach(e=>io.observe(e));
+</script></body></html>
