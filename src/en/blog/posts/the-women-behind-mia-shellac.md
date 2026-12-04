@@ -25,18 +25,18 @@ sitemap_images:
   - /assets/blog/fetele-mia-shellac-eveniment-ziarul-financiar.webp
 seo:
   verbatim: true
-  seo_title: "The women behind MIA Shellac: Iulia Andreea Petrică and Diana Maria Sima"
-  meta_description: "Meet Iulia Andreea Petrică, founder and CEO of MIA Shellac, and Diana Maria Sima, the face of the agency. The team behind MIA | Marketing in Action, Bucharest."
+  seo_title: "The women behind MIA Shellac: co-founders Iulia Andreea Petrică and Diana Maria Sima"
+  meta_description: "Meet the founders of MIA Shellac: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. The team behind MIA | Marketing in Action, Bucharest."
   og_title: "The women behind MIA Shellac | Marketing in Action"
-  og_description: "Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Brand Ambassador. Tied by the same red thread."
+  og_description: "Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. Tied by the same red thread."
   published_time: "2026-12-04T15:00:00+02:00"
   modified_time: "2026-12-04T15:00:00+02:00"
   og_image: /assets/blog/the-women-behind-mia-shellac-og.jpg
   og_image_width: 1200
   og_image_height: 630
-  og_image_alt: "The women behind MIA: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Brand Ambassador"
+  og_image_alt: "The women behind MIA: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador"
   keyword: "MIA Shellac founder"
-  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "MIA Shellac founder", "MIA Shellac team", "Marketing in Action", "marketing agency Bucharest", "international marketing agency Romania", "women-led marketing agency", "about MIA Shellac"]
+  keywords: ["MIA Shellac", "Iulia Andreea Petrică", "Diana Maria Sima", "MIA Shellac founder", "MIA Shellac co-founder", "MIA Shellac team", "Marketing in Action", "marketing agency Bucharest", "international marketing agency Romania", "women-led marketing agency", "about MIA Shellac"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -44,7 +44,7 @@ seo:
         {
           "@type": "BlogPosting",
           "headline": "The women behind MIA Shellac: Iulia Andreea Petrică and Diana Maria Sima, tied by the same red thread",
-          "description": "Meet Iulia Andreea Petrică, founder and CEO of MIA Shellac, and Diana Maria Sima, the face of the agency. The team behind MIA | Marketing in Action, Bucharest.",
+          "description": "Meet the founders of MIA Shellac: Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador. The team behind MIA | Marketing in Action, Bucharest.",
           "inLanguage": "en-GB",
           "datePublished": "2026-12-04T15:00:00+02:00",
           "dateModified": "2026-12-04T15:00:00+02:00",
@@ -68,7 +68,7 @@ seo:
             }
           },
           "articleSection": "MIA Insights",
-          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, MIA Shellac founder, MIA Shellac team, Marketing in Action, marketing agency Bucharest, international marketing agency Romania, women-led marketing agency, about MIA Shellac",
+          "keywords": "MIA Shellac, Iulia Andreea Petrică, Diana Maria Sima, MIA Shellac founder, MIA Shellac co-founder, MIA Shellac team, Marketing in Action, marketing agency Bucharest, international marketing agency Romania, women-led marketing agency, about MIA Shellac",
           "about": [
             {
               "@id": "https://miashellac.com/#iulia-andreea-petrica"
@@ -142,9 +142,14 @@ seo:
             "https://www.youtube.com/@miashellac",
             "https://www.facebook.com/profile.php?id=61596141081241"
           ],
-          "founder": {
-            "@id": "https://miashellac.com/#iulia-andreea-petrica"
-          },
+          "founder": [
+            {
+              "@id": "https://miashellac.com/#iulia-andreea-petrica"
+            },
+            {
+              "@id": "https://miashellac.com/#diana-maria-sima"
+            }
+          ],
           "employee": [
             {
               "@id": "https://miashellac.com/#iulia-andreea-petrica"
@@ -182,10 +187,10 @@ seo:
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Who founded MIA Shellac?",
+              "name": "Who are the founders of MIA Shellac?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "MIA Shellac | Marketing in Action was founded by Iulia Andreea Petrică. The idea for the agency, its name and the MIA Shellac identity are hers. She leads the agency as Founder and CEO."
+                "text": "MIA Shellac | Marketing in Action was founded by Iulia Andreea Petrică together with co-founder Diana Maria Sima. The idea for the agency, its name and the MIA Shellac identity are hers. She leads the agency as Founder and CEO. Diana Maria Sima is Co-founder and Brand Ambassador."
               }
             },
             {
@@ -201,7 +206,7 @@ seo:
               "name": "Who is Diana Maria Sima?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Diana Maria Sima is the Brand Ambassador of MIA Shellac, the face and voice of the agency in its video content. She works with short-form video, tests new digital tools and brings a Gen Z perspective to the team."
+                "text": "Diana Maria Sima is Co-founder and Brand Ambassador of MIA Shellac, the face and voice of the agency in its video content. She works with short-form video, tests new digital tools and brings a Gen Z perspective to the team."
               }
             },
             {
@@ -246,7 +251,7 @@ seo:
           "@type": "Person",
           "@id": "https://miashellac.com/#diana-maria-sima",
           "name": "Diana Maria Sima",
-          "jobTitle": "Brand Ambassador",
+          "jobTitle": "Co-founder and Brand Ambassador",
           "image": "https://miashellac.com/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac.jpg",
           "worksFor": {
             "@id": "https://miashellac.com/#business"
@@ -310,6 +315,7 @@ seo:
 .fm-world svg{width:100%;height:auto;display:block}
 .fm-world .route{stroke-dasharray:1;stroke-dashoffset:1}
 .fm-world p{font-family:'Playfair Display',serif;font-style:italic;font-size:20px;margin:6px 0 0;color:#F6EBDD}
+.fm-team{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}.fm-team div{background:linear-gradient(160deg,#5E0F18,#2A070C);color:#FBF6F1;padding:16px;border-radius:6px;border-top:3px solid #E0404C}.fm-team b{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:18px}.fm-team span{display:block;font-size:13px;color:#F6E3A1;margin-top:4px}@media (max-width:640px){.fm-team{grid-template-columns:1fr 1fr}}
 .fm-scene{border-left:3px solid #9E1B24;padding:6px 0 6px 20px;font-family:'Playfair Display',serif;font-size:20px;line-height:1.5;color:#3A0A10;margin:30px 0}
 .fm-rv{opacity:1}
 @supports (animation-timeline:view()){
@@ -324,7 +330,7 @@ seo:
 @media (max-width:640px){.fm-duo{grid-template-columns:1fr}.fm-knot{display:none}.fm-split{grid-template-columns:1fr}.fm-split svg{height:50px}}
 @media (prefers-reduced-motion:reduce){.fm-hero *,.fm-rv,.fm-knot path,.fm-split svg path,.fm-world .route{animation:none!important;opacity:1!important;stroke-dashoffset:0!important;transform:none!important}}
 </style>
-<p class="lead">Before MIA Shellac existed, <strong>Iulia Andreea Petrică</strong> and <strong>Diana Maria Sima</strong> were already working together. Iulia brought the strategy and the questions for the client. Diana had the instinct to sense which part of a conversation deserved to become a reel. When Iulia created <strong>MIA Shellac | Marketing in Action</strong>, she already knew who she wanted in front of the camera.</p>
+<p class="lead">Before MIA Shellac existed, <strong>Iulia Andreea Petrică</strong> and <strong>Diana Maria Sima</strong> were already working together. Iulia brought the strategy and the questions for the client. Diana had the instinct to sense which part of a conversation deserved to become a reel. When Iulia created <strong>MIA Shellac | Marketing in Action</strong>, she already knew who she wanted by her side: Diana became co-founder and the face of the agency.</p>
 
 <figure class="fm-hero" role="img" aria-label="Iulia Andreea Petrică and Diana Maria Sima, the MIA Shellac team, tied by a red thread"><svg viewBox="0 0 1800 1000" xmlns="http://www.w3.org/2000/svg">
 <defs><radialGradient id="fmBg" cx="50%" cy="30%" r="75%"><stop offset="0" stop-color="#8E1A24"/><stop offset=".45" stop-color="#5E0F18"/><stop offset="1" stop-color="#2A070C"/></radialGradient>
@@ -338,15 +344,16 @@ seo:
 <image class="p p2" href="/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac-cutout.webp" x="880" y="43.3" width="880" height="979"/>
 <path class="tie" pathLength="1" d="M 386.32000000000005 885.2344444444444 A 11.182222222222222 21.665555555555553 0 1 0 386.32000000000005 928.5655555555555 A 11.182222222222222 21.665555555555553 0 1 0 386.32000000000005 885.2344444444444 M 393.0293333333334 922.0658888888888 C 408.68444444444447 941.5648888888888, 391.91111111111115 950.2311111111111, 413.1573333333334 958.8973333333333 M 393.0293333333334 922.0658888888888 C 415.3937777777778 930.7321111111111, 422.10311111111116 945.898, 426.576 941.5648888888888 M 1211.52 946.6544444444445 A 11.182222222222222 21.665555555555553 0 1 0 1211.52 989.9855555555556 A 11.182222222222222 21.665555555555553 0 1 0 1211.52 946.6544444444445 M 1218.2293333333332 983.4858888888889 C 1233.8844444444444 1002.9848888888889, 1217.111111111111 1011.6511111111112, 1238.3573333333334 1020.3173333333334 M 1218.2293333333332 983.4858888888889 C 1240.5937777777779 992.1521111111111, 1247.303111111111 1007.3180000000001, 1251.776 1002.9848888888889" fill="none" stroke="#C42A36" stroke-width="5" stroke-linecap="round"/>
 <g class="tag t1"><rect x="60" y="700" width="380" height="90" fill="rgba(30,6,10,.7)"/><rect x="60" y="700" width="4" height="90" fill="#D8B98A"/><text x="84" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Iulia Andreea Petrică</text><text x="84" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">FOUNDER &amp; CEO</text></g>
-<g class="tag t2"><rect x="1380" y="700" width="350" height="90" fill="rgba(30,6,10,.7)"/><rect x="1380" y="700" width="4" height="90" fill="#D8B98A"/><text x="1404" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Diana Maria Sima</text><text x="1404" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">BRAND AMBASSADOR</text></g>
+<g class="tag t2"><rect x="1180" y="700" width="560" height="90" fill="rgba(30,6,10,.7)"/><rect x="1180" y="700" width="4" height="90" fill="#D8B98A"/><text x="1204" y="742" fill="#FBF6F1" font-family="Playfair Display,serif" font-size="30">Diana Maria Sima</text><text x="1204" y="772" fill="#F6E3A1" font-family="Montserrat,sans-serif" font-weight="700" font-size="14" letter-spacing="3">CO-FOUNDER &amp; BRAND AMBASSADOR</text></g>
 </svg></figure>
 
 <p>Today a whole team works behind MIA. But the agency's story starts with the two of them, with a collaboration that came before the brand and a shared ambition from the very beginning: <strong>they wanted to work internationally</strong>. And if you have read <a href="/en/blog/mia-shellac-story-red-thread/">the story of the red thread</a>, you already know that at MIA nothing is a coincidence.</p>
 
 <nav class="toc" aria-label="Contents"><p><strong>Contents</strong></p><ol>
 <li><a href="#iulia-andreea-petrica">Iulia Andreea Petrică, founder of MIA Shellac</a></li>
-<li><a href="#diana-maria-sima">Diana Maria Sima, the face of MIA Shellac</a></li>
+<li><a href="#diana-maria-sima">Diana Maria Sima, co-founder and the face of MIA Shellac</a></li>
 <li><a href="#a-decade-apart">A decade apart: millennial and Gen Z</a></li>
+<li><a href="#team">Behind MIA: a whole team</a></li>
 <li><a href="#international">Why we wanted to work internationally from day one</a></li>
 <li><a href="#faq">FAQ</a></li>
 </ol></nav>
@@ -354,7 +361,7 @@ seo:
 <div class="fm-duo">
 <div class="fm-card fm-rv fm-l"><img src="/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.webp" width="800" height="800" loading="lazy" alt="Iulia Andreea Petrică, Founder and CEO of MIA Shellac | Marketing in Action"><div><b>Iulia Andreea Petrică</b><span>Founder &amp; CEO</span><p>She runs the agency and works directly with entrepreneurs on the strategy, positioning and identity of their brands.</p></div></div>
 <svg class="fm-knot" viewBox="0 0 64 64" aria-hidden="true"><path pathLength="1" d="M2 40 C 18 40, 22 14, 32 14 C 44 14, 44 34, 32 34 C 20 34, 22 12, 36 22 C 46 30, 50 40, 62 40" fill="none" stroke="#E0404C" stroke-width="4" stroke-linecap="round"/></svg>
-<div class="fm-card fm-rv fm-r"><img src="/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac.webp" width="800" height="800" loading="lazy" alt="Diana Maria Sima, Brand Ambassador of MIA Shellac | Marketing in Action"><div><b>Diana Maria Sima</b><span>Brand Ambassador</span><p>The voice and face of MIA in video content. You will find her in front of the camera, on shoots and out in the field.</p></div></div>
+<div class="fm-card fm-rv fm-r"><img src="/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac.webp" width="800" height="800" loading="lazy" alt="Diana Maria Sima, Co-founder and Brand Ambassador of MIA Shellac | Marketing in Action"><div><b>Diana Maria Sima</b><span>Co-fondatoare &amp; Brand Ambassador</span><p>The voice and face of MIA in video content. You will find her in front of the camera, on shoots and out in the field.</p></div></div>
 </div>
 
 <h2 id="iulia-andreea-petrica">Iulia Andreea Petrică, founder of MIA Shellac</h2>
@@ -366,8 +373,8 @@ seo:
 </ul>
 <p>Branding work starts with those answers. And the principle Iulia built MIA on fits into three words that remain part of the agency's identity: <strong>Strategy comes first.</strong></p>
 
-<h2 id="diana-maria-sima">Diana Maria Sima, the face of MIA Shellac</h2>
-<p>Diana is <strong>MIA's Brand Ambassador</strong> and the face you meet in the agency's reels. She works with short-form video, tests new digital tools and brings to the team the perspective of someone for whom speaking to a camera comes naturally. She turns the team's ideas into reels and conversations with our audience.</p>
+<h2 id="diana-maria-sima">Diana Maria Sima, co-founder and the face of MIA Shellac</h2>
+<p>Diana is <strong>Co-founder and Brand Ambassador of MIA</strong> and the face you meet in the agency's reels. She works with short-form video, tests new digital tools and brings to the team the perspective of someone for whom speaking to a camera comes naturally. She turns the team's ideas into reels and conversations with our audience.</p>
 
 <h2 id="a-decade-apart">A decade apart: millennial and Gen Z</h2>
 <p>There is roughly a decade between Iulia and Diana. Iulia is a millennial, Diana is Gen Z, and the difference shows at its best when they work on the same idea.</p>
@@ -375,6 +382,17 @@ seo:
 <div class="c fm-rv fm-l"><b>Iulia</b><small>Millennial · The why</small><p>She can start from an hour-long conversation with an entrepreneur and find the message the brand needs. She understands <strong>why</strong> something is worth saying.</p></div>
 <svg viewBox="0 0 60 200" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M0 30 C 40 30, 20 100, 30 100 C 40 100, 20 170, 60 170" fill="none" stroke="#9E1B24" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
 <div class="c fm-rv fm-r"><b>Diana</b><small>Gen Z · The how</small><p>She can listen to that message and find the opening line of a reel. She senses <strong>how</strong> to open the conversation so that people stay to listen.</p></div>
+</div>
+
+<h2 id="team">Behind MIA: a whole team</h2>
+<p>Iulia and Diana are the two ends of the thread. Between them, it runs through the people who keep MIA moving every day: strategists, designers, video creators, ads specialists and web people. Every project has a dedicated team, and every brand gets the same attention, from the first question to the last frame we film.</p>
+<div class="fm-team fm-rv">
+<div><b>Strategy &amp; branding</b><span>Positioning, identity, naming</span></div>
+<div><b>Social media &amp; content</b><span>Calendars, copy, community</span></div>
+<div><b>Video &amp; photo</b><span>Reels, shoots, photo sessions</span></div>
+<div><b>Meta &amp; Google Ads</b><span>Campaigns, budgets, results</span></div>
+<div><b>Web &amp; SEO</b><span>Websites, blogs, Google</span></div>
+<div><b>Events &amp; PR</b><span>Launches, press, partnerships</span></div>
 </div>
 
 <h2 id="international">Why we wanted to work internationally from day one</h2>
@@ -393,12 +411,12 @@ seo:
 
 <h2 id="faq">Frequently asked questions about the MIA Shellac team</h2>
 <div class="faq">
-<h3>Who founded MIA Shellac?</h3>
-<p>MIA Shellac | Marketing in Action was founded by Iulia Andreea Petrică. The idea for the agency, its name and the MIA Shellac identity are hers. She leads the agency as Founder and CEO.</p>
+<h3>Who are the founders of MIA Shellac?</h3>
+<p>MIA Shellac | Marketing in Action was founded by Iulia Andreea Petrică together with co-founder Diana Maria Sima. The idea for the agency, its name and the MIA Shellac identity are hers. She leads the agency as Founder and CEO. Diana Maria Sima is Co-founder and Brand Ambassador.</p>
 <h3>Who is Iulia Andreea Petrică?</h3>
 <p>Iulia Andreea Petrică is the Founder and CEO of MIA Shellac. She runs the agency, builds brand strategy and works directly with entrepreneurs on the positioning and identity of their brands.</p>
 <h3>Who is Diana Maria Sima?</h3>
-<p>Diana Maria Sima is the Brand Ambassador of MIA Shellac, the face and voice of the agency in its video content. She works with short-form video, tests new digital tools and brings a Gen Z perspective to the team.</p>
+<p>Diana Maria Sima is Co-founder and Brand Ambassador of MIA Shellac, the face and voice of the agency in its video content. She works with short-form video, tests new digital tools and brings a Gen Z perspective to the team.</p>
 <h3>Does MIA Shellac work with clients outside Romania?</h3>
 <p>Yes. We already run international projects and want more: we work with entrepreneurs from other countries, help Romanian brands present themselves to new audiences and act as the marketing partner in Romania for international projects.</p>
 <h3>Where is the MIA Shellac office?</h3>
