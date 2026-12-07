@@ -279,6 +279,58 @@ collections:
           - { label: "Your Budget. Our Creativity. Every Detail.: text (EN)", name: budget_text_en, widget: markdown, required: false }
           - { label: "SEO title", name: seo_title, widget: string }
           - { label: "Meta description", name: seo_description, widget: text }
+      - name: comunitate
+        label: "Pagina Comunitate (Ușa Roșie): calendarul întâlnirilor"
+        file: src/_data/comunitate.json
+        fields:
+          - label: "Întâlniri (apar în calendar, în listă și în formular)"
+            name: sessions
+            widget: list
+            summary: "{{fields.date}} · {{fields.title_ro}}"
+            hint: "Adaugă o întâlnire nouă cu „Add”. Cele trecute se marchează singure ca încheiate. Ca să ascunzi una, pune-o pe Draft."
+            fields:
+              - label: Status
+                name: status
+                widget: select
+                default: published
+                options:
+                  - { label: "Publicată (apare pe site)", value: published }
+                  - { label: "Draft (nu apare)", value: draft }
+              - { label: "Data și ora", name: date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ssZ", picker_utc: false }
+              - { label: "Durata (minute)", name: duration_min, widget: number, value_type: int, default: 90 }
+              - label: Format
+                name: format
+                widget: select
+                options:
+                  - { label: "Cafeaua de la Ușa Roșie (întâlnirea lunară)", value: cafea }
+                  - { label: "Strat cu Strat (curs practic)", value: strat }
+                  - { label: "Online", value: online }
+              - label: "Stratul MIA"
+                name: layer
+                widget: select
+                options:
+                  - { label: "01 Scoarța", value: scoarta }
+                  - { label: "02 Rășina", value: rasina }
+                  - { label: "03 Finisajul", value: finisaj }
+                  - { label: "04 Strălucirea", value: stralucire }
+                  - { label: "05 Firul", value: fir }
+              - { label: "Titlu (RO)", name: title_ro, widget: string }
+              - { label: "Titlu (EN)", name: title_en, widget: string, required: false }
+              - { label: "Descriere (RO): ce face omul și cu ce pleacă", name: text_ro, widget: text }
+              - { label: "Descriere (EN)", name: text_en, widget: text, required: false }
+              - { label: "Număr de locuri", name: seats, widget: number, value_type: int, default: 12, required: false }
+              - label: Locație
+                name: location
+                widget: select
+                default: office
+                options:
+                  - { label: "Biroul MIA (Sf. Constantin 24)", value: office }
+                  - { label: "Online", value: online }
+          - { label: "Text despre locuri (RO)", name: places_note_ro, widget: string }
+          - { label: "Text despre locuri (EN)", name: places_note_en, widget: string }
+          - { label: "Link grup WhatsApp al comunității (opțional)", name: whatsapp_group, widget: string, required: false, hint: "Gol = se folosește WhatsApp-ul MIA." }
+          - { label: "SEO title", name: seo_title, widget: string }
+          - { label: "Meta description", name: seo_description, widget: text }
       - name: blogpage
         label: "Pagina Blog: video"
         file: src/_data/blogpage.json

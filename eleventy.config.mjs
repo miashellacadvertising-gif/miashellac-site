@@ -61,8 +61,8 @@ function copyOriginal(outDir) {
       // only change on the homepage: a BLOG link in the menu, right after PORTFOLIO.
       // (The PORTFOLIO link itself is added by the Netlify snippet, so we clone it once it exists.)
       if (!h.includes("mia-blog-nav")) {
-        const add = `<style>@media (max-width:900px){#mia-blog-nav,#mia-events-nav{display:none!important}}@media (min-width:901px){#mia-blog-hero,#mia-events-hero{display:none!important}}@media (max-width:900px){#mia-blog-hero,#mia-events-hero{display:flex!important;width:fit-content;justify-content:center;margin:8px auto!important}}</style>
-<script>(function(){var n=0;function go(){var pf=document.getElementById('mia-pf-nav');if(document.getElementById('mia-blog-nav'))return;if(!pf){if(n++<150)setTimeout(go,100);return;}var c=pf.cloneNode(true);c.id='mia-blog-nav';c.setAttribute('href','/blog/');c.removeAttribute('target');if(c.children.length>=2){c.children[0].textContent='Blog';c.children[1].textContent='Blog';}else{c.textContent='Blog';}pf.parentNode.insertBefore(c,pf.nextSibling);var e=c.cloneNode(true);e.id='mia-events-nav';e.setAttribute('href','/events/');if(e.children.length>=2){e.children[0].textContent='Events';e.children[1].textContent='Evenimente';}else{e.textContent='Events';}c.parentNode.insertBefore(e,c.nextSibling);var hero=document.getElementById('mia-pf-hero');var src=[].slice.call(document.querySelectorAll('a[href="#packages"]')).filter(function(a){return /border/.test(a.getAttribute('style')||'')})[0];if(hero&&src&&!document.getElementById('mia-blog-hero')){var last=hero;[['mia-blog-hero','/blog/','Blog','Blog'],['mia-events-hero','/events/','Events','Evenimente']].forEach(function(x){var k=src.cloneNode(true);k.id=x[0];k.setAttribute('href',x[1]);if(k.children.length>=2){k.children[0].textContent=x[2];k.children[1].textContent=x[3];}else{k.textContent=x[2];}last.parentNode.insertBefore(k,last.nextSibling);last=k;});var fit=function(){var w=Math.max(hero.offsetWidth,src.offsetWidth);['mia-blog-hero','mia-events-hero'].forEach(function(i){var el=document.getElementById(i);if(el){el.style.boxSizing='border-box';el.style.minWidth=w+'px';}});};fit();addEventListener('resize',fit);}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+        const add = `<style>@media (max-width:900px){#mia-blog-nav,#mia-events-nav,#mia-community-nav{display:none!important}}@media (min-width:901px){#mia-blog-hero,#mia-events-hero,#mia-community-hero{display:none!important}}@media (max-width:900px){#mia-blog-hero,#mia-events-hero,#mia-community-hero{display:flex!important;width:fit-content;justify-content:center;margin:8px auto!important}}#mia-community-nav,#mia-community-hero{gap:8px;align-items:center}#mia-community-nav::before,#mia-community-hero::before{content:'';display:inline-block;width:9px;height:13px;margin-right:8px;border-radius:5px 5px 0 0;background:#9E1B24;animation:miaDoorPing 2.2s infinite}@keyframes miaDoorPing{0%{box-shadow:0 0 0 0 rgba(158,27,36,.5)}70%{box-shadow:0 0 0 7px rgba(158,27,36,0)}100%{box-shadow:0 0 0 0 rgba(158,27,36,0)}}@media (prefers-reduced-motion:reduce){#mia-community-nav::before,#mia-community-hero::before{animation:none}}</style>
+<script>(function(){var n=0;function go(){var pf=document.getElementById('mia-pf-nav');if(document.getElementById('mia-blog-nav'))return;if(!pf){if(n++<150)setTimeout(go,100);return;}var c=pf.cloneNode(true);c.id='mia-blog-nav';c.setAttribute('href','/blog/');c.removeAttribute('target');if(c.children.length>=2){c.children[0].textContent='Blog';c.children[1].textContent='Blog';}else{c.textContent='Blog';}pf.parentNode.insertBefore(c,pf.nextSibling);var e=c.cloneNode(true);e.id='mia-events-nav';e.setAttribute('href','/events/');if(e.children.length>=2){e.children[0].textContent='Events';e.children[1].textContent='Evenimente';}else{e.textContent='Events';}c.parentNode.insertBefore(e,c.nextSibling);var u=e.cloneNode(true);u.id='mia-community-nav';u.setAttribute('href','/comunitate/');if(u.children.length>=2){u.children[0].textContent='Community';u.children[1].textContent='Comunitate';}else{u.textContent='Comunitate';}e.parentNode.insertBefore(u,e.nextSibling);var hero=document.getElementById('mia-pf-hero');var src=[].slice.call(document.querySelectorAll('a[href="#packages"]')).filter(function(a){return /border/.test(a.getAttribute('style')||'')})[0];if(hero&&src&&!document.getElementById('mia-blog-hero')){var last=hero;[['mia-blog-hero','/blog/','Blog','Blog'],['mia-events-hero','/events/','Events','Evenimente'],['mia-community-hero','/comunitate/','Community','Comunitate']].forEach(function(x){var k=src.cloneNode(true);k.id=x[0];k.setAttribute('href',x[1]);if(k.children.length>=2){k.children[0].textContent=x[2];k.children[1].textContent=x[3];}else{k.textContent=x[2];}last.parentNode.insertBefore(k,last.nextSibling);last=k;});var fit=function(){var w=Math.max(hero.offsetWidth,src.offsetWidth);['mia-blog-hero','mia-events-hero','mia-community-hero'].forEach(function(i){var el=document.getElementById(i);if(el){el.style.boxSizing='border-box';el.style.minWidth=w+'px';}});};fit();addEventListener('resize',fit);}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
 `;
         const i = h.lastIndexOf("</body>");
         h = i > -1 ? h.slice(0, i) + add + h.slice(i) : h + add;
@@ -132,6 +132,32 @@ export default function (eleventyConfig) {
     }
     return out;
   });
+  // ---------- Ușa Roșie (community): schema.org Event for every published session ----------
+  eleventyConfig.addFilter("urEvents", (sessions = [], site = {}) => sessions.map((s) => {
+    const start = new Date(s.date);
+    const end = new Date(start.getTime() + (s.duration_min || 90) * 60000);
+    const online = s.location === "online";
+    return {
+      "@type": "Event",
+      name: `${s.title_ro} | Ușa Roșie by MIA`,
+      description: s.text_ro,
+      startDate: start.toISOString(),
+      endDate: end.toISOString(),
+      eventStatus: "https://schema.org/EventScheduled",
+      eventAttendanceMode: online ? "https://schema.org/OnlineEventAttendanceMode" : "https://schema.org/OfflineEventAttendanceMode",
+      isAccessibleForFree: true,
+      inLanguage: "ro",
+      image: [site.url + "/assets/blog/usa-rosie-mia-shellac-agentie-marketing-bucuresti-cismigiu-og.jpg"],
+      url: site.url + "/comunitate/#calendar",
+      location: online ? { "@type": "VirtualLocation", url: site.url + "/comunitate/" } : {
+        "@type": "Place", name: "MIA Shellac, Ușa Roșie",
+        address: { "@type": "PostalAddress", streetAddress: "Strada Sfântul Constantin 24", addressLocality: "București", postalCode: "010219", addressCountry: "RO" },
+      },
+      offers: { "@type": "Offer", price: 0, priceCurrency: "RON", availability: "https://schema.org/InStock", url: site.url + "/comunitate/#inscriere", validFrom: "2026-12-07T00:00:00+02:00" },
+      organizer: { "@type": "Organization", name: site.name, url: site.url },
+      performer: { "@type": "Organization", name: site.name },
+    };
+  }));
   eleventyConfig.addFilter("byKey", (arr = [], key, val) => arr.filter((x) => (x.data ? x.data[key] : x[key]) === val));
   eleventyConfig.addFilter("otherThan", (arr = [], url, n = 3) => arr.filter((p) => p.url !== url).slice(0, n));
   eleventyConfig.addFilter("hasText", (cats = []) => cats.filter((c) => (c.text_ro || c.text_en || c.image)));
