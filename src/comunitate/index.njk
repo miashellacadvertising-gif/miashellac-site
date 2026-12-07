@@ -84,6 +84,35 @@ eleventyComputed:
   {%- for i in range(0, 4) %}<span>{% t "Intri", "Walk in" %}</span><i>✦</i><span>{% t "Înveți", "Learn" %}</span><i>✦</i><span>{% t "Pleci cu ceva", "Leave with something" %}</span><i>✦</i>{% endfor %}
 </div></div>
 
+{# ============ 1b. VIDEO: astăzi facem invers ============ #}
+<section class="ur-video" id="video" aria-labelledby="video-title">
+  <div class="wrap ur-video__in">
+    <figure class="ur-video__phone reveal">
+      <video id="ur-reel" src="/assets/video/usa-rosie-mia-shellac-birou-cismigiu.mp4" poster="/assets/video/usa-rosie-mia-shellac-poster.jpg" autoplay muted loop playsinline preload="metadata" controls aria-label="{{ 'Video: biroul MIA Shellac de lângă Cișmigiu / Video: the MIA Shellac office next to Cișmigiu' }}"></video>
+      <button type="button" class="ur-video__sound" id="ur-sound" aria-pressed="false"><span aria-hidden="true">🔊</span> {% t "Pornește sunetul", "Turn the sound on" %}</button>
+    </figure>
+    <div class="ur-video__copy">
+      <p class="eyebrow">{% t "Vino la noi", "Come visit us" %}</p>
+      <h2 id="video-title" class="sec-title">{% t "Astăzi facem <em>invers</em>", "Today we do it the <em>other way</em>" %}</h2>
+      <span class="hero__rule hero__rule--left" aria-hidden="true"></span>
+      <p>{% t "De obicei venim noi la tine: vedem cum începe o zi în business-ul tău, ce întreabă clienții când intră pe ușă și ce le răspunzi tu, de fiecare dată cu drag.", "We usually come to you: we see how a day starts in your business, what customers ask when they walk in and how you answer, every single time." %}</p>
+      <p>{% t "Acum te invităm noi la birou, lângă Cișmigiu. În spatele ușii roșii e locul în care ne întoarcem cu toate ideile după o vizită la tine.", "Now we invite you to our office next to Cișmigiu. Behind the red door is the place we come back to with all the ideas after visiting you." %}</p>
+      <p class="ur-video__addr">📍 Str. Sfântul Constantin 24 · {% t "lângă Cișmigiu, București", "next to Cișmigiu, Bucharest" %}</p>
+      <div class="ur-hero__ctas">
+        <a href="#inscriere" class="btn btn--burgundy">{% t "Rezervă-ți locul", "Save your seat" %}</a>
+        <a href="#calendar" class="btn btn--ghost">{% t "Vezi calendarul", "See the calendar" %}</a>
+      </div>
+    </div>
+  </div>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Ușa Roșie · biroul MIA Shellac de lângă Cișmigiu","description":"Astăzi facem invers: MIA Shellac | Marketing in Action te invită la birou, pe Strada Sfântul Constantin 24, lângă Cișmigiu, București.","thumbnailUrl":"https://miashellac.com/assets/video/usa-rosie-mia-shellac-poster.jpg","contentUrl":"https://miashellac.com/assets/video/usa-rosie-mia-shellac-birou-cismigiu.mp4","uploadDate":"2026-12-07T23:00:00+02:00","duration":"PT21S","inLanguage":"ro","publisher":{"@type":"Organization","name":"MIA Shellac","url":"https://miashellac.com","logo":{"@type":"ImageObject","url":"https://miashellac.com/assets/mia-logo.png"}}}</script>
+  <script>
+  (function(){var v=document.getElementById('ur-reel'),b=document.getElementById('ur-sound');if(!v||!b)return;
+  function upd(){b.setAttribute('aria-pressed',String(!v.muted));b.classList.toggle('is-on',!v.muted);}
+  b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}upd();});
+  v.addEventListener('volumechange',upd);})();
+  </script>
+</section>
+
 {# ============ 2. HOW IT WORKS ============ #}
 <section class="ur-how" aria-labelledby="how-title">
   <div class="wrap">

@@ -243,3 +243,15 @@
 .ur-door__dots i{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--burgundy);transition:background .3s,transform .3s}
 .ur-door__dots i.on{background:var(--burgundy);transform:scale(1.2)}
 @media (prefers-reduced-motion:reduce){.ur-door__sign,.ur-holiday__ico{animation:none}.ur-knock{animation-duration:.01s}}
+
+/* ---------- video: astăzi facem invers ---------- */
+.ur-video{padding:clamp(56px,7vw,100px) 0;background:linear-gradient(180deg,var(--cream) 0%,#f6ebdd 100%)}
+.ur-video__in{display:grid;gap:44px;align-items:center}
+@media (min-width:900px){.ur-video__in{grid-template-columns:auto 1fr;gap:72px}}
+.ur-video__phone{position:relative;margin:0 auto;width:min(360px,86vw);aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:var(--burgundy-deep);box-shadow:0 40px 90px -40px rgba(94,15,24,.65),0 0 0 8px #fff,0 0 0 9px rgba(158,27,36,.25)}
+.ur-video__phone video{width:100%;height:100%;object-fit:cover;display:block}
+.ur-video__sound{position:absolute;left:50%;bottom:64px;transform:translateX(-50%);border:0;cursor:pointer;background:rgba(255,255,255,.92);color:var(--burgundy);font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:12px 18px;white-space:nowrap;border-radius:999px;box-shadow:0 10px 30px -10px rgba(0,0,0,.45);transition:opacity .4s,transform .4s var(--ease)}
+.ur-video__sound:hover{transform:translateX(-50%) translateY(-2px)}
+.ur-video__sound.is-on{opacity:0;pointer-events:none}
+.ur-video__copy p{font-size:17px;color:var(--ink-2);max-width:560px}
+.ur-video__addr{font-weight:600;color:var(--burgundy)!important}
