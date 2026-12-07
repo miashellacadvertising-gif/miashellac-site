@@ -7,7 +7,7 @@ date: 2026-12-02T14:00:00+02:00
 category: mia-insights
 featured: false
 card_position: "18% center"
-author: "MIA | Marketing in Action"
+author: "Iulia Andreea Petrică"
 cover: /assets/blog/buget-de-marketing-2027-q1.webp
 cover_alt: "Buget de marketing 2027: Q1 decide cum arat\u0103 tot anul. Ianuarie, februarie, martie: 20% din buget, 100% din direc\u021bie."
 excerpt: "C\u00e2t investesc firmele \u00een marketing \u00een 2027, ce \u00eenseamn\u0103 Q1 pentru cifra de afaceri \u0219i cum \u00ee\u021bi calibrezi bugetul din ianuarie. Cu calculator interactiv."
@@ -58,9 +58,14 @@ seo:
           ],
           "mainEntityOfPage": "https://miashellac.com/blog/buget-de-marketing-2027-q1-romania/",
           "author": {
-            "@type": "Organization",
-            "name": "MIA | Marketing in Action",
-            "url": "https://miashellac.com/"
+            "@type": "Person",
+            "@id": "https://miashellac.com/#iulia-andreea-petrica",
+            "name": "Iulia Andreea Petrică",
+            "jobTitle": "CEO & Founder, MIA Shellac",
+            "url": "https://miashellac.com/blog/fetele-din-spatele-mia-shellac/#iulia-andreea-petrica",
+            "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg",
+            "worksFor": { "@type": "Organization", "@id": "https://miashellac.com/#org", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Academia de Studii Economice din București", "url": "https://www.ase.ro/" }
           },
           "publisher": {
             "@type": "Organization",

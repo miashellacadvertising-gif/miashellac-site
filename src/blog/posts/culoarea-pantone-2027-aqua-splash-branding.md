@@ -6,7 +6,7 @@ status: published
 date: 2026-12-02T09:00:00+02:00
 category: trends-ideas
 featured: false
-author: "MIA | Marketing in Action"
+author: "Iulia Andreea Petrică"
 cover: /assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp
 cover_alt: "Eșantion Pantone 14-4812 TCX Aqua Splash cu logo MIA pe fundal burgund: Nu e doar un cod. E o decizie de brand. Culoarea anului 2027"
 cover_narrow: true
@@ -65,9 +65,14 @@ seo:
           ],
           "mainEntityOfPage": "https://miashellac.com/blog/culoarea-pantone-2027-aqua-splash-branding/",
           "author": {
-            "@type": "Organization",
-            "name": "MIA | Marketing in Action",
-            "url": "https://miashellac.com/"
+            "@type": "Person",
+            "@id": "https://miashellac.com/#iulia-andreea-petrica",
+            "name": "Iulia Andreea Petrică",
+            "jobTitle": "CEO & Founder, MIA Shellac",
+            "url": "https://miashellac.com/blog/fetele-din-spatele-mia-shellac/#iulia-andreea-petrica",
+            "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg",
+            "worksFor": { "@type": "Organization", "@id": "https://miashellac.com/#org", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Academia de Studii Economice din București", "url": "https://www.ase.ro/" }
           },
           "publisher": {
             "@type": "Organization",

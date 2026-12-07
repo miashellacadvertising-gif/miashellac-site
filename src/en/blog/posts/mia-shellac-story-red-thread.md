@@ -55,9 +55,13 @@ seo:
           "mainEntityOfPage": "https://miashellac.com/en/blog/mia-shellac-story-red-thread/",
           "author": {
             "@type": "Person",
+            "@id": "https://miashellac.com/#iulia-andreea-petrica",
             "name": "Iulia Andreea Petrică",
             "jobTitle": "CEO & Founder, MIA Shellac",
-            "url": "https://miashellac.com/"
+            "url": "https://miashellac.com/blog/fetele-din-spatele-mia-shellac/#iulia-andreea-petrica",
+            "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg",
+            "worksFor": { "@type": "Organization", "@id": "https://miashellac.com/#org", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Academia de Studii Economice din București", "url": "https://www.ase.ro/" }
           },
           "publisher": {
             "@type": "Organization",

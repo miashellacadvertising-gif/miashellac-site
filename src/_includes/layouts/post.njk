@@ -20,7 +20,7 @@ bodyClass: page-post
       "articleSection": catLbl,
       "keywords": ([seo.keyword] if seo and seo.keyword else []).concat(seo.keywords if seo and seo.keywords else []) | join(", "),
       "wordCount": readingMinutes * 200,
-      "author": { "@type": "Organization" if (not author or author == site.defaultAuthor) else "Person", "name": author or site.defaultAuthor },
+      "author": ({ "@type": "Person", "@id": site.url + "/#iulia-andreea-petrica", "name": "Iulia Andreea Petrică", "jobTitle": "CEO & Founder, MIA Shellac", "worksFor": { "@id": site.url + "/#org" } } if (author == "Iulia Andreea Petrică") else { "@type": "Organization" if (not author or author == site.defaultAuthor) else "Person", "name": author or site.defaultAuthor }),
       "publisher": { "@type": "Organization", "name": site.name, "url": site.url, "logo": { "@type": "ImageObject", "url": site.url + "/assets/mia-logo.png" } }
     },
     {

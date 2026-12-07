@@ -7,7 +7,7 @@ date: 2026-12-02T14:00:00+02:00
 category: mia-insights
 featured: false
 card_position: "18% center"
-author: "MIA | Marketing in Action"
+author: "Iulia Andreea Petrică"
 cover: /assets/blog/marketing-budget-2027-q1.webp
 cover_alt: "Marketing budget 2027: Q1 decides how the whole year looks. January, February, March: 20% of the budget, 100% of the direction."
 excerpt: "How much European companies invest in marketing in 2027, why Q1 matters financially and how to calibrate your budget from January. With an interactive calculator."
@@ -58,9 +58,14 @@ seo:
           ],
           "mainEntityOfPage": "https://miashellac.com/en/blog/marketing-budget-2027-q1-planning-europe/",
           "author": {
-            "@type": "Organization",
-            "name": "MIA | Marketing in Action",
-            "url": "https://miashellac.com/"
+            "@type": "Person",
+            "@id": "https://miashellac.com/#iulia-andreea-petrica",
+            "name": "Iulia Andreea Petrică",
+            "jobTitle": "CEO & Founder, MIA Shellac",
+            "url": "https://miashellac.com/blog/fetele-din-spatele-mia-shellac/#iulia-andreea-petrica",
+            "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg",
+            "worksFor": { "@type": "Organization", "@id": "https://miashellac.com/#org", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Academia de Studii Economice din București", "url": "https://www.ase.ro/" }
           },
           "publisher": {
             "@type": "Organization",
