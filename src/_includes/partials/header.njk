@@ -18,9 +18,10 @@
       <a href="/portofoliu/" class="hide-md">{{ "Portofoliu" if lang == "ro" else "Portfolio" }}</a>
       <a href="{{ '/en/blog/' if lang == 'en' else '/blog/' }}" {% if page.url and (page.url.startsWith('/blog/') or page.url.startsWith('/en/blog/')) %}aria-current="page"{% endif %}>Blog</a>
       <a href="/events/" {% if page.url and page.url.startsWith('/events/') %}aria-current="page"{% endif %}>{{ "Evenimente" if lang == "ro" else "Events" }}</a>
+      <a href="/comunitate/" class="nav-door" aria-label="Ușa Roșie · {{ 'Community' if lang == 'en' else 'Comunitate' }}" {% if page.url and page.url.startsWith('/comunitate/') %}aria-current="page"{% endif %}><span class="nav-door__t">{% if bilingual %}{% t "Comunitate", "Community" %}{% else %}{{ "Comunitate" if lang == "ro" else "Community" }}{% endif %}</span></a>
       <a href="{{ site.linkedin }}" class="hide-sm" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="{{ site.instagram }}" class="hide-sm" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href="{{ site.contactUrl }}" class="btn btn--dark btn--sm">{{ "Hai să vorbim" if lang == "ro" else "Let’s talk" }}</a>
+      <a href="{{ site.contactUrl }}" class="btn btn--dark btn--sm"><span class="btn__long">{{ "Hai să vorbim" if lang == "ro" else "Let’s talk" }}</span><span class="btn__short" aria-hidden="true">Contact</span></a>
     </nav>
   </div>
 </header>

@@ -1,0 +1,280 @@
+---
+layout: layouts/base.njk
+permalink: /comunitate/
+bilingual: true
+defaultLang: ro
+bodyClass: page-community
+extraCss: /assets/comunitate.css
+lang: ro
+ogImage: /assets/blog/usa-rosie-mia-shellac-agentie-marketing-bucuresti-cismigiu-og.jpg
+eleventyComputed:
+  title: "{{ comunitate.seo_title | safe }}"
+  metaDescription: "{{ comunitate.seo_description | safe }}"
+---
+{%- set layers = {
+  scoarta:    { n: "01", ro: "Scoarța",     en: "Bark" },
+  rasina:     { n: "02", ro: "Rășina",      en: "Resin" },
+  finisaj:    { n: "03", ro: "Finisajul",   en: "Finish" },
+  stralucire: { n: "04", ro: "Strălucirea", en: "Shine" },
+  fir:        { n: "05", ro: "Firul",       en: "Thread" }
+} %}
+{%- set formats = {
+  cafea: { ro: "Cafeaua de la Ușa Roșie", en: "Coffee at the Red Door" },
+  strat: { ro: "Strat cu Strat", en: "Layer by Layer" },
+  online: { ro: "Online", en: "Online" }
+} %}
+{%- set sessions = comunitate.sessions | byKey("status", "published") %}
+
+{# ============ 1. HERO + THE DOOR ============ #}
+<section class="ur-hero" aria-labelledby="ur-title">
+  <svg class="ur-thread" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 470 C 220 430, 330 250, 560 300 S 900 520, 1080 360 S 1300 140, 1460 170"/></svg>
+  <div class="wrap ur-hero__in">
+    <div class="ur-hero__copy">
+      <p class="ur-badge"><span class="ur-badge__dot" aria-hidden="true"></span>{% t "Acum gratuit · Locuri limitate", "Free for now · Limited seats" %}</p>
+      <p class="eyebrow">{% t "Comunitatea MIA Shellac", "The MIA Shellac community" %}</p>
+      <h1 id="ur-title" class="hero__title ur-hero__title">{% t "Ușa <em>Roșie</em>", "The Red <em>Door</em>" %}</h1>
+      <p class="hero__sub">{% t "Intri, înveți, pleci cu ceva.", "Walk in, learn, leave with something." %}</p>
+      <span class="hero__rule hero__rule--left" aria-hidden="true"></span>
+      <p class="ur-hero__lead">{% t "Cursuri și întâlniri gratuite de marketing pentru antreprenori, la biroul nostru de lângă Cișmigiu. Fără teorie de manual: lucrăm pe brandul tău, pe loc.", "Free marketing classes and meetups for entrepreneurs, at our office next to Cișmigiu. No textbook theory: we work on your brand, on the spot." %}</p>
+      <div class="ur-count" id="ur-count" aria-live="polite" hidden>
+        <p class="ur-count__lab">{% t "Următoarea ușă se deschide în", "The next door opens in" %}</p>
+        <div class="ur-count__nums">
+          <span><b data-cd="d">0</b><i>{% t "zile", "days" %}</i></span>
+          <span><b data-cd="h">0</b><i>{% t "ore", "hours" %}</i></span>
+          <span><b data-cd="m">0</b><i>{% t "minute", "minutes" %}</i></span>
+        </div>
+        <p class="ur-count__what" data-cd="title"></p>
+      </div>
+      <div class="ur-hero__ctas">
+        <a href="#inscriere" class="btn btn--burgundy">{% t "Rezervă-ți locul", "Save your seat" %}</a>
+        <a href="#test" class="btn btn--ghost">{% t "Fă testul ușii (1 minut)", "Take the door test (1 min)" %}</a>
+      </div>
+    </div>
+
+    <div class="ur-stage">
+      <button type="button" class="ur-door" id="ur-door" aria-pressed="false" aria-label="{{ 'Deschide ușa roșie / Open the red door' }}">
+        <span class="ur-door__arch" aria-hidden="true"></span>
+        <span class="ur-door__plate" aria-hidden="true">24</span>
+        <span class="ur-door__inside" aria-hidden="true">
+          <span class="ur-door__glow"></span>
+          <span class="ur-door__welcome">{% t "Intră.", "Come in." %}<small>{% t "Cafeaua e pe masă", "Coffee's on the table" %}</small></span>
+        </span>
+        <span class="ur-door__leaf ur-door__leaf--l" aria-hidden="true"><span class="ur-door__fan"></span><span class="ur-door__panel"></span><span class="ur-door__panel"></span><span class="ur-door__knob"></span></span>
+        <span class="ur-door__leaf ur-door__leaf--r" aria-hidden="true"><span class="ur-door__fan"></span><span class="ur-door__panel"></span><span class="ur-door__panel"></span><span class="ur-door__knob"></span></span>
+      </button>
+      <p class="ur-stage__hint" aria-hidden="true">{% t "Apasă pe ușă", "Tap the door" %} <span>↑</span></p>
+      <p class="ur-stage__addr">Str. Sfântul Constantin 24 · {% t "lângă Cișmigiu", "next to Cișmigiu" %}</p>
+    </div>
+  </div>
+</section>
+
+<div class="ur-marquee" aria-hidden="true"><div class="ur-marquee__track">
+  {%- for i in range(0, 4) %}<span>{% t "Intri", "Walk in" %}</span><i>✦</i><span>{% t "Înveți", "Learn" %}</span><i>✦</i><span>{% t "Pleci cu ceva", "Leave with something" %}</span><i>✦</i>{% endfor %}
+</div></div>
+
+{# ============ 2. HOW IT WORKS ============ #}
+<section class="ur-how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">{% t "Cum funcționează", "How it works" %}</p>
+      <h2 id="how-title" class="sec-title">{% t "Un mic univers, trei uși", "A small universe, three doors" %}</h2>
+    </div>
+    <div class="ur-formats">
+      <article class="ur-format reveal">
+        <span class="ur-format__ico" aria-hidden="true">☕</span>
+        <h3>{% t "Cafeaua de la Ușa Roșie", "Coffee at the Red Door" %}</h3>
+        <p>{% t "Întâlnirea lunară de la birou. O temă, o cafea, oameni care își construiesc afacerea ca tine.", "The monthly meetup at our office. One topic, one coffee, people building a business like you." %}</p>
+      </article>
+      <article class="ur-format reveal">
+        <span class="ur-format__ico" aria-hidden="true">≡</span>
+        <h3>{% t "Strat cu Strat", "Layer by Layer" %}</h3>
+        <p>{% t "Cursurile practice, după metoda MIA în 5 straturi: de la scoarță la strălucire. Fiecare curs se termină cu ceva făcut pe brandul tău.", "Hands-on classes built on the MIA 5-layer method: from bark to shine. Every class ends with something done on your brand." %}</p>
+      </article>
+      <article class="ur-format reveal">
+        <span class="ur-format__ico" aria-hidden="true">∿</span>
+        <h3>{% t "Firul Roșu", "The Red Thread" %}</h3>
+        <p>{% t "Comunitatea dintre întâlniri: resurse, întrebări, oameni care se recomandă între ei. Pentru că un antreprenor singur obosește repede.", "The community between meetups: resources, questions, people recommending each other. Because a lone founder gets tired fast." %}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+{# ============ 3. CALENDAR ============ #}
+<section class="ur-cal" id="calendar" aria-labelledby="cal-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">{% t "Calendar", "Calendar" %}</p>
+      <h2 id="cal-title" class="sec-title">{% t "Când se deschide ușa", "When the door opens" %}</h2>
+      <p class="sec-desc sec-desc--center">{% t comunitate.places_note_ro, comunitate.places_note_en %}</p>
+    </div>
+    <div class="ur-cal__grid">
+      <div class="ur-month reveal" id="ur-month">
+        <div class="ur-month__head">
+          <button type="button" class="ur-month__nav" data-month="-1" aria-label="Luna anterioară / Previous month">‹</button>
+          <p class="ur-month__title" id="ur-month-title"></p>
+          <button type="button" class="ur-month__nav" data-month="1" aria-label="Luna următoare / Next month">›</button>
+        </div>
+        <div class="ur-month__days" id="ur-month-days" role="grid"></div>
+        <p class="ur-month__legend"><span class="ur-dot" aria-hidden="true"></span>{% t "zi cu întâlnire: apasă pe ea", "day with a session: tap it" %}</p>
+      </div>
+      <ol class="ur-sessions" id="ur-sessions">
+        {%- for s in sessions %}
+        <li class="ur-session reveal" id="s-{{ s.date | isoDate | slugify }}" data-start="{{ s.date | isoDate }}" data-dur="{{ s.duration_min or 90 }}" data-title-ro="{{ s.title_ro }}" data-title-en="{{ s.title_en or s.title_ro }}" data-text="{{ s.text_ro }}">
+          <div class="ur-session__date">
+            <b data-fmt="day"></b>
+            <span data-fmt="mon"></span>
+            <small data-fmt="time"></small>
+          </div>
+          <div class="ur-session__body">
+            <p class="ur-session__meta">
+              <span class="ur-tag ur-tag--{{ s.format }}">{% t formats[s.format].ro, formats[s.format].en %}</span>
+              {%- if layers[s.layer] %}<span class="ur-tag ur-tag--layer">{{ layers[s.layer].n }} · {% t layers[s.layer].ro, layers[s.layer].en %}</span>{% endif %}
+              <span class="ur-tag ur-tag--free">{% t "Gratuit", "Free" %}</span>
+            </p>
+            <h3 class="ur-session__title">{% t s.title_ro, s.title_en %}</h3>
+            <p class="ur-session__text">{% t s.text_ro, s.text_en %}</p>
+            <p class="ur-session__where">{% if s.location == "online" %}Online{% else %}{{ site.address }}{% endif %}{% if s.seats %} · {{ s.seats }} {% t "locuri", "seats" %}{% endif %}</p>
+            <div class="ur-session__acts">
+              <a href="#inscriere" class="btn btn--burgundy btn--sm" data-book="{{ s.date | isoDate }}">{% t "Rezervă locul", "Save my seat" %}</a>
+              <a class="ur-add" data-gcal href="#" target="_blank" rel="noopener">{% t "+ Google Calendar", "+ Google Calendar" %}</a>
+              <button type="button" class="ur-add" data-ics>{% t "+ Apple / Outlook", "+ Apple / Outlook" %}</button>
+            </div>
+          </div>
+        </li>
+        {%- endfor %}
+        <li class="ur-session ur-session--empty" id="ur-empty" {% if sessions.length %}hidden{% endif %}>
+          <div class="ur-session__body">
+            <h3 class="ur-session__title">{% t "Următoarele date se anunță în curând", "New dates coming soon" %}</h3>
+            <p class="ur-session__text">{% t "Lasă-ne datele tale și îți spunem primii când se deschide ușa.", "Leave your details and you'll be the first to know when the door opens." %}</p>
+            <a href="#inscriere" class="btn btn--burgundy btn--sm">{% t "Anunță-mă", "Notify me" %}</a>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+{# ============ 4. THE GAME ============ #}
+<section class="ur-test" id="test" aria-labelledby="test-title">
+  <div class="wrap ur-test__in">
+    <div class="ur-test__intro">
+      <p class="eyebrow eyebrow--light">{% t "Joc · 6 întrebări · 1 minut", "Game · 6 questions · 1 minute" %}</p>
+      <h2 id="test-title" class="sec-title">{% t "Testul Ușii Roșii", "The Red Door Test" %}</h2>
+      <p class="ur-test__lead">{% t "La MIA, orice brand trece prin 5 straturi: de la scoarță la strălucire. Răspunde sincer și află în ce strat e brandul tău acum. Cu fiecare răspuns, ușa se deschide puțin.", "At MIA, every brand goes through 5 layers: from bark to shine. Answer honestly and find out which layer your brand is in right now. With every answer, the door opens a little." %}</p>
+      <ol class="ur-layers" aria-label="{{ 'Cele 5 straturi / The 5 layers' }}">
+        {%- for k, l in layers %}<li data-layer="{{ k }}"><b>{{ l.n }}</b> {% t l.ro, l.en %}</li>{% endfor %}
+      </ol>
+    </div>
+
+    <div class="ur-game" id="ur-game">
+      <div class="ur-game__door" aria-hidden="true">
+        <span class="ur-mini__leaf ur-mini__leaf--l"></span><span class="ur-mini__leaf ur-mini__leaf--r"></span>
+        <span class="ur-mini__light"></span>
+      </div>
+      <div class="ur-game__card">
+        <div class="ur-game__start" data-step="start">
+          <p class="ur-game__q">{% t "Gata să afli unde e brandul tău?", "Ready to find out where your brand stands?" %}</p>
+          <button type="button" class="btn btn--light" data-quiz-start>{% t "Începe testul", "Start the test" %}</button>
+        </div>
+        <div class="ur-game__play" data-step="play" hidden>
+          <div class="ur-game__bar" aria-hidden="true"><span id="ur-bar"></span></div>
+          <p class="ur-game__n" id="ur-qn"></p>
+          <p class="ur-game__q" id="ur-q" tabindex="-1"></p>
+          <div class="ur-game__opts" id="ur-opts"></div>
+        </div>
+        <div class="ur-game__result" data-step="result" hidden>
+          <p class="ur-game__n">{% t "Brandul tău e în stratul", "Your brand is in the layer" %}</p>
+          <p class="ur-result__layer" id="ur-r-layer" tabindex="-1"></p>
+          <p class="ur-result__text" id="ur-r-text"></p>
+          <p class="ur-result__next" id="ur-r-next"></p>
+          <div class="ur-result__acts">
+            <a href="#inscriere" class="btn btn--light" id="ur-r-book">{% t "Rezervă-mi locul", "Save my seat" %}</a>
+            <button type="button" class="ur-link" id="ur-r-share">{% t "Provoacă un prieten antreprenor", "Challenge a founder friend" %}</button>
+            <button type="button" class="ur-link" data-quiz-start>{% t "Mai încearcă o dată", "Try again" %}</button>
+          </div>
+        </div>
+      </div>
+      <canvas class="ur-confetti" id="ur-confetti" aria-hidden="true"></canvas>
+    </div>
+  </div>
+</section>
+
+{# ============ 5. WHO'S BEHIND THE DOOR ============ #}
+<section class="ur-who" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">{% t "Cine te așteaptă", "Who's waiting for you" %}</p>
+      <h2 id="who-title" class="sec-title">{% t "Fetele din spatele ușii", "The women behind the door" %}</h2>
+    </div>
+    <div class="ur-people">
+      <figure class="ur-person reveal">
+        <img src="/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac-cutout.webp" alt="Iulia Andreea Petrică, MIA Shellac" loading="lazy" eleventy:ignore>
+        <figcaption><b>Iulia Andreea Petrică</b><span>Founder &amp; CEO</span></figcaption>
+      </figure>
+      <figure class="ur-person reveal">
+        <img src="/assets/blog/diana-maria-sima-brand-ambassador-mia-shellac-cutout.webp" alt="Diana Maria Sima, MIA Shellac" loading="lazy" eleventy:ignore>
+        <figcaption><b>Diana Maria Sima</b><span>Co-founder &amp; Brand Ambassador</span></figcaption>
+      </figure>
+    </div>
+    <p class="ur-who__lead reveal">{% t "Amândouă am făcut licența și masterul în marketing la ASE București. Marketing la puterea infinit. Iar la Ușa Roșie vă dăm din ce am învățat lucrând cu branduri precum:", "We both hold a bachelor's and a master's in marketing from ASE Bucharest. Marketing to the power of infinity. At the Red Door we share what we've learned working with brands like:" %}</p>
+  </div>
+  <div class="ur-brands" aria-label="Branduri / Brands">
+    <div class="ur-brands__track">
+      {%- for r in range(0, 2) %}{% for b in ["Jona Clinic", "Redport", "One United Properties", "City Grill", "Altex", "Hop Garden", "Acacia Village", "Hotel Lombardy"] %}<span{% if r == 1 %} aria-hidden="true"{% endif %}>{{ b }}</span>{% endfor %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ============ 6. FAQ ============ #}
+<section class="ur-faq" aria-labelledby="faq-title">
+  <div class="wrap wrap--narrow">
+    <div class="sec-head sec-head--center">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title" class="sec-title">{% t "Înainte să bați la ușă", "Before you knock" %}</h2>
+    </div>
+    <details class="ur-q reveal"><summary>{% t "Chiar e gratuit?", "Is it really free?" %}</summary><p>{% t "Da. Construim comunitatea și preferăm să ne cunoaștem întâi. Singurul lucru pe care îl cerem e să vii dacă ți-ai rezervat locul, pentru că sunt puține.", "Yes. We're building the community and we'd rather get to know you first. All we ask is that you show up if you booked, because seats are few." %}</p></details>
+    <details class="ur-q reveal"><summary>{% t "Cine poate veni?", "Who can come?" %}</summary><p>{% t "Antreprenori, freelanceri, oameni care au un mic business sau tocmai îl pornesc. Nu trebuie să știi nimic de marketing.", "Entrepreneurs, freelancers, people with a small business or just starting one. You don't need to know anything about marketing." %}</p></details>
+    <details class="ur-q reveal"><summary>{% t "Ce aduc cu mine?", "What should I bring?" %}</summary><p>{% t "Telefonul încărcat și acces la conturile brandului tău (Instagram, Facebook, Google). Laptopul e opțional.", "A charged phone and access to your brand's accounts (Instagram, Facebook, Google). A laptop is optional." %}</p></details>
+    <details class="ur-q reveal"><summary>{% t "Unde vă găsesc?", "Where do I find you?" %}</summary><p>{% t "Str. Sfântul Constantin 24, București, la cinci minute de Cișmigiu. Cauți ușa roșie.", "Strada Sfântul Constantin 24, Bucharest, five minutes from Cișmigiu. Look for the red door." %} <a href="{{ site.mapsUrl }}" target="_blank" rel="noopener">{% t "Deschide harta", "Open the map" %}</a></p></details>
+  </div>
+</section>
+
+{# ============ 7. SIGN-UP ============ #}
+<section class="ev-offer ur-join" id="inscriere" aria-labelledby="join-title">
+  <div class="wrap ev-offer__in">
+    <div class="ev-offer__head">
+      <p class="ev-offer__kicker">{% t "Firul roșu te-a adus până aici.", "The red thread brought you here." %}</p>
+      <h2 id="join-title" class="cta__title">{% t "Rezervă-ți locul la Ușa Roșie", "Save your seat at the Red Door" %}</h2>
+      <p class="ev-offer__note">{% t "Îți confirmăm locul pe email sau WhatsApp și îți trimitem o zi înainte tot ce ai nevoie.", "We'll confirm your seat by email or WhatsApp and send you everything you need the day before." %}</p>
+      <p class="ur-join__alt"><a href="{{ comunitate.whatsapp_group or site.whatsapp }}" target="_blank" rel="noopener noreferrer">{% t "Sau scrie-ne pe WhatsApp", "Or message us on WhatsApp" %} →</a></p>
+    </div>
+    <form class="ev-form" name="usa-rosie" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field" id="ur-form">
+      <input type="hidden" name="form-name" value="usa-rosie">
+      <input type="hidden" name="test_result" id="ur-f-result">
+      <p class="sr-only"><label>Nu completa: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="ev-form__grid">
+        <label class="f"><span>{% t "Nume", "Name" %} *</span><input name="name" required autocomplete="name"></label>
+        <label class="f"><span>{% t "Brandul / afacerea ta", "Your brand / business" %} *</span><input name="business" required autocomplete="organization"></label>
+        <label class="f"><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
+        <label class="f"><span>{% t "Telefon (WhatsApp)", "Phone (WhatsApp)" %} *</span><input type="tel" name="phone" required autocomplete="tel"></label>
+        <label class="f f--wide"><span>{% t "La ce întâlnire vii?", "Which session?" %} *</span>
+          <select name="session" id="ur-f-session" required>
+            <option value="">Alege / Choose</option>
+            {%- for s in sessions %}<option value="{{ s.date | isoDate }} · {{ s.title_ro }}" data-start="{{ s.date | isoDate }}">{{ s.date | roDate }} · {{ s.title_ro }}</option>{% endfor %}
+            <option value="Anunțați-mă de următoarele / Notify me">Anunțați-mă de următoarele / Notify me</option>
+          </select></label>
+        <label class="f"><span>Instagram</span><input name="instagram" placeholder="@brandul.tau"></label>
+        <label class="f"><span>{% t "Domeniul tău", "Your industry" %}</span><input name="industry" placeholder="ex. beauty, cafenea, clinică"></label>
+        <label class="f f--wide"><span>{% t "Ce ai vrea să înveți?", "What would you like to learn?" %}</span><textarea name="message" rows="3"></textarea></label>
+        <label class="f-check f--wide"><input type="checkbox" name="consent" value="da" required><span>{% t "Sunt de acord să fiu contactat(ă) de MIA Shellac în legătură cu întâlnirile Ușa Roșie.", "I agree to be contacted by MIA Shellac about Red Door sessions." %} *</span></label>
+      </div>
+      <button type="submit" class="btn btn--light">{% t "Vreau să vin", "Count me in" %}</button>
+    </form>
+  </div>
+</section>
+
+<script type="application/ld+json">{{ {
+  "@context": "https://schema.org",
+  "@graph": sessions | urEvents(site)
+} | json | safe }}</script>
+<script src="/assets/comunitate.js" defer></script>

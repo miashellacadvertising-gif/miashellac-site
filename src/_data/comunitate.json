@@ -1,0 +1,74 @@
+{
+  "places_note_ro": "Locuri limitate la fiecare întâlnire, ca să lucrăm pe brandul fiecăruia.",
+  "places_note_en": "Limited seats at every session, so we can work on each brand.",
+  "whatsapp_group": "",
+  "sessions": [
+    {
+      "status": "published",
+      "date": "2027-01-14T18:30:00+02:00",
+      "duration_min": 90,
+      "format": "cafea",
+      "layer": "scoarta",
+      "title_ro": "Brandul tău în 60 de secunde",
+      "title_en": "Your brand in 60 seconds",
+      "text_ro": "Prima Cafea de la Ușa Roșie. Ne uităm împreună la Instagramul și Google-ul brandului tău și pleci cu 3 lucruri de schimbat chiar în seara asta.",
+      "text_en": "The first Coffee at the Red Door. We look at your brand's Instagram and Google profile together, and you leave with 3 things to fix tonight.",
+      "seats": 12,
+      "location": "office"
+    },
+    {
+      "status": "published",
+      "date": "2027-01-28T18:30:00+02:00",
+      "duration_min": 90,
+      "format": "strat",
+      "layer": "stralucire",
+      "title_ro": "Primul tău reel care vinde",
+      "title_en": "Your first reel that sells",
+      "text_ro": "Cârligul din primele 3 secunde, cadrele, textul pe ecran. Filmezi pe loc, cu telefonul tău, și pleci cu reelul gata de postat.",
+      "text_en": "The hook in the first 3 seconds, the shots, the on-screen text. You film on the spot with your phone and leave with a reel ready to post.",
+      "seats": 12,
+      "location": "office"
+    },
+    {
+      "status": "published",
+      "date": "2027-02-11T18:30:00+02:00",
+      "duration_min": 90,
+      "format": "strat",
+      "layer": "rasina",
+      "title_ro": "Povestea brandului tău, într-o frază",
+      "title_en": "Your brand story, in one sentence",
+      "text_ro": "Poziționare fără teorie: cui vinzi, de ce tu și ce spui în bio. Pleci cu fraza care explică afacerea ta oricui.",
+      "text_en": "Positioning without theory: who you sell to, why you and what goes in your bio. You leave with the sentence that explains your business to anyone.",
+      "seats": 12,
+      "location": "office"
+    },
+    {
+      "status": "published",
+      "date": "2027-02-25T18:30:00+02:00",
+      "duration_min": 90,
+      "format": "strat",
+      "layer": "stralucire",
+      "title_ro": "Reclame pe Facebook și Instagram cu buget mic",
+      "title_en": "Facebook and Instagram ads on a small budget",
+      "text_ro": "Cum pornești prima campanie fără să arunci banii: public, buget pe zi, ce măsori. Pleci cu campania schițată pentru brandul tău.",
+      "text_en": "How to launch your first campaign without wasting money: audience, daily budget, what to measure. You leave with a campaign drafted for your brand.",
+      "seats": 12,
+      "location": "office"
+    },
+    {
+      "status": "published",
+      "date": "2027-03-11T18:30:00+02:00",
+      "duration_min": 90,
+      "format": "cafea",
+      "layer": "finisaj",
+      "title_ro": "Culori, logo și bio: brandul care se recunoaște",
+      "title_en": "Colours, logo and bio: a brand people recognise",
+      "text_ro": "Cum alegi 2-3 culori și un stil pe care să-l ții peste tot. Pleci cu mini brand book-ul tău pe o pagină.",
+      "text_en": "How to pick 2-3 colours and a style you keep everywhere. You leave with your one-page mini brand book.",
+      "seats": 12,
+      "location": "office"
+    }
+  ],
+  "seo_title": "Ușa Roșie by MIA | Cursuri gratuite de marketing pentru antreprenori, București",
+  "seo_description": "Comunitatea MIA Shellac: întâlniri și cursuri gratuite de marketing pentru antreprenori, la ușa roșie de lângă Cișmigiu. Intri, înveți, pleci cu ceva făcut pe brandul tău."
+}

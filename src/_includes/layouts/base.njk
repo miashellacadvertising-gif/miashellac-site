@@ -2,7 +2,7 @@
 <html lang="{{ lang or ("en" if bilingual else "ro") }}">
 <head>
 <meta charset="utf-8">
-<script>document.documentElement.classList.add("js");{% if bilingual %}try{if(localStorage.getItem("mia-lang")==="ro")document.documentElement.classList.add("lang-ro")}catch(e){}{% endif %}</script>
+<script>document.documentElement.classList.add("js");{% if bilingual %}try{var l=localStorage.getItem("mia-lang");if(l==="ro"{% if defaultLang == "ro" %}||!l{% endif %})document.documentElement.classList.add("lang-ro")}catch(e){ {% if defaultLang == "ro" %}document.documentElement.classList.add("lang-ro"){% endif %} }{% endif %}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {%- set pageTitle = seoTitle or title %}
 {%- set canonical = canonicalUrl or (page.url | absUrl(site.url)) %}
@@ -45,6 +45,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/assets/blog.css">
+{%- if extraCss %}<link rel="stylesheet" href="{{ extraCss }}">{% endif %}
 {%- if jsonld %}
 <script type="application/ld+json">{{ jsonld | safe }}</script>
 {%- endif %}
