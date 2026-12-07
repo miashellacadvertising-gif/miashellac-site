@@ -113,13 +113,70 @@
   const pick = (iso) => { if (!sel) return; const o = [...sel.options].find((x) => x.dataset.start === iso); if (o) sel.value = o.value; };
   document.addEventListener("click", (e) => { const b = e.target.closest("[data-book]"); if (b) pick(b.dataset.book); });
 
-  // ---------- the door in the hero ----------
+  // ---------- the door in the hero: knock 3 times ----------
   const door = document.getElementById("ur-door");
-  door?.addEventListener("click", () => {
-    const open = !door.classList.contains("is-open");
-    door.classList.add("is-knock");
-    setTimeout(() => { door.classList.remove("is-knock"); door.classList.toggle("is-open", open); door.setAttribute("aria-pressed", String(open)); }, reduce ? 0 : 420);
-  });
+  const hol = document.getElementById("ur-holiday");
+  const closedFrom = hol ? new Date(hol.dataset.from) : null, closedUntil = hol ? new Date(hol.dataset.until) : null;
+  const isClosed = () => closedFrom && now() >= closedFrom && now() < closedUntil;
+  const md = (() => { const d = now(); return (d.getMonth() + 1) * 100 + d.getDate(); })();
+  const season = md >= 1201 || md <= 112;
+  if (hol && closedUntil && now() < closedUntil && now() > new Date(closedFrom.getTime() - 30 * 864e5)) hol.hidden = false;
+  if (door) {
+    door.classList.toggle("is-season", season);
+    door.classList.toggle("is-closed", !!isClosed());
+    const dots = [...document.querySelectorAll("#ur-dots i")];
+    const kn = document.getElementById("ur-knocks");
+    let knocks = 0;
+    const words = () => isRo() ? ["Cioc!", "Cioc cioc!", "CIOC!"] : ["Knock!", "Knock knock!", "KNOCK!"];
+    door.addEventListener("click", (e) => {
+      if (door.classList.contains("is-open")) {
+        door.classList.remove("is-open"); door.setAttribute("aria-pressed", "false");
+        knocks = 0; dots.forEach((d) => d.classList.remove("on")); return;
+      }
+      knocks++;
+      dots.forEach((d, n) => d.classList.toggle("on", n < knocks));
+      door.classList.remove("is-knock"); void door.offsetWidth; door.classList.add("is-knock");
+      if (kn && !reduce) {
+        const r = door.getBoundingClientRect();
+        const b = document.createElement("span"); b.className = "ur-knock"; b.textContent = words()[Math.min(knocks, 3) - 1];
+        const x = e.clientX ? e.clientX - r.left : r.width / 2, y = e.clientY ? e.clientY - r.top : r.height / 2;
+        b.style.left = Math.max(0, Math.min(r.width - 120, x - 50)) + "px"; b.style.top = Math.max(0, y - 60) + "px";
+        kn.append(b); setTimeout(() => b.remove(), 950);
+      }
+      if (knocks >= 3) setTimeout(() => {
+        door.classList.add("is-open"); door.setAttribute("aria-pressed", "true");
+        if (season) burst(door);
+      }, reduce ? 0 : 450);
+    });
+  }
+  // a small burst of gold and burgundy when the door opens in December
+  function burst(el) {
+    if (reduce) return;
+    const r = el.getBoundingClientRect();
+    for (let n = 0; n < 26; n++) {
+      const p = document.createElement("i");
+      const a = Math.random() * Math.PI * 2, d = 90 + Math.random() * 140;
+      p.style.cssText = `position:fixed;z-index:60;left:${r.left + r.width / 2}px;top:${r.top + r.height * .55}px;width:8px;height:8px;border-radius:${Math.random() < .5 ? "50%" : "2px"};background:${["#9E1B24", "#d9b46a", "#fff", "#5E0F18"][n % 4]};pointer-events:none;transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .9s;`;
+      document.body.append(p);
+      requestAnimationFrame(() => { p.style.transform = `translate(${Math.cos(a) * d}px,${Math.sin(a) * d - 40}px) rotate(${Math.random() * 360}deg)`; p.style.opacity = "0"; });
+      setTimeout(() => p.remove(), 1000);
+    }
+  }
+  // gentle snow in the hero, December to 12 January
+  const snow = document.getElementById("ur-snow");
+  if (snow && season && !reduce) {
+    const ctx = snow.getContext("2d"); let w, h, flakes;
+    const size = () => { const dpr = Math.min(devicePixelRatio || 1, 2); w = snow.width = snow.offsetWidth * dpr; h = snow.height = snow.offsetHeight * dpr;
+      flakes = Array.from({ length: Math.round(w / 22) }, () => ({ x: Math.random() * w, y: Math.random() * h, r: (1 + Math.random() * 2.6) * dpr, s: (.3 + Math.random() * .9) * dpr, o: Math.random() * 6, c: Math.random() < .3 ? "217,180,106" : Math.random() < .5 ? "158,27,36" : "255,255,255" })); };
+    size(); addEventListener("resize", size);
+    let vis = true; new IntersectionObserver(([en]) => (vis = en.isIntersecting)).observe(snow);
+    (function fall() {
+      if (vis) { ctx.clearRect(0, 0, w, h);
+        flakes.forEach((f) => { f.y += f.s; f.o += .01; f.x += Math.sin(f.o) * .4; if (f.y > h) { f.y = -5; f.x = Math.random() * w; }
+          ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, 7); ctx.fillStyle = `rgba(${f.c},.55)`; ctx.fill(); }); }
+      requestAnimationFrame(fall);
+    })();
+  }
 
   // ---------- the game: Testul Ușii Roșii ----------
   const Q = [

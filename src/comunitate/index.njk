@@ -26,7 +26,14 @@ eleventyComputed:
 {%- set sessions = comunitate.sessions | byKey("status", "published") %}
 
 {# ============ 1. HERO + THE DOOR ============ #}
+{%- if comunitate.closed_until %}
+<div class="ur-holiday" id="ur-holiday" data-from="{{ comunitate.closed_from }}" data-until="{{ comunitate.closed_until }}" hidden>
+  <span class="ur-holiday__ico" aria-hidden="true">🎄</span>
+  <p>{% t comunitate.closed_note_ro, comunitate.closed_note_en %} <a href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">{% t "Scrie-ne pe WhatsApp", "Message us on WhatsApp" %}</a></p>
+</div>
+{%- endif %}
 <section class="ur-hero" aria-labelledby="ur-title">
+  <canvas class="ur-snow" id="ur-snow" aria-hidden="true"></canvas>
   <svg class="ur-thread" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 470 C 220 430, 330 250, 560 300 S 900 520, 1080 360 S 1300 140, 1460 170"/></svg>
   <div class="wrap ur-hero__in">
     <div class="ur-hero__copy">
@@ -52,17 +59,22 @@ eleventyComputed:
     </div>
 
     <div class="ur-stage">
-      <button type="button" class="ur-door" id="ur-door" aria-pressed="false" aria-label="{{ 'Deschide ușa roșie / Open the red door' }}">
+      <button type="button" class="ur-door" id="ur-door" aria-pressed="false" aria-label="{{ 'Bate la ușa roșie / Knock on the red door' }}">
         <span class="ur-door__arch" aria-hidden="true"></span>
         <span class="ur-door__plate" aria-hidden="true">24</span>
+        <span class="ur-door__bow" aria-hidden="true"></span>
+        <span class="ur-door__sign" aria-hidden="true">{% t "Închis de sărbători", "Closed for the holidays" %}<small>{% t "dar online, mereu", "but always online" %}</small></span>
+        <span class="ur-door__knocks" id="ur-knocks" aria-hidden="true"></span>
         <span class="ur-door__inside" aria-hidden="true">
           <span class="ur-door__glow"></span>
-          <span class="ur-door__welcome">{% t "Intră.", "Come in." %}<small>{% t "Cafeaua e pe masă", "Coffee's on the table" %}</small></span>
+          <span class="ur-door__welcome ur-door__welcome--open">{% t "Intră.", "Come in." %}<small>{% t "Cafeaua e pe masă", "Coffee's on the table" %}</small></span>
+          <span class="ur-door__welcome ur-door__welcome--closed">{% t "Suntem online!", "We're online!" %}<small>{% t "Ne vedem pe 12 ianuarie", "See you on 12 January" %}</small><em>{% t "(pe 11 e ziua Iuliei 🎂)", "(the 11th is Iulia's birthday 🎂)" %}</em></span>
         </span>
         <span class="ur-door__leaf ur-door__leaf--l" aria-hidden="true"><span class="ur-door__fan"></span><span class="ur-door__panel"></span><span class="ur-door__panel"></span><span class="ur-door__knob"></span></span>
         <span class="ur-door__leaf ur-door__leaf--r" aria-hidden="true"><span class="ur-door__fan"></span><span class="ur-door__panel"></span><span class="ur-door__panel"></span><span class="ur-door__knob"></span></span>
       </button>
-      <p class="ur-stage__hint" aria-hidden="true">{% t "Apasă pe ușă", "Tap the door" %} <span>↑</span></p>
+      <span class="ur-door__dots" id="ur-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <p class="ur-stage__hint" aria-hidden="true">{% t "Bate de 3 ori la ușă", "Knock 3 times on the door" %} <span>↑</span></p>
       <p class="ur-stage__addr">Str. Sfântul Constantin 24 · {% t "lângă Cișmigiu", "next to Cișmigiu" %}</p>
     </div>
   </div>
