@@ -276,6 +276,8 @@ seo:
 <p>Da. Asta e esența numelui nostru: luăm brandul de la scoarță, de la idee și nume, și îl ducem până la strălucire: strategie, identitate vizuală, conținut, campanii și site.</p>
 </div>
 
+<aside class="mini-cta"><p>Nou în Biblioteca MIA: 6 cărți de marketing care îți schimbă felul în care vinzi în 2027, cu test și joc.</p><a href="/blog/carti-de-marketing-recomandate-biblioteca-mia/">Citește articolul <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Hai la o cafea la ușa roșie</h2>

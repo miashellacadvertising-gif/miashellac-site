@@ -469,6 +469,8 @@ seo:
 <p>At Strada Sfântul Constantin 24, Sector 1, Bucharest, Romania, next to Cișmigiu Park. The street entrance is the red door.</p>
 </div>
 
+<aside class="mini-cta"><p>New in the MIA Library: 6 marketing books that will change how you sell in 2027, with a quiz and a game.</p><a href="/en/blog/best-marketing-books-mia-library/">Read the article <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Come for coffee at the red door</h2>

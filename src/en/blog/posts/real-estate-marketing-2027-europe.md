@@ -485,6 +485,8 @@ seo:
 <p>Choose an agency that starts from your inventory, not from a standard package: one that asks which units you want to sell in the next 90 days, measures viewings and contracts rather than clicks, and produces video content for both the project and your agents. MIA | Marketing in Action works this way and offers a free first review.</p>
 </div>
 
+<aside class="mini-cta"><p>New in the MIA Library: 6 marketing books that will change how you sell in 2027, with a quiz and a game.</p><a href="/en/blog/best-marketing-books-mia-library/">Read the article <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Preparing a launch or want to sell your remaining units in 2027?</h2>

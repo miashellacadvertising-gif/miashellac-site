@@ -469,6 +469,8 @@ seo:
 <p>Pe Strada Sfântul Constantin 24, Sector 1, București, lângă Parcul Cișmigiu. Intrarea este pe ușa roșie de la stradă.</p>
 </div>
 
+<aside class="mini-cta"><p>Nou în Biblioteca MIA: 6 cărți de marketing care îți schimbă felul în care vinzi în 2027, cu test și joc.</p><a href="/blog/carti-de-marketing-recomandate-biblioteca-mia/">Citește articolul <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Hai la o cafea la ușa roșie</h2>

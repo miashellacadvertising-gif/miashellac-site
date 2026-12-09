@@ -316,6 +316,8 @@ seo:
 <p>Uită-te la rezultate măsurabile, nu doar la portofoliu: cine lucrează efectiv pe contul tău, ce raportare primești lunar, cum se leagă conținutul de vânzări și dacă agenția îți explică strategia înainte să îți vândă postări.</p>
 </div>
 
+<aside class="mini-cta"><p>Nou în Biblioteca MIA: 6 cărți de marketing care îți schimbă felul în care vinzi în 2027, cu test și joc.</p><a href="/blog/carti-de-marketing-recomandate-biblioteca-mia/">Citește articolul <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Hai la o cafea la ușa roșie</h2>

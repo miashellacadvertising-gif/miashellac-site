@@ -322,6 +322,8 @@ seo:
 <p>Cere să cunoști omul care răspunde lunar de contul tău, o ofertă cu onorariul, producția și bugetul media separate, acces permanent la conturile de reclame și rapoarte care arată costul pe client, nu doar click-uri.</p>
 </div>
 
+<aside class="mini-cta"><p>Nou în Biblioteca MIA: 6 cărți de marketing care îți schimbă felul în care vinzi în 2027, cu test și joc.</p><a href="/blog/carti-de-marketing-recomandate-biblioteca-mia/">Citește articolul <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Pregătești bugetul de marketing pentru 2027?</h2>

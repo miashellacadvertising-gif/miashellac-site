@@ -489,6 +489,8 @@ seo:
 <p>Iulia Andreea Petrică, Founder and CEO, and Diana Maria Sima, Co-founder and Brand Ambassador, both graduates of the Bucharest University of Economic Studies (ASE) with a bachelor’s and a master’s in marketing, with a whole team behind them.</p>
 </div>
 
+<aside class="mini-cta"><p>New in the MIA Library: 6 marketing books that will change how you sell in 2027, with a quiz and a game.</p><a href="/en/blog/best-marketing-books-mia-library/">Read the article <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Come for coffee at the red door</h2>

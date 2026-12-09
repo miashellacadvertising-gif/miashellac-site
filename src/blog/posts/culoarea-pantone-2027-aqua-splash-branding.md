@@ -459,4 +459,6 @@ seo:
   <p><a href="https://miashellac.com/#request"><strong>Hai să vorbim →</strong></a> · <a href="https://miashellac.com/portofoliu/">Vezi portofoliul</a></p>
 </div>
 
+<aside class="mini-cta"><p>Nou în Biblioteca MIA: 6 cărți de marketing care îți schimbă felul în care vinzi în 2027, cu test și joc.</p><a href="/blog/carti-de-marketing-recomandate-biblioteca-mia/">Citește articolul <span aria-hidden="true">→</span></a></aside>
+
 <p class="sources"><small>Surse: <a href="https://www.pantone.com/na/en-us/color-of-the-year/2027" rel="noopener">Pantone – Color of the Year 2027</a>, <a href="https://www.pantone.com/color-finder/14-4812-TCX" rel="noopener">Pantone – 14-4812 TCX Aqua Splash</a>, <a href="https://www.fastcompany.com/91648674/pantone-2027-color-of-the-year-aqua-splash" rel="noopener">Fast Company</a>, <a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html" rel="noopener">W3C – WCAG, contrast minim</a>. Contrastul a fost calculat de MIA pentru valoarea orientativă #85CED1. PANTONE® este marcă înregistrată a Pantone LLC; MIA nu este afiliată Pantone.</small></p>

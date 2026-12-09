@@ -483,6 +483,8 @@ seo:
 <p>Alege o agenție care pornește de la stocul tău, nu de la un pachet standard: care întreabă ce unități vrei să vinzi în 90 de zile, măsoară vizionările și contractele, nu doar click-urile, și produce conținut video pentru proiect și pentru agenți. MIA | Marketing in Action lucrează exact așa și oferă o primă analiză gratuită.</p>
 </div>
 
+<aside class="mini-cta"><p>Nou în Biblioteca MIA: 6 cărți de marketing care îți schimbă felul în care vinzi în 2027, cu test și joc.</p><a href="/blog/carti-de-marketing-recomandate-biblioteca-mia/">Citește articolul <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Pregătești o lansare sau vrei să vinzi stocul rămas în 2027?</h2>

@@ -459,4 +459,6 @@ seo:
   <p><a href="https://miashellac.com/#request"><strong>Let's talk →</strong></a> · <a href="https://miashellac.com/portofoliu/">See our portfolio</a></p>
 </div>
 
+<aside class="mini-cta"><p>New in the MIA Library: 6 marketing books that will change how you sell in 2027, with a quiz and a game.</p><a href="/en/blog/best-marketing-books-mia-library/">Read the article <span aria-hidden="true">→</span></a></aside>
+
 <p class="sources"><small>Sources: <a href="https://www.pantone.com/na/en-us/color-of-the-year/2027" rel="noopener">Pantone – Color of the Year 2027</a>, <a href="https://www.pantone.com/color-finder/14-4812-TCX" rel="noopener">Pantone – 14-4812 TCX Aqua Splash</a>, <a href="https://www.fastcompany.com/91648674/pantone-2027-color-of-the-year-aqua-splash" rel="noopener">Fast Company</a>, <a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html" rel="noopener">W3C – WCAG, minimum contrast</a>. Contrast calculated by MIA for the approximate value #85CED1. PANTONE® is a registered trademark of Pantone LLC; MIA is not affiliated with Pantone.</small></p>

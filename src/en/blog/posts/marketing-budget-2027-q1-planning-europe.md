@@ -322,6 +322,8 @@ seo:
 <p>Meet the person accountable for your account each month, ask for a proposal that separates fee, production and media spend, keep permanent access to ad accounts, and expect reports that show cost per customer, not just clicks.</p>
 </div>
 
+<aside class="mini-cta"><p>New in the MIA Library: 6 marketing books that will change how you sell in 2027, with a quiz and a game.</p><a href="/en/blog/best-marketing-books-mia-library/">Read the article <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Planning your 2027 marketing budget?</h2>

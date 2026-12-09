@@ -316,6 +316,8 @@ seo:
 <p>Ask for measurable results, not just a portfolio: who will actually work on your account, what monthly reporting you get, how content connects to sales, and whether the agency explains the strategy before it sells you posts.</p>
 </div>
 
+<aside class="mini-cta"><p>New in the MIA Library: 6 marketing books that will change how you sell in 2027, with a quiz and a game.</p><a href="/en/blog/best-marketing-books-mia-library/">Read the article <span aria-hidden="true">→</span></a></aside>
+
 <section class="bq-lead" id="bq-contact" aria-labelledby="bq-contact-title">
   <div>
     <h2 id="bq-contact-title">Come for coffee at the red door</h2>

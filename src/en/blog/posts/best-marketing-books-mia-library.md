@@ -6,6 +6,10 @@ date: "2026-12-09T16:30:00+02:00"
 category: "mia-insights"
 featured: true
 author: "Iulia Andreea Petrică"
+related:
+  - marketing-budget-2027-q1-planning-europe
+  - mia-shellac-story-red-thread
+  - the-women-behind-mia-shellac
 cover: "/assets/blog/best-marketing-books-mia-library.webp"
 cover_alt: "The MIA Library: 6 marketing books that will change your business in 2027, Obviously Awesome, Marketing Made Simple, Made to Stick, Contagious, $100M Offers, Predictable Revenue"
 excerpt: "The 6 marketing books everyone is talking about, explained with practical exercises, a quiz and a game."
@@ -646,7 +650,7 @@ status: published
 </div>
 
 <h2 id="red-door">The MIA Library continues behind the red door</h2>
-<p>Books are good. Applied to your brand, they are even better. MIA Shellac works with brands across Europe and North America, from our office behind the red door at Strada Sfântul Constantin 24, next to Cișmigiu Park. Tell us in the form below which book you want to apply first and we will start your audit from there.</p>
+<p>Books are good. Applied to your brand, they are even better. That is what <a href="/">MIA Shellac, a full-service marketing agency</a>, does (see <a href="/portofoliu/">our portfolio</a>). MIA Shellac works with brands across Europe and North America, from our office behind the red door at Strada Sfântul Constantin 24, next to Cișmigiu Park. Tell us in the form below which book you want to apply first and we will start your audit from there.</p>
 <p>Planning next year’s numbers too? Read our guide to <a href="/en/blog/marketing-budget-2027-q1-planning-europe/">marketing budget planning for 2027</a>, or meet <a href="/en/blog/the-women-behind-mia-shellac/">the women behind MIA Shellac</a>.</p>
 
 <h2 id="faq">Frequently asked questions about marketing books</h2>

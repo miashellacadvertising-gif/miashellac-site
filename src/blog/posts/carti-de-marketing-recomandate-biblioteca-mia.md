@@ -6,6 +6,10 @@ date: "2026-12-09T16:30:00+02:00"
 category: "mia-insights"
 featured: true
 author: "Iulia Andreea Petrică"
+related:
+  - buget-de-marketing-2027-q1-romania
+  - povestea-mia-shellac-firul-rosu
+  - fetele-din-spatele-mia-shellac
 cover: "/assets/blog/carti-de-marketing-biblioteca-mia.webp"
 cover_alt: "Biblioteca MIA: 6 cărți de marketing care îți schimbă business-ul în 2027, Obviously Awesome, Marketing Made Simple, Made to Stick, Contagious, $100M Offers, Predictable Revenue"
 excerpt: "Cele 6 cărți de marketing despre care vorbește toată lumea, explicate pe românește, cu exerciții practice, un test și un joc."
@@ -634,7 +638,7 @@ status: published
 </div>
 
 <h2 id="usa-rosie">Biblioteca MIA continuă la Ușa Roșie</h2>
-<p>Cărțile sunt bune. Aplicate pe brandul tău, sunt și mai bune. La biroul MIA de pe Strada Sfântul Constantin 24, lângă Cișmigiu, organizăm <a href="/comunitate/">Ușa Roșie</a>, comunitatea noastră gratuită pentru antreprenori. Spune-ne în formularul de mai jos ce carte vrei să discutăm împreună și o punem pe agenda întâlnirilor.</p>
+<p>Cărțile sunt bune. Aplicate pe brandul tău, sunt și mai bune. Asta facem la <a href="/">MIA Shellac, agenție de marketing integrată din București</a>, pentru firme din toată România (vezi și <a href="/portofoliu/">portofoliul MIA</a>). La biroul MIA de pe Strada Sfântul Constantin 24, lângă Cișmigiu, organizăm <a href="/comunitate/">Ușa Roșie</a>, comunitatea noastră gratuită pentru antreprenori. Spune-ne în formularul de mai jos ce carte vrei să discutăm împreună și o punem pe agenda întâlnirilor.</p>
 <p>Dacă îți pregătești și bugetul pentru anul viitor, citește ghidul nostru despre <a href="/blog/buget-de-marketing-2027-q1-romania/">bugetul de marketing pentru 2027</a>. Iar dacă vrei să știi cine scrie aceste articole, află <a href="/blog/fetele-din-spatele-mia-shellac/">povestea fetelor din spatele MIA Shellac</a>.</p>
 
 <h2 id="intrebari-frecvente">Întrebări frecvente despre cărțile de marketing</h2>
