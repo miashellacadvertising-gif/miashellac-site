@@ -1,0 +1,183 @@
+---
+title: "Ce înseamnă calendarul de Advent și de ce MIA deschide 16 uși pentru antreprenori"
+subtitle: "Firul Roșu: calendarul de Advent MIA Shellac. 16 uși, 16 povești și 16 descoperiri de marketing, câte una pe zi, de pe 10 până pe 25 decembrie."
+slug: firul-rosu
+status: published
+date: 2026-12-10T12:00:00+02:00
+category: trends-ideas
+featured: true
+author: "Iulia Andreea Petrică"
+cover: /assets/blog/calendar-advent-firul-rosu-mia-shellac.webp
+cover_alt: "Bradul MIA din fir roșu, cu 16 globuri: calendarul de Advent Firul Roșu de la MIA Shellac"
+cover_narrow: true
+excerpt: "Ce înseamnă calendarul de Advent, de unde vine și de ce MIA Shellac deschide 16 uși pentru antreprenori: sfaturi, cadouri pentru afaceri și 16 descoperiri de marketing, până de Crăciun."
+lang: ro
+ogLocale: ro_RO
+ogLocaleAlt: en_GB
+hreflang:
+  - { lang: ro, url: https://miashellac.com/blog/firul-rosu/ }
+  - { lang: en, url: https://miashellac.com/en/blog/red-thread-advent/ }
+  - { lang: x-default, url: https://miashellac.com/blog/firul-rosu/ }
+sitemap_images:
+  - /assets/blog/calendar-advent-firul-rosu-mia-shellac.webp
+  - /assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg
+seo:
+  verbatim: true
+  seo_title: "Calendarul de Advent MIA: 16 uși, 16 secrete de marketing"
+  meta_description: "Ce înseamnă calendarul de Advent și cum funcționează Firul Roșu, calendarul MIA Shellac pentru antreprenori: 16 descoperiri de marketing și cadouri, 10 - 25 decembrie."
+  og_title: "Firul Roșu: calendarul de Advent MIA Shellac"
+  og_description: "16 uși, 16 povești, 16 descoperiri de marketing. Adună literele și lasă firul să te ducă la ușa roșie."
+  published_time: "2026-12-10T12:00:00+02:00"
+  modified_time: "2026-12-10T12:00:00+02:00"
+  og_image: /assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg
+  og_image_width: 1200
+  og_image_height: 630
+  og_image_alt: "Calendarul de Advent Firul Roșu, MIA Shellac: brad din fir roșu cu 16 globuri"
+  keyword: "calendar de Advent"
+  keywords: ["calendar de Advent", "ce înseamnă calendarul de Advent", "calendarul de Advent istorie", "concurs de Crăciun pentru firme", "idei de marketing de Crăciun", "descoperiri de marketing", "psihologia marketingului", "MIA Shellac", "Firul Roșu", "agenție de marketing București", "agenție de marketing Brașov", "agenție de marketing Cluj", "agenție de marketing Constanța", "agenție de marketing Craiova"]
+  schema: |
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Ce înseamnă calendarul de Advent și de ce MIA deschide 16 uși pentru antreprenori",
+          "description": "Ce înseamnă calendarul de Advent și cum funcționează Firul Roșu, calendarul MIA Shellac pentru antreprenori: 16 descoperiri de marketing și cadouri, 10 - 25 decembrie.",
+          "inLanguage": "ro-RO",
+          "datePublished": "2026-12-10T12:00:00+02:00",
+          "dateModified": "2026-12-10T12:00:00+02:00",
+          "image": [
+            "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac.webp",
+            "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg",
+            "https://miashellac.com/assets/mia-brand-16x9.jpg"
+          ],
+          "mainEntityOfPage": "https://miashellac.com/blog/firul-rosu/",
+          "author": {
+            "@type": "Person",
+            "@id": "https://miashellac.com/#iulia-andreea-petrica",
+            "name": "Iulia Andreea Petrică",
+            "jobTitle": "CEO & Founder, MIA Shellac",
+            "url": "https://miashellac.com/blog/fetele-din-spatele-mia-shellac/#iulia-andreea-petrica"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "MIA Shellac | Marketing in Action",
+            "url": "https://miashellac.com/",
+            "logo": { "@type": "ImageObject", "url": "https://miashellac.com/assets/mia-brand-1x1.jpg" }
+          },
+          "articleSection": "Trends & Ideas",
+          "keywords": "calendar de Advent, ce înseamnă calendarul de Advent, concurs de Crăciun pentru firme, idei de marketing de Crăciun, descoperiri de marketing, MIA Shellac, Firul Roșu",
+          "about": { "@id": "https://miashellac.com/#business" },
+          "isPartOf": { "@type": "Blog", "name": "MIA | Blog & Media", "url": "https://miashellac.com/blog/" }
+        },
+        {
+          "@type": "Event",
+          "name": "Ușa Roșie: prima întâlnire a comunității MIA pentru antreprenori",
+          "description": "Întâlnire gratuită pentru antreprenori, parte din calendarul de Advent Firul Roșu al MIA Shellac.",
+          "startDate": "2026-12-18T18:30:00+02:00",
+          "endDate": "2026-12-18T21:00:00+02:00",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "eventStatus": "https://schema.org/EventScheduled",
+          "isAccessibleForFree": true,
+          "image": "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg",
+          "location": {
+            "@type": "Place",
+            "name": "MIA Shellac, ușa roșie",
+            "address": { "@type": "PostalAddress", "streetAddress": "Strada Sfântul Constantin 24", "addressLocality": "București", "postalCode": "010219", "addressCountry": "RO" }
+          },
+          "organizer": { "@type": "Organization", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RON", "availability": "https://schema.org/LimitedAvailability", "url": "https://miashellac.com/comunitate/", "validFrom": "2026-12-10T12:00:00+02:00" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "MIA", "item": "https://miashellac.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://miashellac.com/blog/" },
+            { "@type": "ListItem", "position": 3, "name": "Calendarul de Advent Firul Roșu" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            { "@type": "Question", "name": "Ce înseamnă calendarul de Advent?", "acceptedAnswer": { "@type": "Answer", "text": "Advent vine din latinescul adventus, adică sosire. Calendarul de Advent numără zilele până la Crăciun: în fiecare zi se deschide o fereastră sau o ușă mică, cu o surpriză în spatele ei." } },
+            { "@type": "Question", "name": "De unde vine tradiția calendarului de Advent?", "acceptedAnswer": { "@type": "Answer", "text": "Tradiția a pornit în Germania secolului al XIX-lea, când familiile făceau linii de cretă pe ușă sau aprindeau câte o lumânare în fiecare seară. La începutul anilor 1900 au apărut primele calendare tipărite cu ferestre, iar mai târziu, cele cu ciocolată." } },
+            { "@type": "Question", "name": "Cum funcționează calendarul de Advent MIA Shellac?", "acceptedAnswer": { "@type": "Answer", "text": "De pe 10 până pe 25 decembrie, MIA deschide zilnic o ușă pe Instagram, TikTok, Facebook, LinkedIn și YouTube. În spatele fiecărei uși sunt o descoperire de marketing, un cadou pentru afaceri și o literă. Cine adună literele de pe 10 până pe 24 decembrie și trimite fraza în mesaj privat până pe 25 decembrie la ora 12 intră la marele premiu." } },
+            { "@type": "Question", "name": "Cine poate participa?", "acceptedAnswer": { "@type": "Answer", "text": "Antreprenori, PFA-uri și firme din România, reprezentate de o persoană de peste 18 ani." } }
+          ]
+        }
+      ]
+    }
+---
+
+<p class="lead">Advent vine din latinescul <em>adventus</em>, care înseamnă „sosire”. Este timpul așteptării dinaintea Crăciunului, timpul în care numărăm zilele până la ceva frumos. Anul acesta, la MIA Shellac, așteptarea are un fir roșu.</p>
+
+<div class="re-byline"><span>Iulia Andreea Petrică</span> · <span>CEO &amp; Founder, MIA Shellac</span></div>
+
+<nav class="toc" aria-label="Cuprins">
+<p><strong>Cuprins</strong></p>
+<ol>
+<li><a href="#istoria">Ce înseamnă calendarul de Advent și de unde vine</a></li>
+<li><a href="#firul-rosu-joc">Firul Roșu: 16 uși pentru antreprenori</a></li>
+<li><a href="#regulile">Cum se joacă</a></li>
+<li><a href="#bradul">Bradul MIA: fiecare glob, o poveste</a></li>
+<li><a href="#usile">Ușile, zi de zi</a></li>
+<li><a href="#de-ce">De ce facem asta</a></li>
+<li><a href="#intrebari-frecvente">Întrebări frecvente</a></li>
+</ol>
+</nav>
+
+<h2 id="istoria">Ce înseamnă calendarul de Advent și de unde vine</h2>
+<p>Tradiția calendarului de Advent a pornit în <strong>Germania secolului al XIX-lea</strong>. Familiile făceau linii de cretă pe ușă și ștergeau câte una în fiecare seară, sau aprindeau câte o lumânare, ca să le arate copiilor cât mai e până la Crăciun.</p>
+<p>La începutul anilor 1900 au apărut primele <strong>calendare tipărite</strong>, cu ferestre mici care se deschideau zi de zi. Mai târziu, în spatele fiecărei ferestre a apărut o bucată de ciocolată. De atunci, calendarul de Advent a rămas același lucru simplu și magic: <strong>o ușă mică în fiecare zi și o surpriză în spatele ei</strong>.</p>
+<p>Ne-am gândit că antreprenorii merită și ei un astfel de calendar.</p>
+
+<h2 id="firul-rosu-joc">Firul Roșu: 16 uși pentru antreprenori</h2>
+<p>La MIA credem într-un fir roșu nevăzut, care leagă oamenii potriviți de ideile potrivite. Pe noi ne-a dus la o <strong>ușă roșie de pe Strada Sfântul Constantin 24</strong>, lângă Cișmigiu (povestea completă e în articolul <a href="/blog/povestea-mia-shellac-firul-rosu/">Povestea MIA Shellac: firul roșu</a>). Acum vrem să vă ducă și pe voi acolo.</p>
+<p>De pe <strong>10 până pe 25 decembrie</strong> deschidem câte o ușă pe Instagram, TikTok, Facebook, LinkedIn și YouTube. În spatele fiecăreia găsiți:</p>
+<ul>
+<li><strong>o descoperire de marketing</strong>, un principiu real din psihologia oamenilor, explicat pe înțeles și gata de aplicat a doua zi;</li>
+<li><strong>un cadou pentru afacerea voastră</strong>: audituri, clipuri profesionale, consultanță, un site la preț special;</li>
+<li><strong>o literă</strong>.</li>
+</ul>
+<p>Unele uși sunt de aur și ascund surprize pe care nu le anunțăm dinainte.</p>
+
+<h2 id="regulile">Cum se joacă</h2>
+<ol class="re-ideas">
+<li><strong>Urmăriți MIA</strong> pe <a href="https://www.instagram.com/miashellac">Instagram</a>, TikTok, <a href="https://www.facebook.com/profile.php?id=61596141081241">Facebook</a>, <a href="https://www.linkedin.com/company/145344629/">LinkedIn</a> sau <a href="https://www.youtube.com/@miashellac">YouTube</a>.</li>
+<li><strong>Adunați literele.</strong> Litera zilei apare în story și la finalul fiecărui clip.</li>
+<li><strong>Descoperiți fraza.</strong> Literele de pe 10 până pe 24 decembrie formează o frază.</li>
+<li><strong>Trimiteți-o în mesaj privat</strong> până pe 25 decembrie, ora 12:00, și intrați la marele premiu: pachetul Starter MIA, cu strategie, 5 clipuri profesionale și audit complet.</li>
+</ol>
+<p>Toți cei care trimit fraza corectă primesc prețurile de Crăciun MIA prelungite până pe 31 decembrie.</p>
+
+<h2 id="bradul">Bradul MIA: fiecare glob, o poveste</h2>
+<p>Calendarul are și o formă vizuală: <strong>un brad desenat din firul roșu</strong>, care urcă în spirală. Fiecare ușă deschisă aprinde un glob, iar fiecare glob spune o poveste. Steaua din vârf e ușa roșie, care se deschide abia pe 25.</p>
+<p class="re-ctas"><a class="bq-btn" href="/bradul-mia/">Deschide bradul MIA</a></p>
+
+<h2 id="usile">Ușile, zi de zi</h2>
+<p>Pagina se completează în fiecare zi, cu descoperirea ușii deschise.</p>
+
+<h3 id="usa-1">Ușa 1 · 10 decembrie · Totul începe cu un fir</h3>
+<p><strong>Descoperirea zilei: efectul de curiozitate.</strong> Mintea noastră nu suportă poveștile neterminate. Le ține deschise și revine la ele. De aceea serialele se opresc mereu în cel mai bun moment, iar cărțile bune au capitole care se termină cu o întrebare.</p>
+<p><strong>Cum îl folosești în afacerea ta:</strong> construiește serii, nu postări izolate. Anunță ce urmează („mâine vă arătăm cum...”), lasă o întrebare deschisă la finalul unui clip și dă-le oamenilor un motiv să revină. Calendarul acesta e, de altfel, chiar un exemplu: o poveste în 16 episoade.</p>
+<p><strong>Cadoul zilei:</strong> regulile jocului și primul glob aprins în brad.</p>
+
+<h3 id="usa-2">Ușa 2 · 11 decembrie</h3>
+<p>Se deschide mâine.</p>
+
+<p>Urmează, până pe 25 decembrie: ușile 3 - 16, cu trei uși de aur ascunse printre ele, prima întâlnire a comunității <a href="/comunitate/">Ușa Roșie</a> la biroul nostru (joi, 18 decembrie, gratuit) și, pe 25, marea dezvăluire.</p>
+
+<h2 id="de-ce">De ce facem asta</h2>
+<p>Pentru că în spatele fiecărei afaceri e un om care a avut curajul să înceapă. Pentru că <strong>shellac</strong> înseamnă rășina adunată de pe scoarța copacilor, care devine lac și strălucește. Așa lucrăm și noi: luăm brandurile de la scoarță și le ducem până la strălucire.</p>
+<p>Și pentru că, de fapt, Crăciunul e despre a dărui.</p>
+<p class="re-ctas"><a class="bq-btn" href="/comunitate/">Vino la Ușa Roșie</a> <a class="bq-btn bq-btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=MIA+Shellac+Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" target="_blank" rel="noopener">MIA Shellac pe Google Maps</a> <a class="bq-btn bq-btn--ghost" href="tel:+40755108889">0755 108 889</a></p>
+
+<h2 id="intrebari-frecvente">Întrebări frecvente</h2>
+<h3>Ce înseamnă calendarul de Advent?</h3>
+<p>Advent vine din latinescul <em>adventus</em>, adică sosire. Calendarul de Advent numără zilele până la Crăciun: în fiecare zi se deschide o fereastră sau o ușă mică, cu o surpriză în spatele ei.</p>
+<h3>Cum funcționează calendarul de Advent MIA Shellac?</h3>
+<p>De pe 10 până pe 25 decembrie deschidem zilnic o ușă pe rețelele sociale MIA. În spatele fiecărei uși sunt o descoperire de marketing, un cadou pentru afaceri și o literă. Adunați literele și trimiteți fraza în mesaj privat până pe 25 decembrie, ora 12.</p>
+<h3>Cine poate participa?</h3>
+<p>Antreprenori, PFA-uri și firme din România, reprezentate de o persoană de peste 18 ani. Jocul nu este sponsorizat, administrat sau asociat cu Instagram, Facebook, TikTok, LinkedIn sau YouTube.</p>
+<h3>Unde se află biroul MIA Shellac?</h3>
+<p>Pe Strada Sfântul Constantin 24, Sector 1, București, lângă Parcul Cișmigiu. Intrarea e pe ușa roșie de la stradă.</p>

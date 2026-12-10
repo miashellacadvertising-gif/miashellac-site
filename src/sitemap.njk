@@ -11,6 +11,7 @@ eleventyExcludeFromCollections: true
   {%- if collections.postsEn.length %}<url><loc>{{ site.url }}/en/blog/</loc><lastmod>{{ collections.postsEn[0].data.date | isoDate }}</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>{% endif %}
   <url><loc>{{ site.url }}/events/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>{{ site.url }}/comunitate/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>{{ site.url }}/bradul-mia/</loc><changefreq>daily</changefreq><priority>0.8</priority><image:image><image:loc>{{ site.url }}/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg</image:loc></image:image></url>
   <url><loc>{{ site.url }}/servicii/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
 {%- for x in servicii.services %}
   <url><loc>{{ site.url }}/servicii/{{ x.slug }}/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>

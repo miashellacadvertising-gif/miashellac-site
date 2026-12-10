@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bradul MIA: calendarul de Advent Firul Roșu | MIA Shellac</title>
+<meta name="description" content="Bradul interactiv MIA Shellac: 16 globuri, 16 povești și descoperiri de marketing, câte una pe zi, de pe 10 până pe 25 decembrie. Calendarul de Advent Firul Roșu.">
+<link rel="canonical" href="https://miashellac.com/bradul-mia/">
+<meta property="og:title" content="Bradul MIA: 16 globuri, 16 povești">
+<meta property="og:description" content="Calendarul de Advent Firul Roșu de la MIA Shellac. Atinge un glob și descoperă povestea.">
+<meta property="og:image" content="https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg">
+<meta property="og:url" content="https://miashellac.com/bradul-mia/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mia-logo.png">
+<meta name="claude:search" content="Un brad de Crăciun interactiv și animat, desenat dintr-un fir roșu de mătase care urcă în spirală, cu 16 globuri care se aprind zi de zi ca un calendar de Advent. La click, fiecare glob deschide o poveste și o descoperire de marketing. Fundal de noapte cu ninsoare, burgundy și auriu, în stil de felicitare de lux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tandru, cinematic, de lux, ca o felicitare de Crăciun scrisă de mână.
+   IDEA: calendarul de Advent ca brad; firul roșu MIA e ghirlanda care urcă spre ușa roșie din vârf.
+   PICTURE: brad din lumini aurii, panglica burgundy în spirală, 16 globuri, steaua e ușa în arcadă.
+   COLOUR and TYPE: noapte vin #140C0D, burgundy #9E1B24, auriu #D8B98A, crem #FBF6F1; Playfair Display + Montserrat.
+   LAYOUT: titlu sus, bradul mare la centru, literele adunate pe fir dedesubt, povestea în card. */
+:root{color-scheme:dark;--bg:#140C0D;--bg2:#22141A;--bur:#9E1B24;--deep:#5E0F18;--gold:#D8B98A;--goldl:#F6E3A1;--cream:#FBF6F1;--muted:#D8CBBB;--rose:#E3A7A0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#2a141a 0%,var(--bg) 60%) fixed,var(--bg);color:var(--cream);font:16px/1.6 Montserrat,Arial,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,.serif{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--goldl);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="snow" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0"></canvas>
+
+<style>
+.top{position:relative;z-index:1;text-align:center;padding:clamp(28px,5vw,56px) 20px 0}
+.mark{display:inline-flex;align-items:center;gap:10px;color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.02em}
+.mark i{display:block;width:34px;height:2px;background:linear-gradient(90deg,transparent,var(--bur),var(--gold))}
+.top h1{font-size:clamp(34px,6vw,52px);margin-top:14px}
+.top h1 em{font-style:italic;font-weight:400;color:var(--rose)}
+.top p{max-width:560px;margin:12px auto 0;color:var(--muted);font-size:16px}
+</style>
+<header class="top">
+  <div class="mark"><i></i>MIA Shellac · Marketing in Action<i style="transform:scaleX(-1)"></i></div>
+  <h1>Bradul <em>Firului Roșu</em></h1>
+  <p>16 globuri, 16 povești. În fiecare zi, de pe 10 până pe 25 decembrie, firul mai aprinde un glob. Atinge-l și descoperă ce ascunde.</p>
+</header>
+
+<style>
+.stage{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:0 12px}
+.tree{display:block;width:100%;height:auto;overflow:visible}
+.light{animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.rib{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 4.2s cubic-bezier(.6,.1,.3,1) .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.orn{cursor:pointer;transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.orn .ball{transition:filter .3s}
+.orn:hover .ball,.orn:focus .ball{filter:brightness(1.25) drop-shadow(0 0 10px rgba(246,227,161,.7))}
+.orn.locked{cursor:pointer;opacity:.72}
+.orn .glow{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:.85}}
+.orn,.door{opacity:0;animation:pop .6s ease forwards,sway 5s ease-in-out infinite}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+</style>
+<main class="stage">
+  <svg class="tree" id="tree" viewBox="0 0 600 760" role="img" aria-label="Brad de Crăciun MIA cu 16 globuri">
+    <defs>
+      <radialGradient id="gB" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#e2545c"/><stop offset=".45" stop-color="#9E1B24"/><stop offset="1" stop-color="#3a070d"/></radialGradient>
+      <radialGradient id="gG" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff6cf"/><stop offset=".45" stop-color="#D8B98A"/><stop offset="1" stop-color="#6b4a22"/></radialGradient>
+      <radialGradient id="gL" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#5b4448"/><stop offset=".6" stop-color="#2b1b1f"/><stop offset="1" stop-color="#120a0c"/></radialGradient>
+      <radialGradient id="halo"><stop offset="0" stop-color="#F6E3A1" stop-opacity=".9"/><stop offset="1" stop-color="#F6E3A1" stop-opacity="0"/></radialGradient>
+      <linearGradient id="silk" x1="0" x2="1"><stop offset="0" stop-color="#5E0F18"/><stop offset=".5" stop-color="#c22a34"/><stop offset="1" stop-color="#5E0F18"/></linearGradient>
+    </defs>
+    <g id="lights"></g>
+    <g id="ribBack"></g>
+    <g id="ribFront"></g>
+    <g id="orns"></g>
+    <g id="star"></g>
+    <g transform="translate(300 700)">
+      <rect x="-34" y="0" width="68" height="40" fill="#2b1b1f" stroke="#D8B98A" stroke-width="1"/>
+      <path d="M-34 14H34" stroke="#9E1B24" stroke-width="6"/>
+      <text y="31" text-anchor="middle" fill="#D8B98A" font-family="Playfair Display,serif" font-size="13" letter-spacing="2">MIA</text>
+    </g>
+  </svg>
+</main>
+
+<style>
+.thread{position:relative;z-index:1;max-width:760px;margin:6px auto 0;padding:0 16px 8px;text-align:center}
+.thread small{display:block;color:var(--muted);font-size:13px;margin-bottom:10px}
+.letters{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 6px;padding:14px 0}
+.letters::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,transparent,var(--bur) 12%,var(--bur) 88%,transparent);z-index:-1}
+.lt{width:34px;height:42px;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:22px;background:var(--bg2);border:1px solid #3A2328;color:#5a4448;transition:all .5s}
+.lt.on{background:var(--cream);color:var(--bur);border-color:var(--gold);box-shadow:0 0 16px rgba(216,185,138,.35)}
+.gap{width:14px}
+.ctrl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
+.btn{min-height:44px;padding:10px 20px;background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:4px;cursor:pointer;font-size:14px;font-weight:500}
+.btn:hover{background:rgba(216,185,138,.1)}
+.btn.solid{background:var(--bur);border-color:var(--bur);color:var(--cream)}
+.note{color:#9c8a7a;font-size:13px;margin-top:10px}
+</style>
+<section class="thread">
+  <small>Literele adunate pe fir</small>
+  <div class="letters" id="letters"></div>
+  <div class="ctrl">
+    <a class="btn solid" href="/blog/firul-rosu/" style="text-decoration:none;display:inline-flex;align-items:center">Citește povestea întreagă</a>
+    
+  </div>
+  <p class="note">Globurile se aprind zilnic, de pe 10 până pe 25 decembrie. Calendarul de Advent MIA Shellac, Strada Sfântul Constantin 24, București.</p>
+</section>
+
+<style>
+.dlg{position:fixed;inset:0;z-index:10;display:none;place-items:center;padding:16px;background:rgba(10,5,6,.72);backdrop-filter:blur(4px)}
+.dlg.open{display:grid}
+.card{position:relative;width:min(520px,100%);max-height:90vh;overflow:auto;background:var(--cream);color:#0E0E0E;padding:34px clamp(22px,5vw,40px) 30px;border-top:6px solid var(--bur);animation:rise .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+.card .meta{display:flex;gap:10px;align-items:center;color:#7A5A3C;font-size:13px;font-weight:600}
+.card .big{font-family:"Playfair Display",serif;font-size:44px;line-height:1;color:var(--bur);margin-left:auto}
+.card h2{font-size:clamp(26px,5vw,34px);margin:10px 0 14px;color:#0E0E0E}
+.card .story{font-size:16px}
+.card .disc{margin-top:18px;padding-top:16px;border-top:1px solid #D8CBBB}
+.card .disc b{display:block;color:#9E1B24;font-size:13px;margin-bottom:4px}
+.card .gift{margin-top:14px;background:#F6EBDD;padding:12px 14px;font-size:15px}
+.card .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.card .acts a,.card .acts button{min-height:44px;padding:10px 18px;border-radius:4px;font-size:14px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.card .go{background:#9E1B24;color:#FBF6F1;border:0}
+.card .x{background:transparent;border:1px solid #D8CBBB;color:#0E0E0E}
+.card .lock{font-family:"Playfair Display",serif;font-style:italic;color:#7A5A3C;font-size:18px}
+</style>
+<div class="dlg" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dT">
+  <div class="card" id="card"></div>
+</div>
+
+<script>
+{
+const G=[
+ {d:10,l:"F",t:"Totul începe cu un fir",s:"MIA s-a născut în Beverly Hills ca Manicure in Action. Un fir roșu, nevăzut, a adus-o până în România, unde a devenit Marketing in Action. Nimic din drumul ăsta n-a fost întâmplare.",x:"Efectul de curiozitate: mintea nu lasă o poveste neterminată. De asta te întorci mâine.",g:"Regulile jocului și primul glob aprins."},
+ {d:11,l:"I",t:"Cana care valora o poveste",s:"Doi autori au cumpărat obiecte banale de la talcioc. Scriitori le-au dat câte o poveste, iar obiectele s-au vândut de zeci de ori mai scump. Lucrurile nu se schimbaseră. Doar povestea lor.",x:"Proiectul Significant Objects: oamenii plătesc pentru sens, nu doar pentru obiect.",g:"Audit gratuit de Instagram pentru 3 afaceri."},
+ {d:12,l:"R",t:"Trei secunde",s:"Un deget se mișcă pe ecran. Încă puțin și ai pierdut omul care putea deveni cel mai fidel client al tău. Totul se joacă în primele trei secunde.",x:"Hook-ul nu e un detaliu. E jumătate din reclamă.",g:"Quiz în story, cu extragere duminică."},
+ {d:13,l:"U",t:"Ușa roșie",gold:1,s:"Pe Strada Sfântul Constantin, lângă Cișmigiu, toate ușile sunt la fel. Doar una e roșie. Acolo ne-a dus firul, și acolo vă așteptăm.",x:"Efectul Von Restorff: dintr-un șir de lucruri la fel, ții minte pe cel diferit.",g:"Ușă de aur: site la 500 € plus logo cadou, dacă semnezi până de Crăciun."},
+ {d:14,l:"L",t:"Fețele din spatele brandului",s:"Două fete, licență și master în marketing la ASE. Marketing la puterea infinit. În spatele oricărui logo sunt oameni care nu dorm noaptea pentru el.",x:"Postările cu fețe primesc mai multe like-uri și comentarii decât cele fără (studiu pe Instagram, Georgia Tech și Yahoo Labs).",g:"Joc: ghicește brandul după un singur cadru."},
+ {d:15,l:"R",t:"Te iubesc pentru că te văd des",s:"Melodia pe care n-o suportai în octombrie o fredonezi acum. Nu s-a schimbat ea. Te-ai obișnuit cu ea, și a devenit a ta.",x:"Efectul expunerii repetate: consecvența bate perfecțiunea.",g:"Un clip profesional gratuit pentru o afacere."},
+ {d:16,l:"O",t:"Oamenii merg unde merg oameni",s:"Un om în fața unei uși e o întâmplare. Zece oameni sunt o invitație. Joi, ușa roșie se deschide pentru comunitate.",x:"Dovada socială (Robert Cialdini): când nu știm ce să alegem, ne uităm la ceilalți.",g:"Invitație la prima întâlnire Ușa Roșie, 18 decembrie."},
+ {d:17,l:"Ș",t:"Cifre care simt",s:"Oamenii uită ce le-ai spus. Nu uită niciodată ce i-ai făcut să simtă. Strategia e scheletul, emoția e inima.",x:"Analizele Binet și Field (IPA): pe termen lung, campaniile emoționale aduc mai mult profit.",g:"30 de minute de consultanță pentru ianuarie."},
+ {d:18,l:"U",t:"Bradul împodobit de voi",s:"În seara asta, fiecare om care trece pragul ușii roșii leagă o panglică burgundy de bradul din birou. La final, bradul nu mai e al nostru. E al tuturor.",x:"Efectul IKEA: prețuim mai mult ce am construit cu mâna noastră.",g:"Litera pe loc și o panglică pentru fiecare participant."},
+ {d:19,l:"T",t:"De la scoarță la strălucire",gold:1,s:"Shellac e rășina adunată cu răbdare de pe scoarța copacilor, care devine lac și strălucește. Așa lucrăm: luăm brandul de la scoarță și nu ne oprim până nu strălucește.",x:"Regula vârf-final (Kahneman): oamenii țin minte momentul cel mai intens și finalul.",g:"Ușă de aur: dai tag unui antreprenor, câștigați amândoi o sesiune de branding."},
+ {d:20,l:"E",t:"Liniștea",s:"Ultima zi la birou. Luminile se sting una câte una, dar ecranele rămân aprinse. Mulți ne vor privi fără sunet, în tramvai sau înainte de somn.",x:"Pe Facebook și Instagram, mulți urmăresc clipurile fără sunet. Fără subtitrări, mesajul nu ajunge.",g:"Mini-shooting gratuit pentru 2 afaceri."},
+ {d:21,l:"D",t:"Scrisoarea către Moș Crăciun",s:"„Dragă Moș Crăciun, pentru afacerea mea îmi doresc...” Fiecare antreprenor are o listă pe care n-a spus-o nimănui. Noi o citim cu voce tare.",x:"Reciprocitatea (Cialdini): când primești ceva cu adevărat util, vrei să dai înapoi.",g:"Checklist gratuit de branding pentru 2027."},
+ {d:22,l:"U",t:"Duelul",s:"Două începuturi pentru același clip. Unul te oprește din scroll, celălalt nu. Azi alegeți voi, iar cifrele spun cine are dreptate.",x:"Testul A/B: nu ghici, testează.",g:"Comunitatea alege hook-ul unui clip real MIA."},
+ {d:23,l:"C",t:"Clepsidra",s:"Nisipul burgundy curge încet. Mâine e ultima zi pentru prețurile de Crăciun. Până atunci, scriem de mână felicitări pentru oamenii care au crezut în noi.",x:"Raritatea și termenul limită (Cialdini): ce e limitat pare mai prețios.",g:"„O ușă pentru cineva drag”: nominalizează un antreprenor care a avut un an greu."},
+ {d:24,l:"E",t:"Ajunul",gold:1,s:"O fereastră cu zăpadă, o lumânare, 15 globuri aprinse. Mai e un singur loc gol, sus, în vârf. Mai e o singură ușă.",x:"Consecvența vizuală: ai recunoscut ușa noastră din prima secundă, înainte să citești numele.",g:"Ușă de aur: Cadoul de Ajun, un mini-documentar despre povestea unui antreprenor."},
+ {d:25,l:"",t:"...la Ușa Roșie",star:1,s:"Firul roșu nu e întâmplare. E destin. Ne-a dus la ușa roșie și v-a adus pe voi. Crăciun fericit, de la Strada Sfântul Constantin 24.",x:"Marea dezvăluire: tot calendarul a fost construit din cele 15 descoperiri. Le-ai trăit pe toate. Așa arată marketingul bine făcut: nu se vede, se simte.",g:"Câștigătorul pachetului Starter MIA, anunțat live la ora 18:00."}
+];
+const PHRASE=["F","I","R","U","L"," ","R","O","Ș","U"," ","T","E"," ","D","U","C","E"];
+let preview=false,first=true;
+const now=new Date();
+const open=g=>preview||(now.getFullYear()>2026)||(now.getFullYear()===2026&&now.getMonth()===11&&now.getDate()>=g.d);
+const NS="http://www.w3.org/2000/svg";
+const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const TOP=96,BOT=660,CX=300,TURNS=4.6;
+const pos=t=>{const y=TOP+t*(BOT-TOP),w=14+t*228,a=t*TURNS*2*Math.PI;return{x:CX+w*Math.sin(a),y:y+10*Math.cos(a),z:Math.cos(a)}};
+
+/* lumini aurii in silueta bradului */
+const L=document.getElementById("lights");let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+for(let i=0;i<230;i++){const t=Math.pow(rnd(),.75),y=TOP+t*(BOT-TOP),w=(14+t*228)*(rnd()*2-1);
+ const c=el("circle",{cx:CX+w,cy:y+rnd()*14,r:(.8+rnd()*1.8).toFixed(2),fill:rnd()>.82?"#E3A7A0":"#F6E3A1",class:"light"});
+ c.style.animationDelay=(rnd()*3).toFixed(2)+"s";L.appendChild(c)}
+
+/* panglica: spate estompat, fata vie */
+const N=520;let back="",front="",pf=null;
+for(let i=0;i<=N;i++){const p=pos(i/N),pt=`${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
+ if(p.z<0){back+=(pf!=="b"?"M":"L")+pt;pf="b"}else{front+=(pf!=="f"?"M":"L")+pt;pf="f"}}
+const mk=(d,g,o,w)=>{const p=el("path",{d,fill:"none",stroke:"url(#silk)","stroke-width":w,"stroke-linecap":"round",opacity:o,class:"rib"});g.appendChild(p);const len=Math.ceil(p.getTotalLength());p.style.setProperty("--len",len);return p};
+mk(back,document.getElementById("ribBack"),.32,7);
+mk(front,document.getElementById("ribFront"),1,9);
+const hl=mk(front,document.getElementById("ribFront"),.55,1.6);hl.setAttribute("stroke","#F6E3A1");
+
+/* globuri pe fata panglicii */
+const O=document.getElementById("orns"),S=document.getElementById("star");const spots=[];
+{const sm=[];let acc=0,pv=null;for(let i=0;i<=2000;i++){const t=.07+i/2000*.86,p=pos(t);if(p.z>.3){if(pv)acc+=Math.hypot(p.x-pv.x,p.y-pv.y);pv=p;sm.push({p,acc})}else pv=null}
+ for(let k=0;k<15;k++){const target=sm[sm.length-1].acc*(k+.5)/15;spots.push(sm.find(o=>o.acc>=target).p)}}
+spots.sort((a,b)=>b.y-a.y);
+function render(){O.innerHTML="";S.innerHTML="";
+G.slice(0,15).forEach((g,i)=>{
+ const p=spots[14-i],on=open(g),r=g.gold?20:17;
+ const grp=el("g",{class:"orn"+(on?"":" locked"),tabindex:0,role:"button","aria-label":`Globul ${i+1}, ${g.d} decembrie`});
+ grp.style.animationDelay=`${first?2.4+i*.12:i*.04}s, ${(i%5)*.6}s`;
+ grp.appendChild(el("line",{x1:p.x,y1:p.y-4,x2:p.x,y2:p.y+12,stroke:"#D8B98A","stroke-width":1}));
+ const cy=p.y+12+r;
+ if(on)grp.appendChild(el("circle",{cx:p.x,cy,r:r*2.1,fill:"url(#halo)",class:"glow"}));
+ grp.appendChild(el("rect",{x:p.x-5,y:p.y+9,width:10,height:6,fill:"#D8B98A"}));
+ grp.appendChild(el("circle",{cx:p.x,cy,r,fill:on?(g.gold?"url(#gG)":"url(#gB)"):"url(#gL)",stroke:on?"#F6E3A1":"#5a4448","stroke-width":.8,class:"ball"}));
+ const tx=el("text",{x:p.x,y:cy+6,"text-anchor":"middle","font-family":"Playfair Display,serif","font-size":on?17:13,fill:on?(g.gold?"#5E0F18":"#FBF6F1"):"#9c8a7a"});
+ tx.textContent=on?g.l:g.d;grp.appendChild(tx);
+ grp.addEventListener("click",()=>show(i));grp.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();show(i)}});
+ O.appendChild(grp)});
+
+/* steaua: usa rosie in arcada */
+const sOn=open(G[15]);
+const sg=el("g",{class:"door",tabindex:0,role:"button","aria-label":"Steaua, 25 decembrie"});sg.style.animationDelay=first?"4.4s, 0s":"0s, 0s";sg.style.cursor="pointer";
+sg.appendChild(el("circle",{cx:CX,cy:62,r:sOn?62:40,fill:"url(#halo)",class:"glow",opacity:sOn?1:.4}));
+sg.appendChild(el("path",{d:`M${CX-24} 92V56a24 24 0 0 1 48 0V92Z`,fill:sOn?"#9E1B24":"#2b1b1f",stroke:"#D8B98A","stroke-width":2}));
+sg.appendChild(el("circle",{cx:CX+12,cy:72,r:2.4,fill:"#D8B98A"}));
+const st=el("text",{x:CX,y:20,"text-anchor":"middle","font-family":"Montserrat,sans-serif","font-size":11,fill:"#D8B98A"});st.textContent=sOn?"25 · deschisă":"25 decembrie";sg.appendChild(st);
+sg.addEventListener("click",()=>show(15));sg.addEventListener("keydown",e=>{if(e.key==="Enter"){show(15)}});S.appendChild(sg);
+
+/* literele pe fir */
+const LT=document.getElementById("letters");let gi=0;
+first=false;LT.innerHTML=PHRASE.map(c=>{if(c===" ")return'<span class="gap"></span>';const g=G[gi++];return`<span class="lt${open(g)?" on":""}">${open(g)?esc(c):"·"}</span>`}).join("");
+}
+render();
+
+/* cardul cu povestea */
+const D=document.getElementById("dlg"),C=document.getElementById("card");let last=null;
+function show(i){const g=G[i],on=open(g);last=document.activeElement;
+ C.innerHTML=`<div class="meta"><span>${g.d} decembrie · Globul ${i+1} din 16${g.gold?" · Ușă de aur":""}</span><span class="big">${on&&g.l?esc(g.l):""}</span></div>
+ <h2 id="dT">${on?esc(g.t):"Încă nu e timpul"}</h2>
+ ${on?`<p class="story">${esc(g.s)}</p><div class="disc"><b>Descoperirea zilei</b>${esc(g.x)}</div><div class="gift"><b>În spatele ușii:</b> ${esc(g.g)}</div>`
+   :`<p class="lock">Globul acesta se aprinde pe ${g.d} decembrie. Firul ajunge și aici, promitem.</p>`}
+ <div class="acts">${on?`<a class="go" href="/blog/firul-rosu/#usa-${i+1}">Citește în articol</a>`:""}<button class="x" type="button" id="cls">Închide</button></div>`;
+ D.classList.add("open");document.getElementById("cls").focus();document.getElementById("cls").onclick=hide}
+function hide(){D.classList.remove("open");if(last)last.focus()}
+D.addEventListener("click",e=>{if(e.target===D)hide()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&D.classList.contains("open"))hide()});
+
+
+
+/* ninsoare */
+const cv=document.getElementById("snow"),cx=cv.getContext("2d");let F=[];
+const rs=()=>{cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;F=Array.from({length:Math.min(140,innerWidth/8)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:(Math.random()*1.8+.4)*devicePixelRatio,v:(Math.random()*.5+.2)*devicePixelRatio,w:Math.random()*6}))};
+rs();addEventListener("resize",rs);
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+(function fall(){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle="rgba(251,246,241,.75)";
+ for(const f of F){if(!still){f.y+=f.v;f.w+=.01;f.x+=Math.sin(f.w)*.3*devicePixelRatio;if(f.y>cv.height){f.y=-4;f.x=Math.random()*cv.width}}
+  cx.beginPath();cx.arc(f.x,f.y,f.r,0,7);cx.fill()}
+ if(!still)requestAnimationFrame(fall)})();
+}
+</script>
+</body>
+</html>
