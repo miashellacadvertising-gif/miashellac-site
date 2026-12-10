@@ -21,6 +21,9 @@ hreflang:
 sitemap_images:
   - /assets/blog/calendar-advent-firul-rosu-mia-shellac.webp
   - /assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg
+  - /assets/blog/lada-cu-poveste-1.webp
+  - /assets/blog/lada-cu-poveste-3.webp
+  - /assets/blog/lada-cu-poveste-5.webp
 seo:
   verbatim: true
   seo_title: "Calendarul de Advent MIA: 16 uși, 16 secrete de marketing"
@@ -28,7 +31,7 @@ seo:
   og_title: "Firul Roșu: calendarul de Advent MIA Shellac"
   og_description: "16 uși, 16 povești, 16 descoperiri de marketing. Adună literele și lasă firul să te ducă la ușa roșie."
   published_time: "2026-12-10T12:00:00+02:00"
-  modified_time: "2026-12-10T12:00:00+02:00"
+  modified_time: "2026-12-10T13:00:00+02:00"
   og_image: /assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg
   og_image_width: 1200
   og_image_height: 630
@@ -45,7 +48,7 @@ seo:
           "description": "Ce înseamnă calendarul de Advent și cum funcționează Firul Roșu, calendarul MIA Shellac pentru antreprenori: 16 descoperiri de marketing și cadouri, 10 - 25 decembrie.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-10T12:00:00+02:00",
-          "dateModified": "2026-12-10T12:00:00+02:00",
+          "dateModified": "2026-12-10T13:00:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac.webp",
             "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg",
@@ -109,6 +112,8 @@ seo:
     }
 ---
 
+<link rel="stylesheet" href="/assets/firul-rosu.css">
+
 <p class="lead">Advent vine din latinescul <em>adventus</em>, care înseamnă „sosire”. Este timpul așteptării dinaintea Crăciunului, timpul în care numărăm zilele până la ceva frumos. Anul acesta, la MIA Shellac, așteptarea are un fir roșu.</p>
 
 <div class="re-byline"><span>Iulia Andreea Petrică</span> · <span>CEO &amp; Founder, MIA Shellac</span></div>
@@ -120,11 +125,16 @@ seo:
 <li><a href="#firul-rosu-joc">Firul Roșu: 16 uși pentru antreprenori</a></li>
 <li><a href="#regulile">Cum se joacă</a></li>
 <li><a href="#bradul">Bradul MIA: fiecare glob, o poveste</a></li>
+<li><a href="#lada">Lada mică și lada mare: cea mai veche lecție de marketing</a></li>
 <li><a href="#usile">Ușile, zi de zi</a></li>
 <li><a href="#de-ce">De ce facem asta</a></li>
 <li><a href="#intrebari-frecvente">Întrebări frecvente</a></li>
 </ol>
 </nav>
+
+<div class="fr-count fr-reveal" id="fr-count" aria-label="Timp rămas până la Crăciun"><p>Până se deschide ultima ușă, ușa roșie, mai sunt:</p><div><b data-k="d">15</b><span>zile</span></div><div><b data-k="h">00</b><span>ore</span></div><div><b data-k="m">00</b><span>minute</span></div><div><b data-k="s">00</b><span>secunde</span></div></div>
+
+<figure class="fr-video fr-reveal"><video src="/assets/blog/firul-rosu-lansare-mia-shellac.mp4" poster="/assets/blog/calendar-advent-firul-rosu-mia-shellac.webp" controls playsinline preload="metadata"></video><figcaption>Firul Roșu: clipul de lansare al calendarului de Advent MIA (cu sunet).</figcaption></figure>
 
 <h2 id="istoria">Ce înseamnă calendarul de Advent și de unde vine</h2>
 <p>Tradiția calendarului de Advent a pornit în <strong>Germania secolului al XIX-lea</strong>. Familiile făceau linii de cretă pe ușă și ștergeau câte una în fiecare seară, sau aprindeau câte o lumânare, ca să le arate copiilor cât mai e până la Crăciun.</p>
@@ -152,7 +162,34 @@ seo:
 
 <h2 id="bradul">Bradul MIA: fiecare glob, o poveste</h2>
 <p>Calendarul are și o formă vizuală: <strong>un brad desenat din firul roșu</strong>, care urcă în spirală. Fiecare ușă deschisă aprinde un glob, iar fiecare glob spune o poveste. Steaua din vârf e ușa roșie, care se deschide abia pe 25.</p>
-<p class="re-ctas"><a class="bq-btn" href="/bradul-mia/">Deschide bradul MIA</a></p>
+<div class="fr-tree fr-reveal"><iframe src="/bradul-mia/" title="Bradul MIA interactiv: atinge un glob ca să descoperi povestea" loading="lazy"></iframe></div>
+<p class="re-ctas"><a class="bq-btn" href="/bradul-mia/">Deschide bradul pe tot ecranul</a></p>
+
+
+<hr class="fr-thread">
+
+<h2 id="lada">Lada mică și lada mare: cea mai veche lecție de marketing</h2>
+<p>Marketingul nu s-a inventat odată cu Instagramul. Îl găsim în poveștile pe care le-am ascultat de mici. Cea mai bună lecție de marketing pe care o știm vine de la <strong>Ion Creangă</strong>, din <em>„Fata babei și fata moșneagului”</em>.</p>
+
+<div class="fr-story">
+<div class="fr-scene fr-reveal"><img src="/assets/blog/lada-cu-poveste-1.webp" alt="Fata moșneagului alege lada cea mică, ilustrație în stil popular românesc" loading="lazy" width="900" height="1608"><p>Fata moșneagului a muncit cu drag pe drum: a îngrijit cățelușa, părul, fântâna și cuptorul. La final, a primit dreptul să-și aleagă o ladă.<small>Și a ales-o pe cea mai mică și mai modestă.</small></p></div>
+<div class="fr-scene fr-reveal"><img src="/assets/blog/lada-cu-poveste-2.webp" alt="Fata babei apucă lacomă lada cea mare și strălucitoare" loading="lazy" width="900" height="1608"><p>Fata babei a trecut pe lângă toți cei care aveau nevoie de ajutor. Iar când a venit vremea răsplății, a ales lada cea mai mare și mai strălucitoare.<small>Ambalajul promitea totul.</small></p></div>
+<div class="fr-scene fr-reveal"><img src="/assets/blog/lada-cu-poveste-3.webp" alt="Din lada mare ies balaurii" loading="lazy" width="900" height="1608"><p>Doar că, înăuntru, erau balauri.<small>Cât de des alegem și noi, ca antreprenori sau clienți, lucrul care strălucește cel mai tare? Reclama cea mai zgomotoasă, oferta cu cele mai multe promisiuni.</small></p></div>
+<div class="fr-scene fr-reveal"><img src="/assets/blog/lada-cu-poveste-4.webp" alt="Din lada mică ies lumină, aur și turme" loading="lazy" width="900" height="1608"><p>Din lada mică au ieșit lumină, aur și turme întregi.<small>Pentru că lada mică avea ceva ce lada mare nu avea: o poveste adevărată și o promisiune ținută.</small></p></div>
+<div class="fr-scene fr-reveal"><img src="/assets/blog/lada-cu-poveste-5.webp" alt="Paralela de azi: o tânără alege cutia mică cu panglică burgundy în locul cutiei cu neoane" loading="lazy" width="900" height="1608"><p>Azi, lada mare are neoane, reduceri țipătoare și efecte.<small>Iar brandurile care rămân sunt tot cele cu poveste: cele care nu strigă, dar livrează. La MIA nu facem lăzi mari și goale. Căutăm povestea din lada mică și o facem să strălucească.</small></p></div>
+</div>
+
+<figure class="fr-video fr-reveal"><video src="/assets/blog/lada-cu-poveste-mia-shellac.mp4" poster="/assets/blog/lada-cu-poveste-6.webp" controls playsinline preload="metadata"></video><figcaption>Lada cu poveste: povestea lui Creangă, ilustrată, cu muzică originală.</figcaption></figure>
+
+<div class="fr-game fr-reveal">
+<h3>Joc: ce ladă alegi?</h3>
+<p>Atinge una dintre lăzi și vezi ce te așteaptă.</p>
+<div class="fr-chests">
+<button class="fr-chest big" type="button" aria-label="Alege lada mare și strălucitoare"><svg width="170" height="130" viewBox="0 0 170 130" aria-hidden="true"><defs><linearGradient id="frg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#F6E3A1"/><stop offset="1" stop-color="#B8873A"/></linearGradient></defs><path d="M10 52 Q85 0 160 52 Z" fill="url(#frg)" stroke="#7a5520" stroke-width="2"/><rect x="10" y="52" width="150" height="70" rx="4" fill="url(#frg)" stroke="#7a5520" stroke-width="2"/><rect x="74" y="60" width="22" height="26" rx="3" fill="#7a5520"/><circle cx="40" cy="88" r="7" fill="#9E1B24"/><circle cx="130" cy="88" r="7" fill="#2e6b3f"/><circle cx="85" cy="104" r="6" fill="#2a5aa8"/></svg><span>Lada mare</span></button>
+<button class="fr-chest small" type="button" aria-label="Alege lada mică și modestă"><svg width="110" height="90" viewBox="0 0 110 90" aria-hidden="true"><path d="M8 34 Q55 6 102 34 Z" fill="#7b5a3f" stroke="#4a3322" stroke-width="2"/><rect x="8" y="34" width="94" height="50" rx="3" fill="#8a6748" stroke="#4a3322" stroke-width="2"/><path d="M8 50H102" stroke="#4a3322" stroke-width="2"/><rect x="48" y="40" width="14" height="16" rx="2" fill="#9E1B24"/></svg><span>Lada mică</span></button>
+</div>
+<div class="fr-result" id="fr-result" aria-live="polite"></div>
+</div>
 
 <h2 id="usile">Ușile, zi de zi</h2>
 <p>Pagina se completează în fiecare zi, cu descoperirea ușii deschise.</p>
@@ -181,3 +218,5 @@ seo:
 <p>Antreprenori, PFA-uri și firme din România, reprezentate de o persoană de peste 18 ani. Jocul nu este sponsorizat, administrat sau asociat cu Instagram, Facebook, TikTok, LinkedIn sau YouTube.</p>
 <h3>Unde se află biroul MIA Shellac?</h3>
 <p>Pe Strada Sfântul Constantin 24, Sector 1, București, lângă Parcul Cișmigiu. Intrarea e pe ușa roșie de la stradă.</p>
+
+<script src="/assets/firul-rosu.js" defer></script>

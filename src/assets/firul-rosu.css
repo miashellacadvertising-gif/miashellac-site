@@ -1,0 +1,36 @@
+/* Firul Roșu: calendarul de Advent MIA (animații și jocuri în articol) */
+.fr-reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.fr-reveal.fr-in{opacity:1;transform:none}
+.fr-count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:26px 0;background:#140C0D;color:#FBF6F1;padding:22px 16px;border-top:5px solid #9E1B24;text-align:center}
+.fr-count b{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(30px,6vw,46px);line-height:1;color:#F6E3A1}
+.fr-count span{font-size:12px;color:#D8CBBB}
+.fr-count p{grid-column:1/-1;margin:0 0 6px;font-size:14px;color:#E3A7A0;font-style:italic}
+.fr-tree{position:relative;margin:28px -4px;border-radius:4px;overflow:hidden;background:#140C0D;box-shadow:0 20px 50px rgba(94,15,24,.25)}
+.fr-tree iframe{display:block;width:100%;height:min(1080px,130vw);min-height:760px;border:0}
+.fr-video{max-width:380px;margin:26px auto;position:relative}
+.fr-video video{width:100%;display:block;border-radius:4px;box-shadow:0 18px 40px rgba(20,12,13,.35)}
+.fr-video figcaption{font-size:13px;color:#7A5A3C;margin-top:8px;text-align:center}
+.fr-story{display:grid;gap:34px;margin:30px 0}
+.fr-scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center}
+.fr-scene:nth-child(even){grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.fr-scene:nth-child(even) img{order:2}
+.fr-scene img{width:100%;border-radius:4px;box-shadow:0 16px 36px rgba(20,12,13,.28)}
+.fr-scene p{margin:0;font-family:"Playfair Display",Georgia,serif;font-size:clamp(19px,2.6vw,24px);line-height:1.35}
+.fr-scene p small{display:block;margin-top:10px;font-family:Montserrat,Arial,sans-serif;font-size:15px;line-height:1.6;color:#4a3a30}
+@media (max-width:640px){.fr-scene,.fr-scene:nth-child(even){grid-template-columns:1fr}.fr-scene:nth-child(even) img{order:0}}
+.fr-game{margin:34px 0;padding:28px 20px;background:#F6EBDD;border-top:5px solid #9E1B24;text-align:center}
+.fr-game h3{margin:0 0 6px}
+.fr-chests{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:22px 0 8px}
+.fr-chest{cursor:pointer;border:0;background:none;padding:6px;transition:transform .3s}
+.fr-chest:hover,.fr-chest:focus-visible{transform:translateY(-6px) rotate(-2deg)}
+.fr-chest svg{display:block}
+.fr-chest span{display:block;font:600 14px Montserrat,Arial,sans-serif;color:#5E0F18;margin-top:6px}
+.fr-chest.big svg{animation:frShine 1.6s ease-in-out infinite}
+@keyframes frShine{0%,100%{filter:drop-shadow(0 0 4px rgba(246,227,161,.4))}50%{filter:drop-shadow(0 0 18px rgba(246,227,161,1))}}
+.fr-result{min-height:10px;max-width:520px;margin:14px auto 0;font-size:16px;line-height:1.6}
+.fr-result.on{animation:frPop .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes frPop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.fr-result b{color:#9E1B24}
+.fr-thread{height:3px;background:linear-gradient(90deg,transparent,#9E1B24 20%,#F6E3A1 50%,#9E1B24 80%,transparent);background-size:200% 100%;animation:frThread 4s linear infinite;margin:34px 0;border:0}
+@keyframes frThread{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.fr-reveal{opacity:1;transform:none;transition:none}.fr-chest.big svg,.fr-thread,.fr-result.on{animation:none}}
