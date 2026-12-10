@@ -1,0 +1,112 @@
+{%- set S = servicii %}
+{%- if kind == "city" %}
+{%- set faqs = [
+  { q: "Lucrați cu firme din " + p.city + " dacă biroul e în București?", a: "Da. Strategia, campaniile și montajul se fac online, iar pentru filmări și întâlnirile importante venim la voi în " + p.city + ". Ne puteți vizita oricând și la biroul nostru de lângă Cișmigiu." },
+  { q: "Cât costă serviciile MIA?", a: "Pachetele lunare pornesc de la 1.500 € (MIA Essential), 2.900 € (MIA Signature) și 4.500 € (MIA 360°). Prima evaluare a brandului este gratuită." }
+] %}
+{%- else %}{% set faqs = p.faq %}{% endif %}
+
+<section class="sv-hero">
+  <svg class="sv-hero__thread" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 180 C 260 170, 420 60, 640 80 S 1000 40, 1220 10"/></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">MIA Shellac</a><span>/</span><a href="/servicii/">Servicii</a><span>/</span><span>{{ p.short or p.city }}</span></nav>
+    <p class="eyebrow">{{ p.eyebrow or ("Marketing 360° · " + p.city) }}</p>
+    <h1 class="sv-hero__title">{{ p.h1 }}</h1>
+    <p class="sv-hero__lead">{{ p.lead }}</p>
+    <div class="sv-hero__cta">
+      <a class="btn btn--burgundy" href="/#request">Cere o ofertă</a>
+      <a class="btn btn--light" href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp 0755 108 889</a>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap sv-grid">
+    <div>
+      <p class="eyebrow">{{ "Ce facem pentru voi" if kind == "service" else "Ce facem pentru firmele din " + p.city }}</p>
+      <h2 class="sv-h2">{{ "Ce include" if kind == "service" else "Servicii de marketing în " + p.city }}</h2>
+    </div>
+    {%- if kind == "service" %}
+    <ul class="sv-list">
+      {%- for w in p.what %}<li>{{ w }}</li>{% endfor %}
+    </ul>
+    {%- else %}
+    <ul class="sv-list sv-list--links">
+      {%- for x in S.services %}<li><a href="/servicii/{{ x.slug }}/"><strong>{{ x.short }}</strong><span>{{ x.card }}</span></a></li>{% endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap wrap--narrow">
+    {%- if kind == "service" %}
+    <p class="eyebrow">De ce MIA, în București</p>
+    <h2 class="sv-h2">La ușa roșie, lângă Cișmigiu</h2>
+    <p>{{ p.why }}</p>
+    {%- else %}
+    <p class="eyebrow">Marketing pentru {{ p.city }}</p>
+    <h2 class="sv-h2">Cum lucrăm cu firmele din {{ p.city }}</h2>
+    <p>{{ p.local }}</p>
+    <p>Lucrăm des cu: {{ p.industries | join(", ") }}.</p>
+    <ol class="sv-steps">
+      <li><strong>Evaluare gratuită.</strong> Ne uităm la ce aveți acum (site, social media, Google, reclame) și vă spunem sincer ce merge și ce nu.</li>
+      <li><strong>Strategie.</strong> Stabilim obiectivele, publicul și canalele, cu un plan pe primele 90 de zile.</li>
+      <li><strong>Filmări și conținut.</strong> Venim la voi în {{ p.city }} pentru zilele de filmare, apoi montăm la birou.</li>
+      <li><strong>Lansare și raport lunar.</strong> Publicăm, rulăm campaniile și vă arătăm cifrele în fiecare lună.</li>
+    </ol>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">Pachete</p>
+    <h2 class="sv-h2">Prețuri clare, de la prima discuție</h2>
+    <div class="sv-packs">
+      {%- for k in S.packages %}
+      <div class="sv-pack"><h3>{{ k.name }}</h3><p class="sv-pack__price">{{ k.price }}</p><p>{{ k.text }}</p></div>
+      {%- endfor %}
+    </div>
+    <p class="sv-note">Prima evaluare a brandului este gratuită. Auditul strategic de marketing pornește de la 950 €.</p>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap">
+    <p class="eyebrow">Branduri cu care am lucrat</p>
+    <ul class="sv-brands">{% for b in S.brands %}<li>{{ b }}</li>{% endfor %}</ul>
+    <p class="sv-note"><a class="link-arrow" href="/portofoliu/">Vezi portofoliul MIA</a></p>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">Întrebări frecvente</p>
+    <h2 class="sv-h2">Ce ne întreabă clienții</h2>
+    <div class="sv-faq">
+      {%- for f in faqs %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap">
+    <p class="eyebrow">Mai multe servicii și orașe</p>
+    <div class="sv-more">
+      <div><h3>Servicii în București</h3><ul>{% for x in S.services %}{% if x.slug != p.slug %}<li><a href="/servicii/{{ x.slug }}/">{{ x.h1 }}</a></li>{% endif %}{% endfor %}</ul></div>
+      <div><h3>Lucrăm în toată România</h3><ul><li><a href="/">Agenție de marketing București</a></li>{% for x in S.cities %}{% if x.slug != p.slug %}<li><a href="/{{ x.slug }}/">Agenție de marketing {{ x.city }}</a></li>{% endif %}{% endfor %}</ul></div>
+      <div><h3>Citește pe blog</h3><ul><li><a href="/blog/agentie-de-marketing-bucuresti-cismigiu/">Agenția de marketing de lângă Cișmigiu</a></li><li><a href="/blog/buget-de-marketing-2027-q1-romania/">Bugetul de marketing pentru 2027</a></li><li><a href="/blog/povestea-mia-shellac-firul-rosu/">Povestea MIA și firul roșu</a></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap wrap--narrow">
+    <h2 class="cta__title">Strategy First. Impact Follows.</h2>
+    <p class="cta__sub">Veniți la o cafea la ușa roșie de pe Strada Sfântul Constantin 24, lângă Cișmigiu, sau scrieți-ne și vă sunăm noi.</p>
+    <p><a class="btn btn--burgundy" href="/#request">Cere o ofertă</a> <a class="btn btn--light" href="tel:+40755108889">0755 108 889</a></p>
+  </div>
+</section>

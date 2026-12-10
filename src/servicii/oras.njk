@@ -1,0 +1,22 @@
+---js
+{
+  layout: "layouts/base.njk",
+  lang: "ro",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  pagination: { data: "servicii.cities", size: 1, alias: "c" },
+  permalink: (data) => `/${data.c.slug}/`,
+  eleventyComputed: {
+    title: (d) => d.c.title,
+    metaDescription: (d) => d.c.meta,
+    jsonld: (d) => d.serviciiLd.page(Object.assign({}, d.c, { faq: [
+      { q: `Lucrați cu firme din ${d.c.city} dacă biroul e în București?`, a: `Da. Strategia, campaniile și montajul se fac online, iar pentru filmări și întâlnirile importante venim la voi în ${d.c.city}. Ne puteți vizita oricând și la biroul nostru de lângă Cișmigiu.` },
+      { q: "Cât costă serviciile MIA?", a: "Pachetele lunare pornesc de la 1.500 € (MIA Essential), 2.900 € (MIA Signature) și 4.500 € (MIA 360°). Prima evaluare a brandului este gratuită." }
+    ] }), `/${d.c.slug}/`, d.c.city, "Agenție de marketing")
+  }
+}
+---
+{%- set p = c %}
+{%- set kind = "city" %}
+{% include "partials/serviciu-body.njk" %}

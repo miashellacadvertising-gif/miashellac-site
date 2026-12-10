@@ -1,0 +1,62 @@
+---js
+{
+  layout: "layouts/base.njk",
+  permalink: "/servicii/",
+  lang: "ro",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  title: "Servicii de marketing în București și România | MIA Shellac",
+  metaDescription: "Toate serviciile MIA Shellac: social media, clipuri video, reclame Meta și Google, creare site, branding și SEO, pentru firme din București, Brașov, Cluj, Constanța, Craiova și toată România.",
+  eleventyComputed: {
+    jsonld: (d) => JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "Servicii MIA Shellac",
+      itemListElement: d.servicii.services.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.h1, url: `https://miashellac.com/servicii/${s.slug}/` }))
+        .concat(d.servicii.cities.map((c, i) => ({ "@type": "ListItem", position: d.servicii.services.length + i + 1, name: c.h1, url: `https://miashellac.com/${c.slug}/` })))
+    }).replace(/</g, "\\u003c")
+  }
+}
+---
+<section class="sv-hero">
+  <svg class="sv-hero__thread" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 180 C 260 170, 420 60, 640 80 S 1000 40, 1220 10"/></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">MIA Shellac</a><span>/</span><span>Servicii</span></nav>
+    <p class="eyebrow">Branding · Digital · Growth</p>
+    <h1 class="sv-hero__title">Servicii de marketing în București și în toată România</h1>
+    <p class="sv-hero__lead">MIA Shellac este o agenție de marketing integrată, cu servicii 360°, cu birou pe Strada Sfântul Constantin 24, lângă Cișmigiu. Lucrăm cu firme din București și din toată țara: strategie, social media, clipuri, reclame, site și branding, sub același acoperiș.</p>
+    <div class="sv-hero__cta"><a class="btn btn--burgundy" href="/#request">Cere o ofertă</a><a class="btn btn--light" href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp 0755 108 889</a></div>
+  </div>
+</section>
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">Servicii</p>
+    <h2 class="sv-h2">Ce facem</h2>
+    <div class="sv-cards">
+      {%- for x in servicii.services %}
+      <a class="sv-card" href="/servicii/{{ x.slug }}/"><span class="sv-card__k">{{ x.eyebrow }}</span><h3>{{ x.h1 }}</h3><p>{{ x.lead | truncate(150) }}</p><span class="link-arrow">Detalii</span></a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap">
+    <p class="eyebrow">Orașe</p>
+    <h2 class="sv-h2">Agenție de marketing pentru toată România</h2>
+    <p class="sv-intro">Biroul nostru e în București, dar strategia, campaniile și montajul se fac online, iar pentru filmări venim la voi.</p>
+    <div class="sv-cards sv-cards--sm">
+      <a class="sv-card" href="/"><span class="sv-card__k">Sediu</span><h3>București</h3><p>Ușa roșie de pe Strada Sfântul Constantin 24, lângă Cișmigiu.</p></a>
+      {%- for x in servicii.cities %}
+      <a class="sv-card" href="/{{ x.slug }}/"><span class="sv-card__k">Online și la voi</span><h3>{{ x.city }}</h3><p>{{ x.lead | truncate(120) }}</p></a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap wrap--narrow">
+    <h2 class="cta__title">Strategy First. Impact Follows.</h2>
+    <p class="cta__sub">Prima evaluare a brandului este gratuită. Spuneți-ne unde sunteți acum și unde vreți să ajungeți.</p>
+    <p><a class="btn btn--burgundy" href="/#request">Cere o ofertă</a></p>
+  </div>
+</section>

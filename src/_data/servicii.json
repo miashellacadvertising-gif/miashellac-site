@@ -1,0 +1,304 @@
+{
+  "packages": [
+    {
+      "name": "MIA Essential",
+      "price": "de la 1.500 € / lună",
+      "text": "Prezență constantă în social media: strategie lunară, clipuri și postări, comunitate."
+    },
+    {
+      "name": "MIA Signature",
+      "price": "de la 2.900 € / lună",
+      "text": "Social media, producție video și campanii plătite gestionate împreună, cu raport lunar."
+    },
+    {
+      "name": "MIA 360°",
+      "price": "de la 4.500 € / lună",
+      "text": "Tot marketingul unui brand: strategie, conținut, reclame, site, PR și evenimente."
+    },
+    {
+      "name": "MIA Atelier",
+      "price": "ofertă personalizată",
+      "text": "Proiecte punctuale: rebranding, lansări, site nou, campanii de sezon."
+    }
+  ],
+  "brands": [
+    "City Grill",
+    "Hop Garden",
+    "Jona Clinic",
+    "Redport",
+    "R&D Advisers",
+    "Apartamentelux",
+    "One United Properties",
+    "Hotel Lombardy"
+  ],
+  "services": [
+    {
+      "slug": "social-media-bucuresti",
+      "short": "Social media",
+      "title": "Agenție social media București | MIA Shellac",
+      "h1": "Agenție de social media în București",
+      "eyebrow": "Social media management",
+      "meta": "Administrare Instagram, TikTok, Facebook și LinkedIn pentru firme din București: strategie, clipuri, postări și comunitate. Agenția MIA Shellac, lângă Cișmigiu.",
+      "lead": "Conturile unei firme nu cresc din postări puse la întâmplare. La MIA Shellac pornim de la strategie, filmăm conținut adevărat la voi și ținem ritmul în fiecare săptămână, ca oamenii potriviți să vă găsească și să vă scrie.",
+      "what": [
+        "Strategie lunară de conținut, pe obiective clare (vânzări, programări, recrutare, notorietate)",
+        "Filmări la sediul vostru și clipuri scurte pentru Instagram Reels, TikTok și YouTube Shorts",
+        "Postări, story-uri, descrieri și hashtaguri scrise pentru publicul vostru",
+        "Administrarea comunității: răspunsuri la comentarii și mesaje, în tonul brandului",
+        "LinkedIn de companie și de fondator, pentru firmele B2B",
+        "Raport lunar cu ce a mers, ce nu și ce schimbăm"
+      ],
+      "why": "Biroul nostru e pe Strada Sfântul Constantin 24, lângă Cișmigiu, așa că pentru firmele din București venim la filmări fără costuri de deplasare și ne vedem față în față când e nevoie. Lucrăm cu antreprenori, clinici, restaurante, hoteluri și firme de servicii care vor să arate pe online la fel de bine ca în realitate.",
+      "faq": [
+        {
+          "q": "Cât costă administrarea social media în București?",
+          "a": "Pachetele MIA pornesc de la 1.500 € pe lună (MIA Essential), cu strategie, clipuri, postări și comunitate incluse. Pentru social media împreună cu reclame plătite, MIA Signature pornește de la 2.900 € pe lună."
+        },
+        {
+          "q": "Pe ce platforme lucrați?",
+          "a": "Instagram, TikTok, Facebook, LinkedIn și YouTube Shorts. Alegem împreună platformele unde e publicul vostru, nu toate deodată."
+        },
+        {
+          "q": "Veniți voi să filmăm?",
+          "a": "Da. Pentru firmele din București filmăm la sediul vostru, cu echipament profesional. Pentru alte orașe stabilim zile de filmare la voi."
+        },
+        {
+          "q": "Cât durează până se văd rezultate?",
+          "a": "Primele schimbări (ritm, calitatea conținutului, mesaje primite) apar în prima lună. Creșterea constantă a comunității și a cererilor se construiește în 3 până la 6 luni."
+        }
+      ],
+      "card": "Strategie, clipuri, postări și comunitate pe Instagram, TikTok, Facebook și LinkedIn."
+    },
+    {
+      "slug": "productie-video-clipuri-bucuresti",
+      "short": "Clipuri video",
+      "title": "Producție video și clipuri pentru social media, București | MIA Shellac",
+      "h1": "Producție video și clipuri pentru social media în București",
+      "eyebrow": "Video & content",
+      "meta": "Clipuri pentru Reels, TikTok și reclame, filmate și montate de MIA Shellac în București: hook-uri puternice, montaj alert, subtitrări curate și branding premium.",
+      "lead": "Un clip bun se decide în primele două secunde. Filmăm la voi, alegem cele mai puternice momente și montăm clipuri scurte care țin oamenii până la final și îi duc spre un mesaj, un apel sau o programare.",
+      "what": [
+        "Filmări la sediu, în clinică, în restaurant, la eveniment sau pe șantier",
+        "Clipuri verticale pentru Reels, TikTok și YouTube Shorts",
+        "Clipuri pentru reclame Meta și TikTok, cu mai multe variante de hook pentru testare",
+        "Montaj alert, subtitrări curate, culori naturale și branding discret",
+        "Clipuri de prezentare pentru firmă, echipă și servicii",
+        "Clipuri realizate cu AI, acolo unde ajută bugetul și ritmul"
+      ],
+      "why": "Pentru firmele din București venim la filmare de la biroul nostru de lângă Cișmigiu. Am filmat și montat conținut pentru restaurante, clinici, hoteluri și proiecte imobiliare, iar portofoliul îl puteți vedea pe site înainte să ne vedem.",
+      "faq": [
+        {
+          "q": "Cât costă un clip pentru social media?",
+          "a": "Clipurile intră în pachetele lunare MIA (de la 1.500 € pe lună, cu mai multe clipuri pe lună). Pentru proiecte punctuale, de exemplu o lansare sau un eveniment, facem ofertă separată în pachetul MIA Atelier."
+        },
+        {
+          "q": "Cine apare în clipuri?",
+          "a": "De obicei fondatorul sau echipa, pentru că oamenii au încredere în oameni. Unde nu se poate, folosim cadre cu produsul, cu locul sau creatori de conținut."
+        },
+        {
+          "q": "Faceți și clipuri cu AI?",
+          "a": "Da, pentru anumite formate folosim și clipuri realizate cu AI. Le recomandăm acolo unde chiar ajută, nu în locul filmărilor reale."
+        }
+      ],
+      "card": "Filmări la voi și clipuri scurte cu hook-uri puternice, pentru conținut și reclame."
+    },
+    {
+      "slug": "reclame-meta-google-ads-bucuresti",
+      "short": "Reclame Meta & Google",
+      "title": "Campanii Meta Ads și Google Ads, București | MIA Shellac",
+      "h1": "Campanii Meta Ads și Google Ads pentru firme din București",
+      "eyebrow": "Performance marketing",
+      "meta": "Reclame pe Facebook, Instagram, TikTok și Google pentru firme din București și din toată România. MIA Shellac urmărește costul pe client, nu doar like-urile.",
+      "lead": "Reclamele bune nu se judecă după like-uri, ci după cât vă costă un client. Construim campaniile pornind de la cifrele voastre, testăm mai multe clipuri și mesaje și mutăm bugetul acolo unde vin cererile.",
+      "what": [
+        "Campanii Meta Ads (Facebook și Instagram) pentru vânzări, programări și lead-uri",
+        "Google Ads: căutare, Performance Max și YouTube",
+        "TikTok Ads pentru branduri care se adresează publicului tânăr",
+        "Configurare pixel, conversii și evenimente, ca să știm ce aduce fiecare leu",
+        "Testarea mai multor clipuri și texte, apoi scalare pe ce merge",
+        "Raport lunar cu cost pe client, nu doar cu afișări"
+      ],
+      "why": "Țintim orașul, cartierul sau toată țara, în funcție de unde sunt clienții voștri. Pentru afacerile din București putem ținti precis zona din jurul locației, iar pentru magazinele online toată România și diaspora.",
+      "faq": [
+        {
+          "q": "Ce buget de reclame recomandați?",
+          "a": "Depinde de domeniu și de cât valorează un client pentru voi. Stabilim bugetul după un audit, ca să știm de la început cât ne permitem să plătim pe un client."
+        },
+        {
+          "q": "Taxa agenției include bugetul de reclame?",
+          "a": "Nu. Bugetul de reclame se plătește direct către Meta, Google sau TikTok, din contul vostru. Administrarea campaniilor intră în pachetele MIA Signature (de la 2.900 € pe lună) și MIA 360°."
+        },
+        {
+          "q": "Lucrați și pentru firme din afara Bucureștiului?",
+          "a": "Da. Campaniile se administrează online, așa că lucrăm cu firme din toată România și din străinătate."
+        }
+      ],
+      "card": "Campanii Meta, Google și TikTok urmărite după costul pe client."
+    },
+    {
+      "slug": "creare-site-bucuresti",
+      "short": "Creare site",
+      "title": "Creare site de prezentare, București | MIA Shellac",
+      "h1": "Creare site de prezentare în București",
+      "eyebrow": "Web design",
+      "meta": "Site-uri de prezentare rapide, elegante și optimizate SEO pentru firme din București și din toată România. Design premium, texte care vând, pregătit pentru Google.",
+      "lead": "Site-ul e locul unde un client hotărăște dacă vă sună. Facem site-uri rapide, ușor de citit pe telefon, cu texte clare și cu tot ce îi trebuie lui Google ca să vă găsească.",
+      "what": [
+        "Design în identitatea brandului vostru, pe telefon și pe desktop",
+        "Texte scrise pentru clienți și pentru căutările din Google",
+        "SEO tehnic de la început: titluri, descrieri, date structurate, sitemap",
+        "Formulare de contact, WhatsApp, hărți și programări",
+        "Blog administrabil, ca să puteți publica singuri articole",
+        "Conectare la Google Search Console și Google Business Profile"
+      ],
+      "why": "Ne întâlnim la biroul nostru de lângă Cișmigiu sau la voi, stabilim structura și textele, iar apoi vedeți site-ul pe măsură ce îl construim. Site-ul miashellac.com e făcut tot de noi, cu blog, pagini bilingve și secțiuni pe care le administrăm singuri.",
+      "faq": [
+        {
+          "q": "Cât costă un site de prezentare?",
+          "a": "Prețul depinde de numărul de pagini, de limbi și de funcții (blog, programări, formulare). După o discuție scurtă vă trimitem o ofertă fixă, fără costuri ascunse."
+        },
+        {
+          "q": "În cât timp e gata site-ul?",
+          "a": "Un site de prezentare e gata, de obicei, în 2 până la 4 săptămâni, în funcție de cât de repede avem textele și pozele."
+        },
+        {
+          "q": "Pot modifica singur site-ul după?",
+          "a": "Da. Putem include un panou de administrare din care publicați articole și schimbați texte fără cod."
+        }
+      ],
+      "card": "Site-uri rapide, elegante și optimizate SEO, cu blog administrabil."
+    },
+    {
+      "slug": "branding-bucuresti",
+      "short": "Branding",
+      "title": "Agenție de branding București | MIA Shellac",
+      "h1": "Agenție de branding în București",
+      "eyebrow": "Branding & identitate",
+      "meta": "Branding pentru firme din București: poziționare, nume, logo, culori, ton al vocii și brand book. MIA Shellac construiește branduri de la zero până la strălucire.",
+      "lead": "Shellac e o rășină naturală care se adună de pe scoarța copacilor și devine lacul care protejează și face lemnul să strălucească. Așa lucrăm și cu brandurile: pornim de la scoarță și le ducem până la strălucire.",
+      "what": [
+        "Poziționare: cui vă adresați, ce vă face diferiți și ce promiteți",
+        "Nume, slogan și poveste de brand",
+        "Logo, culori, fonturi și elemente vizuale",
+        "Ton al vocii și reguli de comunicare",
+        "Brand book pe care îl poate folosi orice colaborator",
+        "Aplicarea brandului pe site, social media, materiale tipărite și birou"
+      ],
+      "why": "Brandingul se face cel mai bine față în față. Vă invităm la ușa roșie de pe Strada Sfântul Constantin 24, lângă Cișmigiu, unde lucrăm împreună pe poveste, culori și mesaj, apoi le ducem în tot ce comunicați.",
+      "faq": [
+        {
+          "q": "Cât durează un proiect de branding?",
+          "a": "Un proiect complet (poziționare, identitate vizuală și brand book) durează, de obicei, 4 până la 8 săptămâni."
+        },
+        {
+          "q": "Faceți și rebranding?",
+          "a": "Da. Multe firme vin cu un brand care nu le mai reprezintă. Păstrăm ce e valoros și refacem restul."
+        },
+        {
+          "q": "Cât costă brandingul?",
+          "a": "Brandingul intră în pachetul MIA Atelier, cu ofertă personalizată după prima discuție, în funcție de cât de amplu e proiectul."
+        }
+      ],
+      "card": "Poziționare, nume, logo, culori, ton al vocii și brand book."
+    },
+    {
+      "slug": "seo-google-bucuresti",
+      "short": "SEO & Google",
+      "title": "Optimizare SEO și Google Business Profile, București | MIA Shellac",
+      "h1": "Optimizare SEO și Google Business Profile în București",
+      "eyebrow": "SEO local",
+      "meta": "SEO pentru firme din București: optimizare site, Google Business Profile, recenzii, listări în directoare și articole de blog care aduc clienți din Google.",
+      "lead": "Când cineva caută serviciul vostru în București, primele rezultate și harta Google iau aproape toate apelurile. Vă ajutăm să ajungeți acolo cu un site optimizat, un profil Google complet și conținut care răspunde la ce caută oamenii.",
+      "what": [
+        "Audit SEO al site-ului și al concurenților din zona voastră",
+        "Optimizare titluri, descrieri, structură și date structurate",
+        "Google Business Profile complet: categorii, servicii, poze, postări",
+        "Strategie de recenzii reale de la clienți",
+        "Listări corecte în directoarele de firme din România",
+        "Articole de blog pe căutările care aduc clienți"
+      ],
+      "why": "Pentru SEO local contează să fiți prezenți corect peste tot, cu același nume, adresă și telefon. Facem asta și pentru noi: MIA Shellac e listată cu biroul de lângă Cișmigiu pe Google, Waze și în directoarele de firme.",
+      "faq": [
+        {
+          "q": "În cât timp apar rezultatele SEO?",
+          "a": "Primele îmbunătățiri pe Google Maps pot apărea în câteva săptămâni. Pentru căutările competitive din București, rezultatele solide vin în 3 până la 6 luni."
+        },
+        {
+          "q": "Cumpărați recenzii?",
+          "a": "Nu. Recenziile false încalcă regulile Google și pot duce la suspendarea profilului. Vă ajutăm să cereți recenzii reale de la clienții mulțumiți, cu linkuri și coduri QR."
+        },
+        {
+          "q": "SEO e inclus în pachete?",
+          "a": "SEO-ul de bază intră în pachetul MIA 360°. Pentru un audit separat, auditul strategic de marketing pornește de la 950 €."
+        }
+      ],
+      "card": "Site optimizat, Google Business Profile complet, recenzii reale și listări corecte."
+    }
+  ],
+  "cities": [
+    {
+      "slug": "agentie-marketing-brasov",
+      "city": "Brașov",
+      "title": "Agenție de marketing Brașov | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Brașov",
+      "meta": "MIA Shellac lucrează cu firme din Brașov: social media, clipuri, reclame Meta și Google, site și branding. Întâlniri online sau la voi, filmări la sediul vostru.",
+      "lead": "Brașovul are clinici, hoteluri, restaurante, dezvoltatori imobiliari și firme de producție care merită să arate pe online la nivelul lor. MIA Shellac lucrează cu firme din Brașov de la distanță și vine la voi pentru filmări și întâlniri importante.",
+      "local": "Turismul de la munte, Poiana Brașov și orașul vechi aduc clienți din toată țara și din străinătate, așa că pentru multe firme din Brașov contează comunicarea în română și în engleză. Putem ține campaniile pe Brașov și împrejurimi sau pe turiștii care plănuiesc vizita din București și din afara țării.",
+      "industries": [
+        "clinici și cabinete medicale",
+        "hoteluri și pensiuni",
+        "restaurante și cafenele",
+        "proiecte imobiliare",
+        "firme de producție și servicii B2B"
+      ]
+    },
+    {
+      "slug": "agentie-marketing-cluj",
+      "city": "Cluj-Napoca",
+      "title": "Agenție de marketing Cluj-Napoca | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Cluj-Napoca",
+      "meta": "MIA Shellac lucrează cu firme din Cluj-Napoca: strategie, social media, clipuri, reclame, site și branding pentru firme tech, clinici, HoReCa și servicii.",
+      "lead": "Clujul e unul dintre cele mai competitive orașe pentru business din România, cu multe firme tech, clinici și branduri noi. Lucrăm cu firmele din Cluj online, cu întâlniri video și zile de filmare stabilite la voi.",
+      "local": "Publicul din Cluj e tânăr, digital și obișnuit cu branduri bine făcute, așa că diferența o fac poziționarea clară și conținutul autentic. Pentru firmele tech și B2B lucrăm mult pe LinkedIn, iar pentru clinici, restaurante și retail pe Instagram, TikTok și Google.",
+      "industries": [
+        "firme tech și startup-uri",
+        "clinici și estetică",
+        "restaurante și HoReCa",
+        "servicii B2B și consultanță",
+        "retail și e-commerce"
+      ]
+    },
+    {
+      "slug": "agentie-marketing-constanta",
+      "city": "Constanța",
+      "title": "Agenție de marketing Constanța | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Constanța",
+      "meta": "MIA Shellac lucrează cu firme din Constanța și de pe litoral: social media, clipuri, reclame Meta și Google, site și branding, cu campanii pe sezon și extrasezon.",
+      "lead": "Constanța și litoralul trăiesc după sezon, iar marketingul trebuie să țină pasul: campanii care umplu vara și conținut care ține clienții aproape și în restul anului. Lucrăm cu firmele din Constanța online și venim la voi pentru filmări.",
+      "local": "Pentru hoteluri, restaurante și cluburi de pe litoral planificăm campaniile cu luni înainte de sezon, pe turiștii din București și din toată țara. Pentru clinici, magazine și firme de servicii din oraș lucrăm pe clienții locali tot anul.",
+      "industries": [
+        "hoteluri și restaurante de pe litoral",
+        "clinici și cabinete",
+        "magazine și showroom-uri",
+        "firme din port și logistică",
+        "servicii locale"
+      ]
+    },
+    {
+      "slug": "agentie-marketing-craiova",
+      "city": "Craiova",
+      "title": "Agenție de marketing Craiova | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Craiova",
+      "meta": "MIA Shellac lucrează cu firme din Craiova: social media, clipuri, reclame Meta și Google, site și branding. Întâlniri online și filmări la sediul vostru.",
+      "lead": "Craiova are tot mai multe firme care cresc repede și au nevoie de o imagine pe măsură. MIA Shellac lucrează cu firme din Craiova de la distanță, cu întâlniri online și zile de filmare la voi.",
+      "local": "Pentru firmele din Craiova și din Oltenia, concurența pe online e încă mai mică decât în București sau Cluj, așa că un brand bine pus la punct, clipuri constante și un profil Google complet pot face diferența repede.",
+      "industries": [
+        "clinici și cabinete",
+        "restaurante și evenimente",
+        "dezvoltatori și construcții",
+        "retail și showroom-uri",
+        "firme de servicii"
+      ]
+    }
+  ]
+}

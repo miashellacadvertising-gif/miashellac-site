@@ -1,0 +1,19 @@
+---js
+{
+  layout: "layouts/base.njk",
+  lang: "ro",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  pagination: { data: "servicii.services", size: 1, alias: "s" },
+  permalink: (data) => `/servicii/${data.s.slug}/`,
+  eleventyComputed: {
+    title: (d) => d.s.title,
+    metaDescription: (d) => d.s.meta,
+    jsonld: (d) => d.serviciiLd.page(d.s, `/servicii/${d.s.slug}/`, "București", d.s.short)
+  }
+}
+---
+{%- set p = s %}
+{%- set kind = "service" %}
+{% include "partials/serviciu-body.njk" %}
