@@ -300,5 +300,95 @@
         "firme de servicii"
       ]
     }
+  ],
+  "brasov": [
+    {
+      "slug": "social-media-brasov",
+      "base": "social-media-bucuresti",
+      "short": "Social media Brașov",
+      "eyebrow": "Social media · Brașov",
+      "title": "Agenție social media Brașov | MIA Shellac",
+      "h1": "Agenție de social media în Brașov",
+      "meta": "Administrare Instagram, TikTok, Facebook și LinkedIn pentru firme din Brașov: strategie, filmări la voi, clipuri și comunitate. MIA Shellac, agenție de marketing.",
+      "lead": "Firmele din Brașov au de spus povești bune: clinici, hoteluri de la munte, restaurante din centrul vechi, producători locali. Le transformăm în conținut constant pe Instagram, TikTok, Facebook și LinkedIn, cu filmări făcute la voi în Brașov.",
+      "why": "Strategia, montajul și administrarea conturilor se fac online, iar pentru filmări venim la voi în Brașov, în zile stabilite din timp. Pentru hoteluri și restaurante comunicăm în română și în engleză, ca să vă găsească și turiștii din țară și din străinătate.",
+      "faq": [
+        {
+          "q": "Cât costă administrarea social media pentru o firmă din Brașov?",
+          "a": "Pachetele MIA pornesc de la 1.500 € pe lună (MIA Essential), cu strategie, clipuri, postări și comunitate. Zilele de filmare în Brașov se stabilesc lunar, în funcție de pachet."
+        },
+        {
+          "q": "Veniți în Brașov pentru filmări?",
+          "a": "Da. Venim la sediul, clinica, hotelul sau restaurantul vostru din Brașov și din împrejurimi (Poiana Brașov, Râșnov, Bran, Sânpetru)."
+        },
+        {
+          "q": "Puteți face conținut și în engleză?",
+          "a": "Da. Pentru firmele cu turiști sau clienți străini facem conținut bilingv, română și engleză."
+        }
+      ]
+    },
+    {
+      "slug": "productie-video-clipuri-brasov",
+      "base": "productie-video-clipuri-bucuresti",
+      "short": "Clipuri video Brașov",
+      "eyebrow": "Video · Brașov",
+      "title": "Producție video și clipuri pentru social media, Brașov | MIA Shellac",
+      "h1": "Producție video și clipuri pentru firme din Brașov",
+      "meta": "Clipuri pentru Reels, TikTok și reclame, filmate în Brașov și montate de MIA Shellac: hook-uri puternice, montaj alert, cadre cu munții și orașul, branding premium.",
+      "lead": "Brașovul arată superb pe cameră: munții, Tâmpa, centrul vechi, pârtiile din Poiana. Filmăm la voi și montăm clipuri scurte care pun în valoare locul și oamenii din spatele firmei, pentru conținut organic și pentru reclame.",
+      "why": "Organizăm zile de filmare în Brașov în care strângem materiale pentru o lună întreagă de conținut. Montajul îl facem apoi la biroul nostru, iar voi primiți clipurile gata de postat.",
+      "faq": [
+        {
+          "q": "Cât costă clipurile video în Brașov?",
+          "a": "Clipurile intră în pachetele lunare MIA (de la 1.500 € pe lună). Pentru o filmare punctuală, de exemplu un eveniment, o lansare sau un clip de prezentare, facem ofertă separată."
+        },
+        {
+          "q": "Filmați și evenimente în Brașov?",
+          "a": "Da, filmăm evenimente corporate, lansări și petreceri, și montăm clipuri scurte pentru social media în aceeași săptămână."
+        }
+      ]
+    },
+    {
+      "slug": "reclame-meta-google-ads-brasov",
+      "base": "reclame-meta-google-ads-bucuresti",
+      "short": "Reclame Brașov",
+      "eyebrow": "Performance · Brașov",
+      "title": "Campanii Meta Ads și Google Ads, Brașov | MIA Shellac",
+      "h1": "Campanii Meta Ads și Google Ads pentru firme din Brașov",
+      "meta": "Reclame pe Facebook, Instagram, TikTok și Google pentru firme din Brașov: țintire pe Brașov și împrejurimi sau pe turiștii care plănuiesc vizita. MIA Shellac.",
+      "lead": "O firmă din Brașov are, de obicei, două publicuri: localnicii și oamenii care vin în Brașov. Construim campanii separate pentru fiecare, ca bugetul să ajungă exact la cei care devin clienți.",
+      "why": "Pentru clinici, servicii și retail țintim Brașovul și zona metropolitană. Pentru hoteluri, pensiuni, restaurante și experiențe țintim turiștii din București și din toată țara, în săptămânile dinaintea sezonului de schi, a sărbătorilor și a vacanțelor.",
+      "faq": [
+        {
+          "q": "Ce buget de reclame e potrivit pentru Brașov?",
+          "a": "Stabilim bugetul după un audit, în funcție de cât valorează un client pentru voi. Bugetul se plătește direct către Meta, Google sau TikTok, separat de taxa agenției."
+        },
+        {
+          "q": "Puteți ținti turiștii care vin în Brașov?",
+          "a": "Da. Putem ținti oamenii din alte orașe interesați de Brașov, Poiana Brașov, schi sau city break, în perioadele în care își plănuiesc vizita."
+        }
+      ]
+    },
+    {
+      "slug": "creare-site-brasov",
+      "base": "creare-site-bucuresti",
+      "short": "Creare site Brașov",
+      "eyebrow": "Web design · Brașov",
+      "title": "Creare site de prezentare, Brașov | MIA Shellac",
+      "h1": "Creare site de prezentare pentru firme din Brașov",
+      "meta": "Site-uri de prezentare rapide, elegante și optimizate SEO pentru firme din Brașov, în română și engleză, pregătite să apară în Google pe căutările din Brașov.",
+      "lead": "Când cineva caută în Google un serviciu în Brașov, site-ul vostru are câteva secunde să-l convingă. Facem site-uri rapide, ușor de citit pe telefon și optimizate pe căutările din Brașov.",
+      "why": "Ne vedem online sau la voi în Brașov, stabilim structura și textele, iar apoi vedeți site-ul pe măsură ce îl construim. Pentru firmele cu clienți străini facem site-ul bilingv, cu pagini separate în română și engleză.",
+      "faq": [
+        {
+          "q": "Cât costă un site de prezentare în Brașov?",
+          "a": "Prețul depinde de numărul de pagini, de limbi și de funcții. După o discuție scurtă primiți o ofertă fixă, fără costuri ascunse."
+        },
+        {
+          "q": "Site-ul va apărea în Google pe Brașov?",
+          "a": "Îl construim de la început pentru căutările din Brașov: titluri, texte, date structurate și legătura cu profilul vostru Google Business."
+        }
+      ]
+    }
   ]
 }

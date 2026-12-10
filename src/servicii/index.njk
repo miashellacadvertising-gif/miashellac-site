@@ -14,6 +14,7 @@
       "@type": "ItemList",
       name: "Servicii MIA Shellac",
       itemListElement: d.servicii.services.map((s, i) => ({ "@type": "ListItem", position: i + 1, name: s.h1, url: `https://miashellac.com/servicii/${s.slug}/` }))
+        .concat(d.servicii.brasov.map((b, i) => ({ "@type": "ListItem", position: 100 + i, name: b.h1, url: `https://miashellac.com/servicii/${b.slug}/` })))
         .concat(d.servicii.cities.map((c, i) => ({ "@type": "ListItem", position: d.servicii.services.length + i + 1, name: c.h1, url: `https://miashellac.com/${c.slug}/` })))
     }).replace(/</g, "\\u003c")
   }
@@ -36,6 +37,17 @@
     <div class="sv-cards">
       {%- for x in servicii.services %}
       <a class="sv-card" href="/servicii/{{ x.slug }}/"><span class="sv-card__k">{{ x.eyebrow }}</span><h3>{{ x.h1 }}</h3><p>{{ x.lead | truncate(150) }}</p><span class="link-arrow">Detalii</span></a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">Brașov</p>
+    <h2 class="sv-h2">Servicii de marketing în Brașov</h2>
+    <div class="sv-cards">
+      {%- for x in servicii.brasov %}
+      <a class="sv-card" href="/servicii/{{ x.slug }}/"><span class="sv-card__k">{{ x.eyebrow }}</span><h3>{{ x.h1 }}</h3><p>{{ x.lead | truncate(140) }}</p><span class="link-arrow">Detalii</span></a>
       {%- endfor %}
     </div>
   </div>

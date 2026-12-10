@@ -32,7 +32,7 @@
     </ul>
     {%- else %}
     <ul class="sv-list sv-list--links">
-      {%- for x in S.services %}<li><a href="/servicii/{{ x.slug }}/"><strong>{{ x.short }}</strong><span>{{ x.card }}</span></a></li>{% endfor %}
+      {%- if p.slug == "agentie-marketing-brasov" %}{% for x in S.brasov %}<li><a href="/servicii/{{ x.slug }}/"><strong>{{ x.short }}</strong><span>{{ (S.services | byKey("slug", x.base) | first).card }}</span></a></li>{% endfor %}{% for x in S.services %}{% if x.slug in ["branding-bucuresti","seo-google-bucuresti"] %}<li><a href="/servicii/{{ x.slug }}/"><strong>{{ x.short }}</strong><span>{{ x.card }}</span></a></li>{% endif %}{% endfor %}{% else %}{% for x in S.services %}<li><a href="/servicii/{{ x.slug }}/"><strong>{{ x.short }}</strong><span>{{ x.card }}</span></a></li>{% endfor %}{% endif %}
     </ul>
     {%- endif %}
   </div>
@@ -41,8 +41,9 @@
 <section class="sv-sec sv-sec--paper">
   <div class="wrap wrap--narrow">
     {%- if kind == "service" %}
-    <p class="eyebrow">De ce MIA, în București</p>
-    <h2 class="sv-h2">La ușa roșie, lângă Cișmigiu</h2>
+    {%- if p.city == "Brașov" %}<p class="eyebrow">MIA în Brașov</p>
+    <h2 class="sv-h2">Cum lucrăm cu firmele din Brașov</h2>{% else %}<p class="eyebrow">De ce MIA, în București</p>
+    <h2 class="sv-h2">La ușa roșie, lângă Cișmigiu</h2>{% endif %}
     <p>{{ p.why }}</p>
     {%- else %}
     <p class="eyebrow">Marketing pentru {{ p.city }}</p>
@@ -96,6 +97,7 @@
   <div class="wrap">
     <p class="eyebrow">Mai multe servicii și orașe</p>
     <div class="sv-more">
+      {%- if p.city == "Brașov" or p.slug == "agentie-marketing-brasov" %}<div><h3>Servicii în Brașov</h3><ul>{% for x in S.brasov %}{% if x.slug != p.slug %}<li><a href="/servicii/{{ x.slug }}/">{{ x.h1 }}</a></li>{% endif %}{% endfor %}</ul></div>{% endif %}
       <div><h3>Servicii în București</h3><ul>{% for x in S.services %}{% if x.slug != p.slug %}<li><a href="/servicii/{{ x.slug }}/">{{ x.h1 }}</a></li>{% endif %}{% endfor %}</ul></div>
       <div><h3>Lucrăm în toată România</h3><ul><li><a href="/">Agenție de marketing București</a></li>{% for x in S.cities %}{% if x.slug != p.slug %}<li><a href="/{{ x.slug }}/">Agenție de marketing {{ x.city }}</a></li>{% endif %}{% endfor %}</ul></div>
       <div><h3>Citește pe blog</h3><ul><li><a href="/blog/agentie-de-marketing-bucuresti-cismigiu/">Agenția de marketing de lângă Cișmigiu</a></li><li><a href="/blog/buget-de-marketing-2027-q1-romania/">Bugetul de marketing pentru 2027</a></li><li><a href="/blog/povestea-mia-shellac-firul-rosu/">Povestea MIA și firul roșu</a></li></ul></div>

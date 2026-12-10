@@ -1,0 +1,20 @@
+---js
+{
+  layout: "layouts/base.njk",
+  lang: "ro",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  pagination: { data: "servicii.brasov", size: 1, alias: "b" },
+  permalink: (data) => `/servicii/${data.b.slug}/`,
+  eleventyComputed: {
+    title: (d) => d.b.title,
+    metaDescription: (d) => d.b.meta,
+    jsonld: (d) => d.serviciiLd.page(d.b, `/servicii/${d.b.slug}/`, "Brașov", d.b.short)
+  }
+}
+---
+{%- set base = servicii.services | byKey("slug", b.base) | first %}
+{%- set p = { slug: b.slug, short: b.short, eyebrow: b.eyebrow, h1: b.h1, lead: b.lead, why: b.why, faq: b.faq, what: base.what, city: "Brașov" } %}
+{%- set kind = "service" %}
+{% include "partials/serviciu-body.njk" %}
