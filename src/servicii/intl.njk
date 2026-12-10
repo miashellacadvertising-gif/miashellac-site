@@ -1,0 +1,20 @@
+---js
+{
+  layout: "layouts/base.njk",
+  lang: "en",
+  ogLocale: "en_GB",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  pagination: { data: "servicii.intl", size: 1, alias: "c" },
+  permalink: (data) => `/en/${data.c.slug}/`,
+  eleventyComputed: {
+    title: (d) => d.c.title,
+    metaDescription: (d) => d.c.meta,
+    faqs: (d) => d.serviciiLd.intlFaq(d.c),
+    jsonld: (d) => d.serviciiLd.intl(d.c, `/en/${d.c.slug}/`, d.serviciiLd.intlFaq(d.c))
+  }
+}
+---
+{%- set p = c %}
+{% include "partials/intl-body.njk" %}

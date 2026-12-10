@@ -18,6 +18,10 @@ eleventyExcludeFromCollections: true
 {%- for x in servicii.brasov %}
   <url><loc>{{ site.url }}/servicii/{{ x.slug }}/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 {%- endfor %}
+  <url><loc>{{ site.url }}/en/services/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+{%- for x in servicii.intl %}
+  <url><loc>{{ site.url }}/en/{{ x.slug }}/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+{%- endfor %}
 {%- for x in servicii.cities %}
   <url><loc>{{ site.url }}/{{ x.slug }}/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 {%- endfor %}

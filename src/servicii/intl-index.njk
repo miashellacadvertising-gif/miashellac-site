@@ -1,0 +1,63 @@
+---js
+{
+  layout: "layouts/base.njk",
+  permalink: "/en/services/",
+  lang: "en",
+  ogLocale: "en_GB",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  title: "International marketing agency for Europe and the US | MIA Shellac",
+  metaDescription: "MIA Shellac is a 360° marketing agency from Bucharest working with brands in London, Paris, Monaco, Geneva, Milan, New York, Los Angeles and Miami: strategy, video, social media, ads, websites and branding.",
+  eleventyComputed: {
+    jsonld: (d) => JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: "MIA Shellac international markets",
+      itemListElement: d.servicii.intl.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.h1, url: `https://miashellac.com/en/${c.slug}/` })) }).replace(/</g, "\\u003c")
+  }
+}
+---
+<section class="sv-hero">
+  <svg class="sv-hero__thread" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 180 C 260 170, 420 60, 640 80 S 1000 40, 1220 10"/></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">MIA Shellac</a><span>/</span><span>Services</span></nav>
+    <p class="eyebrow">Branding · Digital · Growth</p>
+    <h1 class="sv-hero__title">An international marketing agency, from a red door in Bucharest</h1>
+    <p class="sv-hero__lead">MIA Shellac began in Beverly Hills as Manicure in Action, followed a red thread to a red door next to Cișmigiu Park in Bucharest and became Marketing in Action. Today we work with brands across Romania, Europe and the United States: strategy, short-form video, social media, paid campaigns, websites and branding.</p>
+    <div class="sv-hero__cta"><a class="btn btn--burgundy" href="mailto:{{ site.email }}">Request a proposal</a><a class="btn btn--light" href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp +40 755 108 889</a></div>
+  </div>
+</section>
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">Europe</p>
+    <h2 class="sv-h2">Marketing for European brands</h2>
+    <div class="sv-cards">
+      {%- for x in servicii.intl %}{% if x.region != "United States" %}
+      <a class="sv-card" href="/en/{{ x.slug }}/"><span class="sv-card__k">{{ x.eyebrow }}</span><h3>{{ x.h1 }}</h3><p>{{ x.lead | truncate(140) }}</p><span class="link-arrow">Read more</span></a>
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap">
+    <p class="eyebrow">United States</p>
+    <h2 class="sv-h2">Marketing for American brands</h2>
+    <div class="sv-cards">
+      {%- for x in servicii.intl %}{% if x.region == "United States" %}
+      <a class="sv-card" href="/en/{{ x.slug }}/"><span class="sv-card__k">{{ x.eyebrow }}</span><h3>{{ x.h1 }}</h3><p>{{ x.lead | truncate(140) }}</p><span class="link-arrow">Read more</span></a>
+      {%- endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">Romania</p>
+    <h2 class="sv-h2">Our home market</h2>
+    <p class="sv-intro">Our office is in Bucharest and we work with brands across Romania: <a href="/servicii/">see all services in Romanian</a>, or read about <a href="/en/blog/marketing-agency-bucharest-romania/">MIA as a marketing agency in Bucharest</a>.</p>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap wrap--narrow">
+    <h2 class="cta__title">Strategy First. Impact Follows.</h2>
+    <p class="cta__sub">The first brand assessment is free. Tell us where your brand is today and where you want it to be.</p>
+    <p><a class="btn btn--burgundy" href="mailto:{{ site.email }}">contact@miashellac.com</a></p>
+  </div>
+</section>

@@ -299,6 +299,70 @@
         "retail și showroom-uri",
         "firme de servicii"
       ]
+    },
+    {
+      "slug": "agentie-marketing-timisoara",
+      "city": "Timișoara",
+      "title": "Agenție de marketing Timișoara | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Timișoara",
+      "meta": "MIA Shellac lucrează cu firme din Timișoara: social media, clipuri, reclame Meta și Google, site și branding, cu comunicare în română și engleză pentru piețele din vest.",
+      "lead": "Timișoara e unul dintre cele mai deschise orașe spre Europa, cu fabrici, firme IT, clinici și branduri locale care vând și peste graniță. MIA Shellac lucrează cu firmele din Timișoara online și vine la voi pentru zilele de filmare.",
+      "local": "Multe firme din Timișoara au clienți și parteneri în Germania, Austria, Ungaria și Serbia, așa că lucrăm des bilingv, în română și engleză. Pentru producție și B2B construim prezența pe LinkedIn și site, iar pentru HoReCa, clinici și retail pe Instagram, TikTok și Google.",
+      "industries": [
+        "producție și industrie",
+        "firme IT și outsourcing",
+        "clinici și estetică",
+        "restaurante și evenimente",
+        "retail și showroom-uri"
+      ]
+    },
+    {
+      "slug": "agentie-marketing-iasi",
+      "city": "Iași",
+      "title": "Agenție de marketing Iași | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Iași",
+      "meta": "MIA Shellac lucrează cu firme din Iași: strategie, social media, clipuri, reclame Meta și Google, site și branding pentru clinici, firme tech, HoReCa și servicii.",
+      "lead": "Iașiul crește repede, cu universități mari, firme tech, clinici și un public tânăr care decide tot mai mult de pe telefon. Lucrăm cu firmele din Iași online, cu întâlniri video și zile de filmare stabilite la voi.",
+      "local": "Cu zeci de mii de studenți și tineri profesioniști, Iașiul răspunde foarte bine la conținut video scurt și autentic. Pentru clinici și servicii medicale, care atrag pacienți din toată Moldova, construim încredere prin clipuri cu medicii și echipa, plus un profil Google bine pus la punct.",
+      "industries": [
+        "clinici și servicii medicale",
+        "firme tech",
+        "restaurante și cafenele",
+        "educație și cursuri",
+        "servicii locale"
+      ]
+    },
+    {
+      "slug": "agentie-marketing-sibiu",
+      "city": "Sibiu",
+      "title": "Agenție de marketing Sibiu | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Sibiu",
+      "meta": "MIA Shellac lucrează cu firme din Sibiu: social media, clipuri, reclame Meta și Google, site și branding, pentru turism, HoReCa, producție și servicii.",
+      "lead": "Sibiul trăiește din turism, festivaluri și industrie, iar fiecare are nevoie de altă comunicare. MIA Shellac lucrează cu firmele din Sibiu online și vine la voi pentru filmări, inclusiv la evenimente.",
+      "local": "Pentru hoteluri, restaurante și experiențe din Sibiu și Mărginimea Sibiului construim campanii pe turiștii din țară și din străinătate, în română și engleză. Pentru firmele de producție lucrăm pe LinkedIn și pe recrutare, unde un brand bine făcut ajută enorm.",
+      "industries": [
+        "hoteluri și pensiuni",
+        "restaurante și evenimente",
+        "producție și industrie",
+        "clinici",
+        "turism și experiențe"
+      ]
+    },
+    {
+      "slug": "agentie-marketing-oradea",
+      "city": "Oradea",
+      "title": "Agenție de marketing Oradea | MIA Shellac",
+      "h1": "Agenție de marketing pentru firme din Oradea",
+      "meta": "MIA Shellac lucrează cu firme din Oradea: social media, clipuri, reclame Meta și Google, site și branding, pentru turism balnear, HoReCa, clinici și producție.",
+      "lead": "Oradea s-a transformat în ultimii ani într-unul dintre cele mai frumoase orașe din țară, cu turism, investiții și firme noi. Lucrăm cu firmele din Oradea online și venim la voi pentru zilele de filmare.",
+      "local": "Arhitectura Art Nouveau, Băile Felix și apropierea de Ungaria aduc clienți din toată țara și din străinătate. Construim pentru firmele din Oradea campanii care țintesc atât localnicii, cât și turiștii, în română, engleză sau maghiară acolo unde ajută.",
+      "industries": [
+        "turism balnear și hoteluri",
+        "restaurante",
+        "clinici și estetică",
+        "producție și logistică",
+        "dezvoltatori imobiliari"
+      ]
     }
   ],
   "brasov": [
@@ -388,6 +452,152 @@
           "q": "Site-ul va apărea în Google pe Brașov?",
           "a": "Îl construim de la început pentru căutările din Brașov: titluri, texte, date structurate și legătura cu profilul vostru Google Business."
         }
+      ]
+    }
+  ],
+  "intl": [
+    {
+      "slug": "marketing-agency-london",
+      "city": "London",
+      "region": "United Kingdom",
+      "title": "Marketing agency for London brands | MIA Shellac",
+      "h1": "A marketing agency for ambitious London brands",
+      "eyebrow": "London · United Kingdom",
+      "meta": "MIA Shellac works with London brands on strategy, social media, short-form video, Meta and Google ads, websites and branding. Senior creative work, transparent pricing in euros.",
+      "lead": "London is one of the most crowded marketing markets in the world. MIA Shellac helps founders, clinics, hospitality and professional services brands in London cut through with clear strategy, premium content and campaigns measured by cost per client.",
+      "local": "We run strategy, editing and campaign management remotely from our studio in Bucharest, two and a half hours from London by plane, and fly in for shoot days and key meetings. For many London brands that means a senior, dedicated team at a fraction of a central London agency retainer.",
+      "industries": [
+        "aesthetic and dental clinics",
+        "restaurants, bars and hotels",
+        "consultancies and B2B services",
+        "fashion, beauty and jewellery",
+        "founders building a personal brand"
+      ]
+    },
+    {
+      "slug": "marketing-agency-paris",
+      "city": "Paris",
+      "region": "France",
+      "title": "Marketing agency for Paris brands | MIA Shellac",
+      "h1": "A marketing agency for brands in Paris",
+      "eyebrow": "Paris · France",
+      "meta": "MIA Shellac works with Paris brands on social media, video content, paid campaigns, websites and branding, in English with a European sensibility. Premium creative, clear pricing.",
+      "lead": "Paris sets the standard for luxury, fashion and hospitality. We help Paris boutiques, ateliers, restaurants and service brands tell their story online with the same elegance they show in person.",
+      "local": "Strategy, editing and campaigns are handled remotely by our team in Bucharest, with on-location shoot days in Paris planned in advance. Our brand language is built around craft and detail, which is why we work naturally with boutiques, jewellers, beauty and hospitality brands.",
+      "industries": [
+        "boutiques and ateliers",
+        "jewellery and accessories",
+        "beauty and wellness",
+        "restaurants and hotels",
+        "creative studios"
+      ]
+    },
+    {
+      "slug": "marketing-agency-monaco-french-riviera",
+      "city": "Monaco",
+      "region": "Monaco and the French Riviera",
+      "title": "Marketing agency Monaco and French Riviera | MIA Shellac",
+      "h1": "Marketing for luxury brands in Monaco and on the French Riviera",
+      "eyebrow": "Monaco · Cannes · Saint-Tropez",
+      "meta": "MIA Shellac creates premium content, social media and campaigns for luxury brands in Monaco, Monte-Carlo, Cannes, Saint-Tropez and Beaulieu-sur-Mer. Strategy first, impact follows.",
+      "lead": "On the Riviera, a brand is judged in a single frame. MIA Shellac produces premium video and social content for boutiques, yacht and hospitality brands, real estate and private clinics in Monaco, Monte-Carlo, Cannes, Saint-Tropez and Beaulieu-sur-Mer.",
+      "local": "We plan the season with you months ahead: content shot before the summer rush, campaigns timed for the Grand Prix, the Cannes festival and the yacht shows, and an international audience reached in English. Remote strategy and editing from Bucharest, on-location shoots on the coast.",
+      "industries": [
+        "luxury boutiques and jewellers",
+        "hotels, beach clubs and restaurants",
+        "yacht and travel services",
+        "luxury real estate",
+        "private clinics and wellness"
+      ]
+    },
+    {
+      "slug": "marketing-agency-geneva-switzerland",
+      "city": "Geneva",
+      "region": "Switzerland",
+      "title": "Marketing agency Geneva and Switzerland | MIA Shellac",
+      "h1": "A marketing agency for brands in Geneva and Switzerland",
+      "eyebrow": "Geneva · Crans-Montana · Zermatt",
+      "meta": "MIA Shellac works with Swiss brands in Geneva, Crans-Montana and Zermatt: premium content, social media, paid campaigns, websites and branding. Proposals available in Swiss francs.",
+      "lead": "Swiss clients expect precision, discretion and work that looks as refined as what they sell. We help jewellers, watch and design boutiques, clinics, hotels and alpine resorts in Geneva, Crans-Montana and Zermatt show that quality online.",
+      "local": "Strategy, editing and campaign management run remotely from Bucharest, with shoot days in Switzerland, including winter and summer seasons in the mountain resorts. Proposals for Swiss clients can be prepared in Swiss francs.",
+      "industries": [
+        "jewellery and watch boutiques",
+        "private clinics and aesthetics",
+        "alpine hotels and chalets",
+        "restaurants and hospitality",
+        "wealth and professional services"
+      ]
+    },
+    {
+      "slug": "marketing-agency-milan",
+      "city": "Milan",
+      "region": "Italy",
+      "title": "Marketing agency for Milan brands | MIA Shellac",
+      "h1": "A marketing agency for fashion, design and hospitality brands in Milan",
+      "eyebrow": "Milan · Italy",
+      "meta": "MIA Shellac works with Milan brands in fashion, design, beauty and hospitality: social media, short-form video, paid campaigns, websites and branding, in English.",
+      "lead": "Milan lives on fashion weeks, Design Week and a constant flow of international buyers and visitors. MIA Shellac helps Milan brands turn those moments into content and campaigns that keep working all year.",
+      "local": "We plan content around the city's calendar, shoot on location in Milan and edit remotely from Bucharest. Campaigns can target Milan locally or the international audience that travels there for fashion and design.",
+      "industries": [
+        "fashion and accessories",
+        "design and furniture",
+        "beauty and wellness",
+        "restaurants and hotels",
+        "showrooms and retail"
+      ]
+    },
+    {
+      "slug": "marketing-agency-new-york",
+      "city": "New York",
+      "region": "United States",
+      "title": "Marketing agency for New York brands | MIA Shellac",
+      "h1": "A marketing agency for New York brands",
+      "eyebrow": "New York · United States",
+      "meta": "MIA Shellac works with New York founders and brands on strategy, short-form video, social media, Meta and Google ads, websites and branding. European creative, transparent pricing.",
+      "lead": "New York rewards brands that move fast and look sharp. MIA Shellac gives New York founders, clinics, restaurants and service brands a dedicated European creative team for strategy, content and campaigns.",
+      "local": "Our team works from Bucharest, which overlaps with the New York morning for calls and approvals, so content and campaigns keep moving around the clock. Shoot days can be done on location or with creators we brief and direct.",
+      "industries": [
+        "founders and personal brands",
+        "aesthetic and wellness clinics",
+        "restaurants and hospitality",
+        "fashion, beauty and jewellery",
+        "B2B and professional services"
+      ]
+    },
+    {
+      "slug": "marketing-agency-los-angeles",
+      "city": "Los Angeles",
+      "region": "United States",
+      "title": "Marketing agency Los Angeles and Beverly Hills | MIA Shellac",
+      "h1": "Marketing for brands in Los Angeles and Beverly Hills",
+      "eyebrow": "Los Angeles · Beverly Hills",
+      "meta": "MIA Shellac started as Manicure in Action in Beverly Hills. Today we help LA brands with strategy, short-form video, social media, paid campaigns, websites and branding.",
+      "lead": "MIA began in Beverly Hills as Manicure in Action, before the red thread brought it to a red door in Bucharest and it became Marketing in Action. Today we bring that story full circle, helping beauty, wellness, fashion and hospitality brands in Los Angeles grow.",
+      "local": "Strategy, editing and campaigns are run remotely from Bucharest, and we brief and direct creators in LA for content that looks native to the city. For beauty and wellness brands we know the world MIA came from: salons, clinics and the founders behind them.",
+      "industries": [
+        "beauty, nails and wellness",
+        "aesthetic clinics",
+        "fashion and jewellery",
+        "restaurants and hospitality",
+        "creators and personal brands"
+      ]
+    },
+    {
+      "slug": "marketing-agency-miami",
+      "city": "Miami",
+      "region": "United States",
+      "title": "Marketing agency for Miami brands | MIA Shellac",
+      "h1": "A marketing agency for Miami brands",
+      "eyebrow": "Miami · Florida",
+      "meta": "MIA Shellac works with Miami brands in hospitality, beauty, real estate and wellness: short-form video, social media, paid campaigns, websites and branding.",
+      "lead": "Miami is built on visuals: beaches, nightlife, hospitality and real estate. MIA Shellac helps Miami brands turn that energy into consistent content and campaigns that bring in clients, not just views.",
+      "local": "We plan content around the season and the big moments in the city, work with creators on the ground and handle strategy, editing and ads remotely from our team in Bucharest.",
+      "industries": [
+        "hotels, restaurants and nightlife",
+        "beauty and wellness",
+        "luxury real estate",
+        "fashion and swimwear",
+        "clinics and aesthetics"
       ]
     }
   ]

@@ -1,0 +1,99 @@
+{%- set S = servicii %}
+<section class="sv-hero">
+  <svg class="sv-hero__thread" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 180 C 260 170, 420 60, 640 80 S 1000 40, 1220 10"/></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">MIA Shellac</a><span>/</span><a href="/en/services/">Services</a><span>/</span><span>{{ p.city }}</span></nav>
+    <p class="eyebrow">{{ p.eyebrow }}</p>
+    <h1 class="sv-hero__title">{{ p.h1 }}</h1>
+    <p class="sv-hero__lead">{{ p.lead }}</p>
+    <div class="sv-hero__cta">
+      <a class="btn btn--burgundy" href="mailto:{{ site.email }}?subject=Proposal%20request%20-%20{{ p.city | urlencode }}">Request a proposal</a>
+      <a class="btn btn--light" href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp +40 755 108 889</a>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap sv-grid">
+    <div>
+      <p class="eyebrow">What we do</p>
+      <h2 class="sv-h2">Marketing services for {{ p.city }} brands</h2>
+    </div>
+    <ul class="sv-list sv-list--links">
+      <li><div><strong>Strategy and branding</strong><span>Positioning, brand story, visual identity and a brand book your whole team can use.</span></div></li>
+      <li><div><strong>Social media</strong><span>Monthly content strategy, posts, stories and community management on Instagram, TikTok, LinkedIn and Facebook.</span></div></li>
+      <li><div><strong>Short-form video</strong><span>Reels, TikToks and YouTube Shorts with strong hooks, fast editing and clean, premium branding.</span></div></li>
+      <li><div><strong>Paid campaigns</strong><span>Meta, Google and TikTok ads, measured by cost per client, not by likes.</span></div></li>
+      <li><div><strong>Websites and SEO</strong><span>Fast, elegant websites built to be found on Google, with a blog you can manage yourself.</span></div></li>
+      <li><div><strong>Events and experiences</strong><span>Corporate events, launches and brand experiences, filmed and turned into content.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">How we work with {{ p.region }}</p>
+    <h2 class="sv-h2">From the red door in Bucharest to {{ p.city }}</h2>
+    <p>{{ p.local }}</p>
+    <p>We often work with: {{ p.industries | join(", ") }}.</p>
+    <ol class="sv-steps">
+      <li><strong>Free brand assessment.</strong> We review your website, social media, Google presence and ads, and tell you honestly what works and what doesn't.</li>
+      <li><strong>Strategy.</strong> Goals, audience and channels, with a clear 90-day plan.</li>
+      <li><strong>Content and shoot days.</strong> On location in {{ p.city }} or with creators we brief and direct.</li>
+      <li><strong>Launch and monthly report.</strong> We publish, run the campaigns and show you the numbers every month.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">Packages</p>
+    <h2 class="sv-h2">Clear pricing from the first call</h2>
+    <div class="sv-packs">
+      <div class="sv-pack"><h3>MIA Essential</h3><p class="sv-pack__price">from €1,500 / month</p><p>Consistent social media: monthly strategy, videos, posts and community.</p></div>
+      <div class="sv-pack"><h3>MIA Signature</h3><p class="sv-pack__price">from €2,900 / month</p><p>Social media, video production and paid campaigns managed together, with a monthly report.</p></div>
+      <div class="sv-pack"><h3>MIA 360°</h3><p class="sv-pack__price">from €4,500 / month</p><p>All of a brand's marketing: strategy, content, ads, website, PR and events.</p></div>
+      <div class="sv-pack"><h3>MIA Atelier</h3><p class="sv-pack__price">custom quote</p><p>One-off projects: rebranding, launches, a new website, seasonal campaigns.</p></div>
+    </div>
+    <p class="sv-note">The first brand assessment is free. Travel for on-location shoot days is quoted separately.</p>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap">
+    <p class="eyebrow">Brands our team has worked with</p>
+    <ul class="sv-brands">{% for b in S.brands %}<li>{{ b }}</li>{% endfor %}</ul>
+    <p class="sv-note"><a class="link-arrow" href="/portofoliu/">See the MIA portfolio</a></p>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="sv-h2">What {{ p.city }} clients ask us</h2>
+    <div class="sv-faq">
+      {%- for f in faqs %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap">
+    <p class="eyebrow">Where we work</p>
+    <div class="sv-more">
+      <div><h3>Europe</h3><ul>{% for x in S.intl %}{% if x.region != "United States" and x.slug != p.slug %}<li><a href="/en/{{ x.slug }}/">Marketing agency {{ x.city }}</a></li>{% endif %}{% endfor %}</ul></div>
+      <div><h3>United States</h3><ul>{% for x in S.intl %}{% if x.region == "United States" and x.slug != p.slug %}<li><a href="/en/{{ x.slug }}/">Marketing agency {{ x.city }}</a></li>{% endif %}{% endfor %}</ul></div>
+      <div><h3>Romania</h3><ul><li><a href="/en/blog/marketing-agency-bucharest-romania/">Marketing agency in Bucharest</a></li><li><a href="/en/blog/international-marketing-agency-london-geneva-zermatt-milan/">MIA as an international agency</a></li><li><a href="/en/blog/mia-shellac-story-red-thread/">The MIA story and the red thread</a></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap wrap--narrow">
+    <h2 class="cta__title">Strategy First. Impact Follows.</h2>
+    <p class="cta__sub">Tell us where your brand is today and where you want it to be. We reply within one business day.</p>
+    <p><a class="btn btn--burgundy" href="mailto:{{ site.email }}">contact@miashellac.com</a> <a class="btn btn--light" href="tel:+40755108889">+40 755 108 889</a></p>
+  </div>
+</section>
