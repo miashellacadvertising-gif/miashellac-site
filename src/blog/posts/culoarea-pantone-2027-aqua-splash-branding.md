@@ -29,6 +29,7 @@ sitemap_images:
   - /assets/blog/de-ce-conteaza-codul-pantone-in-branding.webp
   - /assets/blog/cum-alegem-culoarea-brandului-4-pasi.webp
   - /assets/blog/mia-burgundy-culoarea-brandului.webp
+  - /assets/blog/video-aqua-splash-pantone-2027-mia.webp
 seo:
   verbatim: true
   seo_title: "Culoarea Pantone 2027 – Aqua Splash în branding | MIA"
@@ -108,7 +109,7 @@ seo:
           "@type": "VideoObject",
           "name": "Pantone 2027: Aqua Splash în branding | MIA Shellac",
           "description": "Pantone a ales Aqua Splash (PANTONE 14-4812) culoarea anului 2027. De ce nu e bine să îți faci logo-ul turcoaz și cum o folosești ca detaliu: panglică, ambalaj, card.",
-          "thumbnailUrl": "https://i.ytimg.com/vi/oYgXwUVxrh8/hqdefault.jpg",
+          "thumbnailUrl": "https://miashellac.com/assets/blog/video-aqua-splash-pantone-2027-mia.webp",
           "uploadDate": "2026-12-11T13:30:00+02:00",
           "duration": "PT40S",
           "contentUrl": "https://www.youtube.com/shorts/oYgXwUVxrh8",
@@ -234,7 +235,7 @@ seo:
 <figure class="fig fig--single">
   <div class="yt yt--vertical" data-yt="oYgXwUVxrh8">
     <button type="button" class="yt__play" aria-label="Pornește video: Pantone 2027, Aqua Splash în branding">
-      <img src="https://i.ytimg.com/vi/oYgXwUVxrh8/hqdefault.jpg" alt="" loading="lazy" decoding="async" eleventy:ignore>
+      <img src="/assets/blog/video-aqua-splash-pantone-2027-mia.webp" width="720" height="1280" alt="Diana Maria Sima de la MIA Shellac despre Aqua Splash, culoarea Pantone a anului 2027" loading="lazy" decoding="async" eleventy:ignore>
       <span class="yt__btn" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="currentColor"/></svg></span>
     </button>
   </div>
