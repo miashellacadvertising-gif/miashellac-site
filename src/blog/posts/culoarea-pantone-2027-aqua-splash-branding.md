@@ -36,7 +36,7 @@ seo:
   og_title: "Culoarea Pantone 2027: Aqua Splash în branding"
   og_description: "Ce înseamnă Aqua Splash pentru brandul tău și cum o folosești fără să îți pierzi identitatea."
   published_time: "2026-12-02T09:00:00+02:00"
-  modified_time: "2026-12-02T13:00:00+02:00"
+  modified_time: "2026-12-11T13:45:00+02:00"
   og_image_width: 1080
   og_image_height: 1350
   og_image_alt: "Eșantion Pantone 14-4812 TCX Aqua Splash cu logo MIA pe fundal burgund: Nu e doar un cod. E o decizie de brand. Culoarea anului 2027"
@@ -50,7 +50,7 @@ seo:
           "description": "Ce transmite Aqua Splash (PANTONE 14-4812) și cum o folosești în identitatea vizuală a unui brand.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-02T09:00:00+02:00",
-          "dateModified": "2026-12-02T13:00:00+02:00",
+          "dateModified": "2026-12-11T13:45:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp",
             "https://miashellac.com/assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp",
@@ -103,6 +103,18 @@ seo:
             "name": "MIA | Blog & Media",
             "url": "https://miashellac.com/blog/"
           }
+        },
+        {
+          "@type": "VideoObject",
+          "name": "Pantone 2027: Aqua Splash în branding | MIA Shellac",
+          "description": "Pantone a ales Aqua Splash (PANTONE 14-4812) culoarea anului 2027. De ce nu e bine să îți faci logo-ul turcoaz și cum o folosești ca detaliu: panglică, ambalaj, card.",
+          "thumbnailUrl": "https://i.ytimg.com/vi/oYgXwUVxrh8/hqdefault.jpg",
+          "uploadDate": "2026-12-11T13:30:00+02:00",
+          "duration": "PT40S",
+          "contentUrl": "https://www.youtube.com/shorts/oYgXwUVxrh8",
+          "embedUrl": "https://www.youtube.com/embed/oYgXwUVxrh8",
+          "inLanguage": "ro-RO",
+          "publisher": { "@type": "Organization", "@id": "https://miashellac.com/#org", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" }
         },
         {
           "@type": "BreadcrumbList",
@@ -218,6 +230,16 @@ seo:
     <div><dt>Rol recomandat</dt><dd>accent, colecție, campanie</dd></div>
   </dl>
 </div>
+
+<figure class="fig fig--single">
+  <div class="yt yt--vertical" data-yt="oYgXwUVxrh8">
+    <button type="button" class="yt__play" aria-label="Pornește video: Pantone 2027, Aqua Splash în branding">
+      <img src="https://i.ytimg.com/vi/oYgXwUVxrh8/hqdefault.jpg" alt="" loading="lazy" decoding="async" eleventy:ignore>
+      <span class="yt__btn" aria-hidden="true"><svg width="22" height="24" viewBox="0 0 22 24"><path d="M0 0l22 12L0 24z" fill="currentColor"/></svg></span>
+    </button>
+  </div>
+  <figcaption>Aqua Splash în 40 de secunde: de ce nu e bine să îți faci logo-ul turcoaz și unde o folosești totuși.</figcaption>
+</figure>
 
 <nav class="toc" aria-label="Cuprins">
   <p class="toc__title">În acest articol</p>
