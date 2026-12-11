@@ -27,7 +27,7 @@ seo:
   og_title: "The Red Thread: the MIA Shellac Advent calendar"
   og_description: "16 doors, 16 stories, 16 marketing discoveries. Collect the letters and let the thread lead you to the red door."
   published_time: "2026-12-10T12:00:00+02:00"
-  modified_time: "2026-12-10T12:00:00+02:00"
+  modified_time: "2026-12-11T09:40:00+02:00"
   og_image: /assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg
   og_image_width: 1200
   og_image_height: 630
@@ -44,7 +44,7 @@ seo:
           "description": "What an Advent calendar means and how the Red Thread, the MIA Shellac Advent calendar for entrepreneurs, works: 16 marketing discoveries and gifts, 10 - 25 December.",
           "inLanguage": "en",
           "datePublished": "2026-12-10T12:00:00+02:00",
-          "dateModified": "2026-12-10T12:00:00+02:00",
+          "dateModified": "2026-12-11T09:40:00+02:00",
           "image": ["https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg", "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac.webp"],
           "mainEntityOfPage": "https://miashellac.com/en/blog/red-thread-advent/",
           "author": { "@type": "Person", "@id": "https://miashellac.com/#iulia-andreea-petrica", "name": "Iulia Andreea Petrică", "jobTitle": "CEO & Founder, MIA Shellac" },
@@ -83,6 +83,10 @@ seo:
 <h2 id="door-1">Door 1 · 10 December · It all starts with a thread</h2>
 <p><strong>Today's discovery: the curiosity effect.</strong> Our minds cannot stand unfinished stories. We keep them open and come back to them. That is why series always stop at the best moment.</p>
 <p><strong>How to use it in your business:</strong> build series, not one-off posts. Announce what comes next, leave an open question at the end of a video, and give people a reason to come back. This calendar is itself an example: a story in 16 episodes.</p>
+
+<h2 id="door-2">Door 2 · 11 December · The story is worth more than the object</h2>
+<p><strong>Today's discovery: the Significant Objects project.</strong> In 2009, authors Rob Walker and Joshua Glenn bought ordinary objects at thrift stores for a few dollars each, asked writers to invent a story for every one, and listed them on eBay with the story as the description. In total, the objects sold for almost 28 times what they had cost. The objects had not changed. Only their story had.</p>
+<p><strong>How to use it in your business:</strong> do not just describe what you sell, tell where it comes from: who made it, why, and what problem it solved for the first client.</p>
 
 <h2 id="why">Why we do it</h2>
 <p>Because behind every business there is a person who had the courage to begin. Because <strong>shellac</strong> is the resin gathered from the bark of trees that becomes a lacquer and shines. That is how we work: we take brands from the bark and carry them all the way to the shine. And because Christmas is about giving.</p>

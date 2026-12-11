@@ -31,7 +31,7 @@ seo:
   og_title: "Firul Roșu: calendarul de Advent MIA Shellac"
   og_description: "16 uși, 16 povești, 16 descoperiri de marketing. Adună literele și lasă firul să te ducă la ușa roșie."
   published_time: "2026-12-10T12:00:00+02:00"
-  modified_time: "2026-12-10T13:00:00+02:00"
+  modified_time: "2026-12-11T09:40:00+02:00"
   og_image: /assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg
   og_image_width: 1200
   og_image_height: 630
@@ -48,7 +48,7 @@ seo:
           "description": "Ce înseamnă calendarul de Advent și cum funcționează Firul Roșu, calendarul MIA Shellac pentru antreprenori: 16 descoperiri de marketing și cadouri, 10 - 25 decembrie.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-10T12:00:00+02:00",
-          "dateModified": "2026-12-10T13:00:00+02:00",
+          "dateModified": "2026-12-11T09:40:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac.webp",
             "https://miashellac.com/assets/blog/calendar-advent-firul-rosu-mia-shellac-og.jpg",
@@ -199,10 +199,15 @@ seo:
 <p><strong>Cum îl folosești în afacerea ta:</strong> construiește serii, nu postări izolate. Anunță ce urmează („mâine vă arătăm cum...”), lasă o întrebare deschisă la finalul unui clip și dă-le oamenilor un motiv să revină. Calendarul acesta e, de altfel, chiar un exemplu: o poveste în 16 episoade.</p>
 <p><strong>Cadoul zilei:</strong> regulile jocului și primul glob aprins în brad.</p>
 
-<h3 id="usa-2">Ușa 2 · 11 decembrie</h3>
+<h3 id="usa-2">Ușa 2 · 11 decembrie · Povestea valorează mai mult decât obiectul</h3>
+<p><strong>Descoperirea zilei: proiectul Significant Objects.</strong> În 2009, doi autori americani, Rob Walker și Joshua Glenn, au cumpărat de la talcioc obiecte banale, cu câțiva dolari bucata. Apoi au rugat scriitori să inventeze câte o poveste pentru fiecare obiect și le-au scos la vânzare pe eBay, cu povestea în descriere. Obiectele s-au vândut, în total, de aproape 28 de ori mai scump decât costaseră. Obiectele nu se schimbaseră. Se schimbase doar povestea lor.</p>
+<p><strong>Cum îl folosești în afacerea ta:</strong> nu descrie doar ce vinzi, spune de unde vine. Cine l-a făcut, de ce, ce problemă a rezolvat pentru primul client. Aceeași cană, același serviciu, aceeași consultanță valorează altfel atunci când are o poveste. Exact asta face și Creangă cu lada mică, din povestea de mai sus.</p>
+<p><strong>Cadoul zilei:</strong> audit gratuit de Instagram pentru 3 afaceri. Lasă în comentarii, la postarea de azi de pe Instagram MIA, povestea afacerii tale în 3 cuvinte.</p>
+
+<h3 id="usa-3">Ușa 3 · 12 decembrie</h3>
 <p>Se deschide mâine.</p>
 
-<p>Urmează, până pe 25 decembrie: ușile 3 - 16, cu trei uși de aur ascunse printre ele, prima întâlnire a comunității <a href="/comunitate/">Ușa Roșie</a> la biroul nostru (joi, 18 decembrie, gratuit) și, pe 25, marea dezvăluire.</p>
+<p>Urmează, până pe 25 decembrie: ușile 4 - 16, cu trei uși de aur ascunse printre ele, prima întâlnire a comunității <a href="/comunitate/">Ușa Roșie</a> la biroul nostru (joi, 18 decembrie, gratuit) și, pe 25, marea dezvăluire.</p>
 
 <h2 id="de-ce">De ce facem asta</h2>
 <p>Pentru că în spatele fiecărei afaceri e un om care a avut curajul să înceapă. Pentru că <strong>shellac</strong> înseamnă rășina adunată de pe scoarța copacilor, care devine lac și strălucește. Așa lucrăm și noi: luăm brandurile de la scoarță și le ducem până la strălucire.</p>
