@@ -1,6 +1,6 @@
 ---
 title: "Music in Marketing: 15 Artists Who Teach You How to Sell"
-subtitle: "The sound of strategy: from the clocks in Pink Floyd’s “Time” to rareș testing songs on TikTok, with an interactive piano, games and a quiz."
+subtitle: "Music runs through your veins. So does marketing. The sound of strategy: from the clocks in Pink Floyd’s “Time” to rareș testing songs on TikTok, with an interactive piano, games and a quiz."
 slug: music-in-marketing
 status: published
 date: 2026-12-16T15:30:00+02:00
@@ -78,6 +78,15 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .tr .pl{transition:transform .3s}.tr>button:hover .pl{transform:scale(1.12)}.wk,.bk{transition:background .1s,transform .1s}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}</style>
 
+<style>.album,.mixer{position:relative;overflow:hidden}.notes{position:absolute;inset:0;pointer-events:none;z-index:0}.album .wrap,.mixer .wrap{position:relative;z-index:1}
+.notes i{position:absolute;bottom:-40px;font-style:normal;color:#dcbb7c;opacity:0;animation:rise linear infinite}
+@keyframes rise{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.35}90%{opacity:.15}100%{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+section h2{position:relative}section h2::after{content:"";display:block;width:120px;height:14px;margin-top:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M0 7 Q7.5 0 15 7 T30 7 T45 7 T60 7 T75 7 T90 7 T105 7 T120 7' fill='none' stroke='%23c3283f' stroke-width='2'/%3E%3C/svg%3E") 0 0/60px 14px repeat-x;animation:wave 2.4s linear infinite}
+.mani h2::after{display:none}
+@keyframes wave{to{background-position:60px 0}}
+.tr.open .t::after{content:"";display:inline-block;width:18px;height:14px;margin-left:12px;vertical-align:middle;background:linear-gradient(#dcbb7c,#dcbb7c) 0 100%/3px 40% no-repeat,linear-gradient(#dcbb7c,#dcbb7c) 5px 100%/3px 90% no-repeat,linear-gradient(#dcbb7c,#dcbb7c) 10px 100%/3px 60% no-repeat,linear-gradient(#dcbb7c,#dcbb7c) 15px 100%/3px 80% no-repeat;animation:eqb .6s ease-in-out infinite alternate}
+@keyframes eqb{to{background-size:3px 90%,3px 30%,3px 100%,3px 45%}}
+@media (prefers-reduced-motion:reduce){.notes{display:none}}</style>
 </head>
 <body>
 
@@ -103,17 +112,20 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .ribbon path{stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 4s 0.3s ease-out forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .note{font-size:13px;color:#a2927f;margin-top:12px;max-width:560px}
+.veins{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.kick{font:500 14px Manrope,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#dcbb7c;margin:0 0 18px}
+.hero h1{text-shadow:0 2px 40px rgba(0,0,0,.6)}
+.hero .beat{animation:beat 1.76s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}8%{transform:scale(1.035)}16%{transform:scale(1)}24%{transform:scale(1.02)}32%{transform:scale(1)}}
 @media(max-width:820px){.hgrid{grid-template-columns:1fr}.vinyl{max-width:280px;order:-1}}
 </style>
 <header class="hero" id="hero">
-  <svg class="ribbon" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M-40 700 C 200 560, 330 760, 520 600 S 820 250, 1000 330 S 1180 120, 1260 60" fill="none" stroke="#8a1a2c" stroke-width="26" stroke-linecap="round" opacity=".55"/>
-    <path d="M-40 700 C 200 560, 330 760, 520 600 S 820 250, 1000 330 S 1180 120, 1260 60" fill="none" stroke="#dcbb7c" stroke-width="1.2" opacity=".7"/>
-  </svg>
+  <canvas class="veins" id="veins" aria-hidden="true"></canvas>
   <div class="top"><a href="/" class="logo" style="color:inherit;text-decoration:none" aria-label="MIA Shellac">MI<i>A</i><small>MARKETING IN ACTION</small></a><div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end"><a class="lang" href="/en/blog/">Blog</a><a class="lang" href="/blog/muzica-in-marketing/" hreflang="ro">Română</a></div></div>
   <div class="hgrid">
     <div>
-      <h1>The sound of strategy: what <em>marketing</em> learns from music</h1>
+      <p class="kick">The sound of strategy · 15 artists · 15 lessons</p>
+      <h1>Music runs through your veins. So does <em>marketing</em>.</h1>
       <p class="lead">Fifteen artists, fifteen lessons on how attention, desire and loyalty are built. From the clocks in Pink Floyd’s “Time” and Charli xcx’s “brat” green to the songs rareș tests on TikTok before they officially exist.</p>
       <div class="sound">
         <button class="b gold" id="play" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="playtxt">Play the soundtrack</span></button>
@@ -122,7 +134,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
       <p class="note">“The Sound of Strategy” is an original MIA score, inspired by the clocks in “Time”.</p>
       <p class="by">Written by <b>Iulia Andreea Petrică</b>, CEO and founder Mia Shellac · 16 December 2026 · 10 min read</p>
     </div>
-    <div class="vinyl" aria-hidden="true">
+    <div class="vinyl beat" aria-hidden="true">
       <svg viewBox="0 0 200 200"><defs><radialGradient id="g"><stop offset=".3" stop-color="#2a2121"/><stop offset="1" stop-color="#050404"/></radialGradient></defs>
         <circle cx="100" cy="100" r="98" fill="url(#g)"/>
         <g fill="none" stroke="#3b3030" stroke-width=".5"><circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="83"/><circle cx="100" cy="100" r="76"/><circle cx="100" cy="100" r="69"/><circle cx="100" cy="100" r="62"/><circle cx="100" cy="100" r="55"/><circle cx="100" cy="100" r="48"/></g>
@@ -136,6 +148,23 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
     </div>
   </div>
 </header>
+<style>
+.mani{background:#0a0808;color:#f3e9d8;padding:clamp(70px,11vw,140px) 0;position:relative;overflow:hidden}
+.mani .ln{font-family:"Bodoni Moda",serif;font-style:italic;font-size:clamp(26px,4.2vw,52px);line-height:1.18;margin:0 0 .55em;max-width:980px;opacity:.12;transition:opacity 1.2s ease,transform 1.2s ease;transform:translateX(-18px)}
+.mani .ln.on{opacity:1;transform:none}.mani .ln b{font-style:normal;color:#dcbb7c;font-weight:500}.mani .ln.red{color:#e0485e}
+.ecg{width:100%;height:120px;display:block;margin-top:30px}
+.ecg path{stroke-dasharray:3000;stroke-dashoffset:3000}.mani.go .ecg path{animation:ecg 5s linear infinite}
+@keyframes ecg{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.mani .ln{opacity:1;transform:none}.ecg path{stroke-dashoffset:0}}
+</style>
+<section class="mani" id="manifest" aria-label="Manifest"><div class="wrap">
+  <p class="ln">Before it was strategy, it was a <b>rhythm</b>.</p>
+  <p class="ln">Before it was a brand, it was an <b>emotion</b>.</p>
+  <p class="ln">A chorus you can’t get out of your head is the best ad ever written.</p>
+  <p class="ln red">Music runs through your veins. So does marketing.</p>
+  <p class="ln">We simply write them on the same <b>score</b>.</p>
+  <svg class="ecg" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 H260 L280 60 L295 20 L310 100 L325 40 L340 60 H520 C 560 60, 580 20, 620 20 S 680 100, 720 100 S 780 20, 820 20 S 880 100, 920 100 S 980 40, 1020 60 H1200" fill="none" stroke="#c3283f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div></section>
 <audio id="ost" src="/assets/blog/mia-the-sound-of-strategy.mp3" preload="none" loop></audio>
 
 <style>
@@ -145,7 +174,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(max-width:900px){.toc{position:static}}
 </style>
 <nav class="toc" aria-label="Contents"><div class="scroll">
-  <a href="#pian">The MIA piano</a><a href="#de-ce">Why music matters</a><a href="#albumul">The 15 lessons</a><a href="#joc-timp">Game: Catch the moment</a><a href="#metoda-tiktok">The TikTok method</a><a href="#quiz">Quiz</a><a href="#mixer">Your brand’s sound</a><a href="#sonic-branding">Sonic branding</a><a href="#usa-rosie">The red door</a><a href="#intrebari">FAQ</a>
+  <a href="#manifest">Manifesto</a><a href="#pian">The MIA piano</a><a href="#de-ce">Why music matters</a><a href="#albumul">The 15 lessons</a><a href="#joc-timp">Game: Catch the moment</a><a href="#metoda-tiktok">The TikTok method</a><a href="#quiz">Quiz</a><a href="#mixer">Your brand’s sound</a><a href="#sonic-branding">Sonic branding</a><a href="#usa-rosie">The red door</a><a href="#intrebari">FAQ</a>
 </div></nav>
 
 <style>
@@ -233,7 +262,7 @@ pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
 .lesson{border-left:3px solid #c3283f;padding:4px 0 4px 16px;color:#fff;font-weight:500}
 @media(max-width:600px){.tr .body{padding-left:4px}}
 </style>
-<section class="album" id="albumul"><div class="wrap">
+<section class="album" id="albumul"><div class="notes" aria-hidden="true"></div><div class="wrap">
   <h2>The album: 15 artists, 15 marketing lessons</h2>
   <p class="lead col">Tap each track. Every artist solved, in their own way, a problem every brand has: how to be noticed, wanted and chosen.</p>
   <div class="tracks" id="tracks"></div>
@@ -312,7 +341,7 @@ input[type=range]{width:100%;accent-color:#dcbb7c;height:32px}
 .res{border:1px solid #3a2f2c;padding:28px;background:#141010}.res h3{color:#dcbb7c}.res p{color:#ddd1c2}.res .tip{border-left:3px solid #c3283f;padding-left:14px;color:#fff}
 @media(max-width:820px){.mgrid{grid-template-columns:1fr}}
 </style>
-<section class="mixer" id="mixer"><div class="wrap">
+<section class="mixer" id="mixer"><div class="notes" aria-hidden="true"></div><div class="wrap">
   <h2>The MIA mixer: what does your brand sound like?</h2>
   <p class="lead col">Move the three faders to match how your brand feels. The mixer tells you which artist it resembles and what to do next.</p>
   <div class="mgrid">
@@ -561,6 +590,35 @@ document.getElementById('hear').addEventListener('click',()=>{duck();sfx(t=>{con
 <script>
 {
 const LANG='en';
+
+/* ---------- VEINS: music flowing like blood ---------- */
+{
+const cv=document.getElementById('veins'),cx=cv.getContext('2d'),RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,DPR=Math.min(2,devicePixelRatio||1);
+const size=()=>{const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0)};
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const V=[{y:.78,a:38,f:1.6,s:.35,w:22,c:'rgba(138,26,44,.55)'},{y:.72,a:52,f:1.1,s:-.25,w:2,c:'rgba(220,187,124,.75)'},{y:.84,a:30,f:2.3,s:.5,w:9,c:'rgba(195,40,63,.45)'},{y:.66,a:60,f:.8,s:.18,w:1.2,c:'rgba(243,233,216,.35)'},{y:.9,a:24,f:3,s:-.6,w:5,c:'rgba(122,16,34,.6)'}];
+let an=null,data=null,src=null;
+const ost=document.getElementById('ost');
+const hook=()=>{try{if(src)return;const A=window.AudioContext||window.webkitAudioContext;const ac=hook.ac||(hook.ac=new A());src=ac.createMediaElementSource(ost);an=ac.createAnalyser();an.fftSize=256;data=new Uint8Array(an.frequencyBinCount);src.connect(an);an.connect(ac.destination);if(ac.state==='suspended')ac.resume()}catch(e){}};
+document.getElementById('play').addEventListener('click',hook,true);
+let t0=performance.now();
+const draw=now=>{const t=(now-t0)/1000;cx.clearRect(0,0,W,H);
+ let lvl=0,bass=0;if(an&&!ost.paused){an.getByteFrequencyData(data);for(let i=0;i<data.length;i++)lvl+=data[i];lvl/=data.length*255;for(let i=0;i<6;i++)bass+=data[i];bass/=6*255}
+ const beat=Math.pow(Math.max(0,Math.sin(t*Math.PI*2/1.76*2)),12)*(ost.paused?.35:1);
+ V.forEach((v,k)=>{cx.beginPath();const amp=v.a*(1+lvl*2.2+beat*.35+bass*.8),base=H*v.y;
+  for(let x=-20;x<=W+20;x+=8){const p=x/W;const y=base-p*H*.5+Math.sin(p*Math.PI*2*v.f+t*v.s*3+k)*amp+Math.sin(p*13+t*1.3+k*2)*amp*.12;x<-10?cx.moveTo(x,y):cx.lineTo(x,y)}
+  cx.strokeStyle=v.c;cx.lineWidth=v.w*(1+bass*.6+beat*.15);cx.lineCap='round';cx.shadowColor=k===1?'rgba(220,187,124,.8)':'rgba(195,40,63,.6)';cx.shadowBlur=k===1?14:24*(.4+lvl);cx.stroke()});
+ cx.shadowBlur=0;
+ if(!RM)requestAnimationFrame(draw)};
+requestAnimationFrame(draw);
+/* manifesto lines light up one by one */
+const mani=document.getElementById('manifest'),lns=[...mani.querySelectorAll('.ln')];
+new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){mani.classList.add('go');lns.forEach((l,i)=>setTimeout(()=>l.classList.add('on'),300+i*900));o.disconnect()}})},{threshold:.25}).observe(mani);
+/* floating notes */
+const G='♪♫♩♬';document.querySelectorAll('.notes').forEach(n=>{let h='';for(let i=0;i<18;i++)h+=`<i style="left:${(Math.random()*100).toFixed(1)}%;font-size:${(14+Math.random()*26).toFixed(0)}px;animation-duration:${(14+Math.random()*16).toFixed(1)}s;animation-delay:-${(Math.random()*20).toFixed(1)}s">${G[i%4]}</i>`;n.innerHTML=h});
+}
+
 /* ---------- REVEAL + COUNT ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);const b=e.target.querySelector&&e.target.matches('.stats div')?e.target.querySelector('b'):null;if(b&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const fin=b.textContent,num=parseFloat(fin.replace(',','.')),suf=fin.replace(/[0-9.,]/g,''),dec=fin.includes(',')||fin.includes('.')?2:0;let t0=null;const step=ts=>{t0=t0||ts;const k=Math.min(1,(ts-t0)/1400),v=num*(1-Math.pow(1-k,3));b.textContent=(dec?v.toFixed(2).replace('.',LANG==='ro'?',':'.'):Math.round(v))+suf;if(k<1)requestAnimationFrame(step);else b.textContent=fin};requestAnimationFrame(step)}}}),{threshold:.15});
 document.querySelectorAll('section h2,.stats div,.tr,.steps li,.six div,.qbox,.res,.quote,.faq details,.dsvg,.inst').forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=(el.matches('.stats div,.steps li,.six div')?([...el.parentNode.children].indexOf(el)*90):0)+'ms';io.observe(el)});
