@@ -80,6 +80,17 @@ function copyOriginal(outDir) {
         const i = h.lastIndexOf("</body>");
         h = i > -1 ? h.slice(0, i) + add + h.slice(i) : h + add;
       }
+      // floating "now playing" card that leads to the music article
+      if (!h.includes("mia-music-note")) {
+        const card = `<a id="mia-music-note" href="/blog/muzica-in-marketing/" aria-label="Articol nou: Muzica îți curge prin vene. La fel și marketingul." style="position:fixed;left:18px;bottom:18px;z-index:9999;display:flex;align-items:center;gap:12px;max-width:330px;padding:10px 38px 10px 10px;background:#140c0d;color:#F6EBDD;border:1px solid rgba(246,235,221,.18);border-radius:16px;box-shadow:0 12px 34px rgba(0,0,0,.35);font-family:Montserrat,Arial,sans-serif;text-decoration:none;transform:translateY(140%);transition:transform .7s cubic-bezier(.2,.8,.2,1)">`
+          + `<span aria-hidden="true" style="flex:none;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,#9E1B24 0 7px,#111 8px 15px,#2a2a2a 16px 17px,#111 18px 21px,#2a2a2a 22px 23px,#111 24px);animation:miaSpin 3.2s linear infinite"></span>`
+          + `<span style="display:flex;flex-direction:column;gap:2px;line-height:1.3"><span style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#d9a3a8"><span class="mro">♪ Acum pe blog</span><span class="men">♪ Now playing on the blog</span></span><span style="font-size:13.5px;font-weight:600"><span class="mro">Muzica îți curge prin vene. La fel și marketingul.</span><span class="men">Music runs through your veins. So does marketing.</span></span><span style="font-size:11.5px;opacity:.75"><span class="mro">15 artiști · pian MIA · joc · soundtrack →</span><span class="men">15 artists · MIA piano · game · soundtrack →</span></span></span>`
+          + `<button type="button" aria-label="Închide" id="mia-music-x" style="position:absolute;top:6px;right:8px;background:none;border:0;color:#F6EBDD;opacity:.6;font-size:18px;cursor:pointer;line-height:1">×</button></a>`
+          + `<style>@keyframes miaSpin{to{transform:rotate(360deg)}}#mia-music-note.on{transform:none!important}@media (prefers-reduced-motion:reduce){#mia-music-note span{animation:none!important}}@media (max-width:600px){#mia-music-note{left:10px;right:86px;bottom:12px;max-width:none;padding-right:30px}#mia-music-note>span:first-child{width:38px!important;height:38px!important}}</style>`
+          + `<script>(function(){var c=document.getElementById('mia-music-note'),k='mia-music-note-x';try{if(localStorage.getItem(k)){c.remove();return;}}catch(e){}function sync(){var r=document.getElementById('ro'),ro=!!(r&&r.checked);[].forEach.call(c.querySelectorAll('.mro'),function(x){x.style.display=ro?'inline':'none'});[].forEach.call(c.querySelectorAll('.men'),function(x){x.style.display=ro?'none':'inline'});c.setAttribute('href',ro?'/blog/muzica-in-marketing/':'/en/blog/music-in-marketing/');}sync();document.addEventListener('change',sync,true);document.addEventListener('click',function(){setTimeout(sync,50)},true);setTimeout(function(){c.classList.add('on')},1800);document.getElementById('mia-music-x').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();c.remove();try{localStorage.setItem(k,'1')}catch(e){}});})();</script>`;
+        const j = h.lastIndexOf("</body>");
+        h = j > -1 ? h.slice(0, j) + card + h.slice(j) : h + card;
+      }
       fs.writeFileSync(dest, h);
     } else {
       fs.copyFileSync(file, dest);
