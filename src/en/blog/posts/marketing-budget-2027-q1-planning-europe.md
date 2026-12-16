@@ -351,6 +351,8 @@ seo:
   <div class="bq-ok" id="bq-ok" role="status">Thank you! We have your request and will reply within one business day with your Q1 review.</div>
 </section>
 
+<aside class="mini-cta"><p>New on the MIA blog: music runs through your veins, and so does marketing. 15 artists, 15 marketing lessons, with an interactive piano and an original soundtrack.</p><a href="/en/blog/music-in-marketing/">Read and listen →</a></aside>
+
 <p class="sources"><small>Sources: <a href="https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue" rel="noopener">Gartner, 2025 CMO Spend Survey</a>, <a href="https://iabeurope.eu/?p=63617" rel="noopener">IAB Europe, AdEx Benchmark 2025</a>, <a href="https://iabeurope.eu/?p=64072" rel="noopener">IAB Europe on the UK market</a>, <a href="https://www.romania-insider.com/business/romanias-e-commerce-sector-nears-eur-13-billion-threshold" rel="noopener">European E-Commerce Report 2026 on Romania</a>. The €60,000 budget and campaigns A and B are an illustrative MIA scenario.</small></p>
 
 <script src="/assets/budget-tools.js" defer></script>

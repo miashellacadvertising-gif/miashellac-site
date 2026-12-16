@@ -349,4 +349,6 @@ seo:
   </div>
 </div>
 
+<aside class="mini-cta"><p>Nou pe blogul MIA: muzica îți curge prin vene, la fel și marketingul. 15 artiști, 15 lecții de marketing, cu pian interactiv și coloană sonoră originală.</p><a href="/blog/muzica-in-marketing/">Citește și ascultă articolul →</a></aside>
+
 <script src="/assets/budget-tools.js" defer></script>

@@ -351,6 +351,8 @@ seo:
   <div class="bq-ok" id="bq-ok" role="status">Mulțumim! Am primit cererea ta și revenim în cel mult o zi lucrătoare cu analiza pentru Q1.</div>
 </section>
 
+<aside class="mini-cta"><p>Nou pe blogul MIA: muzica îți curge prin vene, la fel și marketingul. 15 artiști, 15 lecții de marketing, cu pian interactiv și coloană sonoră originală.</p><a href="/blog/muzica-in-marketing/">Citește și ascultă articolul →</a></aside>
+
 <p class="sources"><small>Surse: <a href="https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue" rel="noopener">Gartner, 2025 CMO Spend Survey</a>, <a href="https://www.wall-street.ro/articol/media-and-advertising/piata-media-ajunge-la-838-mil-eur-clientii-de-publicitate-prudenti-pentru-2026.html" rel="noopener">Initiative, Media Fact Book 2026</a>, <a href="https://www.wall-street.ro/articol/ecommerce/sectorul-de-comert-electronic-din-romania-estimat-la-135-miliarde-de-euro.html" rel="noopener">European E-Commerce Report 2026 (ARMO)</a>, <a href="https://startupcafe.ro/?p=87270" rel="noopener">ARMO, IMM-urile care vând online</a>, <a href="https://iabeurope.eu/?p=63617" rel="noopener">IAB Europe, AdEx Benchmark 2025</a>. Bugetul de 300.000 de lei și campaniile A și B sunt un scenariu ilustrativ MIA.</small></p>
 
 <script src="/assets/budget-tools.js" defer></script>

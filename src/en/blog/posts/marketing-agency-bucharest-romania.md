@@ -349,4 +349,6 @@ seo:
   </div>
 </div>
 
+<aside class="mini-cta"><p>New on the MIA blog: music runs through your veins, and so does marketing. 15 artists, 15 marketing lessons, with an interactive piano and an original soundtrack.</p><a href="/en/blog/music-in-marketing/">Read and listen →</a></aside>
+
 <script src="/assets/budget-tools.js" defer></script>

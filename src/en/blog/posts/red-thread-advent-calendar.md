@@ -91,3 +91,6 @@ seo:
 <h2 id="why">Why we do it</h2>
 <p>Because behind every business there is a person who had the courage to begin. Because <strong>shellac</strong> is the resin gathered from the bark of trees that becomes a lacquer and shines. That is how we work: we take brands from the bark and carry them all the way to the shine. And because Christmas is about giving.</p>
 <p>We work with brands across Romania and Europe, in London, Paris, Milan, Monaco and Geneva. Our door is red, and it is open.</p>
+
+<aside class="mini-cta"><p>New on the MIA blog: music runs through your veins, and so does marketing. 15 artists, 15 marketing lessons, with an interactive piano and an original soundtrack.</p><a href="/en/blog/music-in-marketing/">Read and listen →</a></aside>
+

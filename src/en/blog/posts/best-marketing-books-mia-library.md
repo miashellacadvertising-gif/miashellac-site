@@ -692,6 +692,8 @@ status: published
   <div class="bq-ok" id="lib-ok" role="status">Thank you! We have your request and will reply within one working day.</div>
 </section>
 
+<aside class="mini-cta"><p>New on the MIA blog: music runs through your veins, and so does marketing. 15 artists, 15 marketing lessons, with an interactive piano and an original soundtrack.</p><a href="/en/blog/music-in-marketing/">Read and listen →</a></aside>
+
 <p class="sources"><small>Books in this article: April Dunford, <em>Obviously Awesome</em> (2019); Donald Miller and Dr. J.J. Peterson, <em>Marketing Made Simple</em> (2020); Chip Heath and Dan Heath, <em>Made to Stick</em> (2007); Jonah Berger, <em>Contagious: Why Things Catch On</em> (2013); Alex Hormozi, <em>$100M Offers</em> (2021); Aaron Ross and Marylou Tyler, <em>Predictable Revenue</em> (2011). Summaries and exercises written by the MIA team.</small></p>
 
 <script src="/assets/library.js" defer></script>

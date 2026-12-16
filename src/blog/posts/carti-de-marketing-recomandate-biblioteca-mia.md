@@ -680,6 +680,8 @@ status: published
   <div class="bq-ok" id="lib-ok" role="status">Mulțumim! Am primit cererea și revenim în cel mult o zi lucrătoare.</div>
 </section>
 
+<aside class="mini-cta"><p>Nou pe blogul MIA: muzica îți curge prin vene, la fel și marketingul. 15 artiști, 15 lecții de marketing, cu pian interactiv și coloană sonoră originală.</p><a href="/blog/muzica-in-marketing/">Citește și ascultă articolul →</a></aside>
+
 <p class="sources"><small>Cărțile din articol: April Dunford, <em>Obviously Awesome</em> (2019); Donald Miller și Dr. J.J. Peterson, <em>Marketing Made Simple</em> (2020); Chip Heath și Dan Heath, <em>Made to Stick</em> (2007); Jonah Berger, <em>Contagious: Why Things Catch On</em> (2013); Alex Hormozi, <em>$100M Offers</em> (2021); Aaron Ross și Marylou Tyler, <em>Predictable Revenue</em> (2011). Rezumatele și exercițiile sunt scrise de echipa MIA.</small></p>
 
 <script src="/assets/library.js" defer></script>
