@@ -33,9 +33,9 @@ seo:
   og_image_height: 630
   og_image_alt: "Iulia Andreea Petrică, founder and CEO of MIA Shellac, featured in PrimeCrest"
   published_time: "2026-12-21T12:00:00+02:00"
-  modified_time: "2026-12-21T13:40:00+02:00"
+  modified_time: "2026-12-21T14:10:00+02:00"
   keyword: "Iulia Andreea Petrică PrimeCrest"
-  keywords: ["Iulia Andreea Petrică", "MIA Shellac", "PrimeCrest", "PrimeCrest magazine", "MIA in the press", "international marketing agency", "marketing agency Europe", "marketing agency USA", "women in business", "female founder marketing agency", "Where Strategy Meets Creativity", "Marketing in Action"]
+  keywords: ["Iulia Andreea Petrică", "MIA Shellac", "PrimeCrest", "PrimeCrest magazine", "MIA in the press", "international marketing agency", "marketing agency Europe", "marketing agency USA", "women in business", "female founder marketing agency", "Where Strategy Meets Creativity", "Marketing in Action", "Iulia Petrică", "Prime Crest", "Prime Crest Magazine", "The PrimeCrest", "PrimeCrest magazine Iulia Andreea Petrică"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -47,7 +47,7 @@ seo:
           "description": "US magazine PrimeCrest profiles Iulia Andreea Petrică, founder and CEO of MIA Shellac, an international marketing agency.",
           "inLanguage": "en",
           "datePublished": "2026-12-21T12:00:00+02:00",
-          "dateModified": "2026-12-21T13:40:00+02:00",
+          "dateModified": "2026-12-21T14:10:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-featured-primecrest-magazine.webp",
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-featured-primecrest-magazine-og.jpg",
@@ -60,6 +60,7 @@ seo:
           "publisher": { "@type": "Organization", "@id": "https://miashellac.com/#org", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/", "logo": { "@type": "ImageObject", "url": "https://miashellac.com/assets/mia-brand-1x1.jpg" } },
           "about": { "@id": "https://miashellac.com/#iulia-andreea-petrica" },
           "citation": { "@id": "https://www.theprimecrest.com/story/iulia-andreea-petrica-where-strategy-meets-creativity#article" },
+          "mentions": [{ "@id": "https://www.theprimecrest.com/#org" }, { "@type": "Person", "name": "Sarrah Harrison" }],
           "video": {
             "@type": "VideoObject",
             "name": "Iulia Andreea Petrică featured in PrimeCrest",
@@ -74,6 +75,7 @@ seo:
           "@type": "Person",
           "@id": "https://miashellac.com/#iulia-andreea-petrica",
           "name": "Iulia Andreea Petrică",
+          "alternateName": ["Iulia Andreea Petrica", "Iulia Petrică", "Iulia Petrica", "Petrică Iulia Andreea"],
           "jobTitle": "Founder & CEO, MIA Shellac",
           "image": "https://miashellac.com/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg",
           "worksFor": { "@id": "https://miashellac.com/#org" },
@@ -89,7 +91,7 @@ seo:
           "inLanguage": "en",
           "author": { "@type": "Person", "name": "Sarrah Harrison" },
           "about": { "@id": "https://miashellac.com/#iulia-andreea-petrica" },
-          "publisher": { "@type": "Organization", "name": "PrimeCrest", "url": "https://www.theprimecrest.com/", "parentOrganization": { "@type": "Organization", "name": "Fortiora Group", "url": "https://thefortiora.com/" } }
+          "publisher": { "@type": "Organization", "@id": "https://www.theprimecrest.com/#org", "name": "PrimeCrest", "alternateName": ["Prime Crest", "Prime Crest Magazine", "PrimeCrest Magazine", "The PrimeCrest", "The Prime Crest Magazine"], "url": "https://www.theprimecrest.com/", "sameAs": ["https://www.linkedin.com/company/prime-crest-magazine", "https://www.instagram.com/theprimecrestmagazine", "https://x.com/theprimecrest"], "parentOrganization": { "@type": "Organization", "name": "Fortiora Group", "url": "https://thefortiora.com/" } }
         },
         {
           "@type": "BreadcrumbList",
@@ -117,7 +119,7 @@ The red thread has crossed the ocean. On 18 December 2026, the international mag
 
 ## About PrimeCrest
 
-PrimeCrest calls itself the international magazine of leadership and business, under the line *Where Vision Meets Voice*. Published in the United States by Fortiora Group, it covers power, capital, culture and the people who shape them, with a print magazine, a Women in Business section and *PrimeCrest Briefing*, a daily newsletter for leaders. The feature on Iulia was written by journalist Sarrah Harrison.
+PrimeCrest (also known as Prime Crest Magazine) calls itself the international magazine of leadership and business, under the line *Where Vision Meets Voice*. Published in the United States by Fortiora Group, it covers power, capital, culture and the people who shape them, with a print magazine, a Women in Business section and *PrimeCrest Briefing*, a daily newsletter for leaders. The feature on Iulia was written by journalist Sarrah Harrison.
 
 <figure class="pc-feature"><a class="pc-feature__link" href="https://www.theprimecrest.com/story/iulia-andreea-petrica-where-strategy-meets-creativity" target="_blank" rel="noopener"><img src="/assets/blog/iulia-andreea-petrica-mia-shellac-studio-bucharest.webp" alt="Iulia Andreea Petrică, founder and CEO of MIA Shellac, at the MIA studio on Strada Sfântul Constantin 24, Bucharest" width="1200" height="1500" loading="lazy"><span class="pc-feature__badge">View the PrimeCrest feature</span></a><figcaption>Iulia Andreea Petrică at the MIA Shellac studio, next to Cișmigiu Park.</figcaption><div class="pc-feature__cta"><a class="btn btn--burgundy" href="https://www.theprimecrest.com/story/iulia-andreea-petrica-where-strategy-meets-creativity" target="_blank" rel="noopener">Read in PrimeCrest</a><a class="btn btn--ghost" href="https://wa.me/40755108889" target="_blank" rel="noopener">Talk to MIA</a></div></figure>
 
