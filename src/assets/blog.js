@@ -90,3 +90,16 @@
     apply(m ? m[1] : "all", false).catch(() => location.reload());
   });
 })();
+
+/* PrimeCrest portrait: rise into view once */
+(() => {
+  const els = document.querySelectorAll(".pc-feature");
+  if (!els.length) return;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) return;
+  els.forEach((el) => el.classList.add("pc-anim"));
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("pc-in"); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  els.forEach((el) => io.observe(el));
+})();
