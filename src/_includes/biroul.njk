@@ -1,0 +1,364 @@
+{%- set ro = (lang == "ro") -%}
+{%- set url = "https://miashellac.com/biroul/" if ro else "https://miashellac.com/en/office/" -%}
+{%- set A = "/assets/biroul/" -%}
+{%- set maps = "https://www.google.com/maps/search/?api=1&query=MIA+Shellac+Strada+Sf%C3%A2ntul+Constantin+24+Bucure%C8%99ti" -%}
+{%- set waze = "https://waze.com/ul?ll=44.4364235,26.0853905&navigate=yes" -%}
+{%- set apple = "https://maps.apple.com/?q=MIA+Shellac&ll=44.4364235,26.0853905" -%}
+{%- if ro -%}
+{%- set T = {
+  title: "Behind the Red Door: biroul MIA Shellac de lângă Cișmigiu, București",
+  desc: "Turul biroului MIA Shellac | Marketing in Action: ușa roșie de pe Strada Sfântul Constantin 24, lângă Parcul Cișmigiu. Patru camere, Scoarța, Rășina, Lacul și Strălucirea, drumul unui brand de la scoarță la strălucire.",
+  eye: "MIA Shellac · Marketing in Action",
+  h1a: "Behind the", h1b: "Red Door",
+  lead: "Ușa roșie de pe Strada Sfântul Constantin 24, la câțiva pași de Cișmigiu. În spatele ei sunt patru camere, iar fiecare poartă numele unei etape din drumul pe care îl face un brand cu noi.",
+  sound: "Cu sunet", mute: "Fără sunet",
+  ctaMap: "Deschide în Google Maps", ctaCall: "Programează o cafea",
+  threadEye: "Firul roșu te-a adus aici",
+  threadH: "Nimic nu e întâmplare.",
+  threadP1: "Burgundy e culoarea MIA, iar firul roșu e simbolul nostru: legătura dintre o idee și oamenii care o aleg. Când am găsit biroul de pe Sfântul Constantin 24, ușa de la stradă era roșie. Am luat-o ca pe un semn.",
+  threadP2: "Shellac e o rășină naturală care se adună de pe scoarța copacilor și devine lac: protejează și strălucește. Exact asta facem cu brandurile, le luăm de la scoarță și le ducem până la strălucire. Așa că am dat fiecărei camere numele unei etape din drumul ăsta.",
+  roomsEye: "Patru camere · o viziune · o ușă roșie",
+  roomsH: "Drumul unui brand, cameră cu cameră",
+  locEye: "Unde ne găsești",
+  locH: "Ușa roșie de lângă Cișmigiu",
+  addr1: "Strada Sfântul Constantin 24", addr2: "Sector 1, București 010219",
+  search: "Caută „MIA Shellac” pe Google Maps, Waze sau Bolt.",
+  steps: ["Pornește din Parcul Cișmigiu, de la intrarea dinspre vest.", "Mergi până pe Strada Sfântul Constantin, cam 5 minute.", "La numărul 24 cauți ușa roșie. Sună la MIA Shellac, cafeaua e pregătită."],
+  call: "Sună-ne",
+  endH: "Te așteptăm la ușa roșie.",
+  endP: "Vino la o cafea în Scoarța. Ne spui povestea ta, iar noi o ducem mai departe, cameră cu cameră.",
+  community: "Comunitatea Ușa Roșie",
+  write: "Scrie-ne",
+  home: "Înapoi pe miashellac.com",
+  alt: "English version",
+  videoLabel: "Video: Behind the Red Door, turul biroului MIA Shellac de pe Strada Sfântul Constantin 24, București",
+  mapTitle: "Google Maps: MIA Shellac, Strada Sfântul Constantin 24, București"
+} -%}
+{%- set rooms = [
+  { n: "01", name: "Scoarța", role: "Meeting Room", line: "Aici vă ascultăm. Aici începe totul.", tag: "Nimic nu e întâmplare.", img: "camera-01-scoarta-meeting-room.jpg",
+    p: "Orice brand începe de la scoarță, de la ce e adevărat despre el. Aici stăm la masă, la o cafea, și ascultăm povestea ta înainte să vorbim despre marketing. E camera primei întâlniri, cea în care ne cunoaștem." },
+  { n: "02", name: "Rășina", role: "Strategy Room", line: "Aici se naște strategia.", tag: "Strategy First.", img: "camera-02-rasina-strategy-room.jpg",
+    p: "Rășina se adună încet, picătură cu picătură. La fel adunăm și noi tot ce am auzit în Scoarța și îl transformăm într-un plan: obiective, mesaj, canale și un buget împărțit astfel încât să aducă oameni care chiar vor să cumpere." },
+  { n: "03", name: "Lacul", role: "Content Studio", line: "Aici brandurile capătă strălucire.", tag: "Impact Follows.", img: "camera-03-lacul-content-studio.jpg",
+    p: "Rășina devine lac. Aici povestea capătă formă: clipuri, imagini și texte care se văd, se simt și rămân în minte. E camera în care strategia devine conținut." },
+  { n: "04", name: "Strălucirea", role: "Academy & Events", line: "Aici brandurile ies în lume.", tag: "Comunitatea Ușa Roșie.", img: "camera-04-stralucirea-academy-events.jpg",
+    p: "Ultimul strat, cel care strălucește. Aici se adună comunitatea Ușa Roșie, aici învățăm împreună și de aici brandurile pleacă în lume, gata să fie văzute." }
+] -%}
+{%- else -%}
+{%- set T = {
+  title: "Behind the Red Door: the MIA Shellac office in Bucharest",
+  desc: "A tour of the MIA Shellac | Marketing in Action office: the red door at Strada Sfântul Constantin 24, next to Cișmigiu Park, Bucharest. Four rooms, The Bark, The Resin, The Lacquer and The Shine, a brand's journey from raw to radiant.",
+  eye: "MIA Shellac · Marketing in Action",
+  h1a: "Behind the", h1b: "Red Door",
+  lead: "The red door at Strada Sfântul Constantin 24, a short walk from Cișmigiu Park in central Bucharest. Behind it are four rooms, and each one is named after a stage of the journey a brand takes with us.",
+  sound: "Sound on", mute: "Mute",
+  ctaMap: "Open in Google Maps", ctaCall: "Book a coffee",
+  threadEye: "The red thread led you here",
+  threadH: "Nothing happens by chance.",
+  threadP1: "Burgundy is the MIA colour and the red thread is our symbol: the line between an idea and the people who choose it. When we found our office at Sfântul Constantin 24, the street door was red. We took it as a sign.",
+  threadP2: "Shellac is a natural resin gathered from the bark of trees that becomes a lacquer: it protects and it shines. That is what we do with brands, we take them from the bark all the way to the shine. So we named every room after a stage of that journey.",
+  roomsEye: "Four rooms · one vision · one red door",
+  roomsH: "A brand's journey, room by room",
+  locEye: "Find us",
+  locH: "The red door next to Cișmigiu",
+  addr1: "Strada Sfântul Constantin 24", addr2: "Sector 1, Bucharest 010219, Romania",
+  search: "Search \"MIA Shellac\" on Google Maps, Waze or Bolt.",
+  steps: ["Start from Cișmigiu Park, the west entrance.", "Walk to Strada Sfântul Constantin, about 5 minutes.", "At number 24, look for the red door. Ring MIA Shellac, the coffee is ready."],
+  call: "Call us",
+  endH: "See you at the red door.",
+  endP: "Come for a coffee in The Bark. Tell us your story and we will carry it forward, room by room.",
+  community: "The Red Door community",
+  write: "Write to us",
+  home: "Back to miashellac.com",
+  alt: "Versiunea în română",
+  videoLabel: "Video: Behind the Red Door, a tour of the MIA Shellac office at Strada Sfântul Constantin 24, Bucharest",
+  mapTitle: "Google Maps: MIA Shellac, Strada Sfântul Constantin 24, Bucharest"
+} -%}
+{%- set rooms = [
+  { n: "01", name: "Scoarța", en: "The Bark", role: "Meeting Room", line: "This is where we listen. This is where it all begins.", tag: "Nothing happens by chance.", img: "camera-01-scoarta-meeting-room.jpg",
+    p: "Every brand starts at the bark, with what is true about it. This is where we sit down over a coffee and listen to your story before we talk about marketing. It is the room of the first meeting, where we get to know each other." },
+  { n: "02", name: "Rășina", en: "The Resin", role: "Strategy Room", line: "This is where strategy is born.", tag: "Strategy First.", img: "camera-02-rasina-strategy-room.jpg",
+    p: "Resin gathers slowly, drop by drop. So do we: everything we heard in The Bark becomes a plan here, with goals, message, channels and a budget split so it brings people who actually want to buy." },
+  { n: "03", name: "Lacul", en: "The Lacquer", role: "Content Studio", line: "This is where brands start to shine.", tag: "Impact Follows.", img: "camera-03-lacul-content-studio.jpg",
+    p: "The resin turns into lacquer. This is where the story takes shape: videos, images and words that people see, feel and remember. It is the room where strategy becomes content." },
+  { n: "04", name: "Strălucirea", en: "The Shine", role: "Academy & Events", line: "This is where brands go out into the world.", tag: "The Red Door community.", img: "camera-04-stralucirea-academy-events.jpg",
+    p: "The final layer, the one that shines. This is where the Red Door community meets, where we learn together, and where brands leave ready to be seen." }
+] -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ 'ro' if ro else 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ T.title }} | MIA Shellac</title>
+<meta name="description" content="{{ T.desc }}">
+<link rel="canonical" href="{{ url }}">
+<link rel="alternate" hreflang="ro" href="https://miashellac.com/biroul/">
+<link rel="alternate" hreflang="en" href="https://miashellac.com/en/office/">
+<link rel="alternate" hreflang="x-default" href="https://miashellac.com/en/office/">
+<meta name="geo.region" content="RO-B">
+<meta name="geo.placename" content="București">
+<meta name="geo.position" content="44.4364235;26.0853905">
+<meta name="ICBM" content="44.4364235, 26.0853905">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MIA Shellac | Marketing in Action">
+<meta property="og:locale" content="{{ 'ro_RO' if ro else 'en_GB' }}">
+<meta property="og:title" content="{{ T.title }}">
+<meta property="og:description" content="{{ T.desc }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:image" content="https://miashellac.com{{ A }}behind-the-red-door-mia-shellac-og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:video" content="https://miashellac.com/assets/video/behind-the-red-door-tur-birou-mia-shellac.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mia-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","@id":"{{ url }}#page","url":"{{ url }}","name":"{{ T.title }}","description":"{{ T.desc }}","inLanguage":"{{ 'ro-RO' if ro else 'en' }}","isPartOf":{"@id":"https://miashellac.com/#site"},"about":{"@id":"https://miashellac.com/#office"},"primaryImageOfPage":"https://miashellac.com{{ A }}behind-the-red-door-mia-shellac-og.jpg","video":{"@id":"{{ url }}#video"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MIA Shellac","item":"https://miashellac.com/"},{"@type":"ListItem","position":2,"name":"{{ 'Biroul' if ro else 'Office' }}","item":"{{ url }}"}]},
+{"@type":["Place","LocalBusiness"],"@id":"https://miashellac.com/#office","name":"MIA Shellac | Marketing in Action","alternateName":["MIA Shellac","Ușa Roșie MIA","The Red Door"],"url":"https://miashellac.com/","telephone":"+40755108889","email":"contact@miashellac.com","image":["https://miashellac.com{{ A }}usa-rosie-strada-sfantul-constantin-24.jpg","https://miashellac.com{{ A }}camera-02-rasina-interior.jpg"],"parentOrganization":{"@id":"https://miashellac.com/#org"},"address":{"@type":"PostalAddress","streetAddress":"Strada Sfântul Constantin 24","addressLocality":"București","addressRegion":"Sector 1","postalCode":"010219","addressCountry":"RO"},"geo":{"@type":"GeoCoordinates","latitude":44.4364235,"longitude":26.0853905},"hasMap":"{{ maps }}","containedInPlace":{"@type":"Place","name":"Cișmigiu, București"},
+"containsPlace":[{% for r in rooms %}{"@type":"Room","name":"{{ r.name }}{% if not ro %} ({{ r.en }}){% endif %} · {{ r.role }}","description":"{{ r.line }} {{ r.p }}","image":"https://miashellac.com{{ A }}{{ r.img }}"}{% if not loop.last %},{% endif %}{% endfor %}]},
+{"@type":"VideoObject","@id":"{{ url }}#video","name":"Behind the Red Door · {{ 'Turul biroului MIA Shellac' if ro else 'MIA Shellac office tour' }}","description":"{{ T.lead }}","thumbnailUrl":["https://miashellac.com/assets/video/behind-the-red-door-poster.jpg","https://miashellac.com{{ A }}behind-the-red-door-mia-shellac-og.jpg"],"contentUrl":"https://miashellac.com/assets/video/behind-the-red-door-1080.mp4","embedUrl":"{{ url }}","uploadDate":"2026-12-21T12:00:00+02:00","duration":"PT30S","inLanguage":"ro","publisher":{"@id":"https://miashellac.com/#org"},"contentLocation":{"@id":"https://miashellac.com/#office"}}
+]}
+</script>
+<style>
+/* VOICE: cald, cinematic, premium. IDEA: un tur emoționant prin ușa roșie, camera cu cameră, de la scoarță la strălucire.
+   COLOUR and TYPE: burgundy #9E1B24, vin #5E0F18, crem #F6EBDD/#FBF5EC, negru #0E0E0E, auriu #D8B98A; Playfair Display + Montserrat. */
+:root{--bur:#9E1B24;--deep:#5E0F18;--ink:#0E0E0E;--cream:#F6EBDD;--paper:#FBF5EC;--gold:#D8B98A;--goldl:#F6E3A1;--muted:#5a514c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Montserrat,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+img{height:auto}
+:focus-visible{outline:2px solid var(--bur);outline-offset:3px}
+.eye{margin:0 0 14px;font-size:11.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--bur)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;transition:transform .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn--main{background:var(--bur);border-color:var(--bur);color:#fff}.btn--main:hover{background:var(--deep);border-color:var(--deep)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(14,14,14,.86);backdrop-filter:blur(10px);color:var(--cream)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:16px}
+.bar a{text-decoration:none;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.bar .logo{font-family:"Playfair Display",Georgia,serif;font-size:20px;letter-spacing:.06em;text-transform:none;font-weight:600}
+.bar .logo span{color:#E7B9BE}
+/* hero */
+.hero{position:relative;background:radial-gradient(110% 80% at 80% 10%,#3a1219 0%,#170a0d 55%,#0E0E0E 100%);color:var(--cream);padding:clamp(48px,8vw,104px) 0 clamp(64px,9vw,120px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,80px);align-items:center}
+.hero .eye{color:var(--gold)}
+.hero h1{font-size:clamp(52px,8.4vw,108px);letter-spacing:-.01em}
+.hero h1 em{display:block;font-style:italic;color:#E7B9BE}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);color:#E9DCCB;max-width:520px;margin:28px 0 30px}
+.hero .addr{font-family:"Playfair Display",Georgia,serif;font-size:21px;margin:0 0 26px;color:#fff}
+.hero .addr small{display:block;font-family:Montserrat,Arial,sans-serif;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:6px}
+.hero .btns{display:flex;flex-wrap:wrap;gap:10px}
+.hero .btn:not(.btn--main){color:var(--cream)}
+.thread{position:absolute;left:-5%;right:-5%;bottom:40px;width:110%;height:140px;pointer-events:none;opacity:.9}
+.thread path{stroke-dasharray:2600;stroke-dashoffset:2600;animation:draw 4s cubic-bezier(.3,.6,.2,1) .4s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.phone{position:relative;justify-self:center;width:min(360px,100%);border-radius:30px;padding:10px;background:linear-gradient(160deg,#2a1116,#0b0506);box-shadow:0 50px 100px -40px rgba(158,27,36,.75),0 0 0 1px rgba(246,227,161,.18)}
+.phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:22px;object-fit:cover;background:#000}
+.phone .snd{position:absolute;right:24px;bottom:24px;min-height:42px;padding:0 16px;border:1px solid var(--goldl);border-radius:999px;background:var(--bur);color:#fff;font:600 11px Montserrat,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.phone .pin{position:absolute;left:24px;top:24px;display:flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(14,14,14,.7);color:var(--cream);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;text-decoration:none}
+.phone .pin i{width:8px;height:8px;border-radius:50%;background:#E44;box-shadow:0 0 0 0 rgba(228,68,68,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(228,68,68,0)}100%{box-shadow:0 0 0 0 rgba(228,68,68,0)}}
+/* story */
+.story{padding:clamp(72px,10vw,128px) 0;background:var(--cream)}
+.story .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,80px);align-items:center}
+.story h2{font-size:clamp(36px,5vw,62px)}
+.story h2 em{font-style:italic;color:var(--bur)}
+.story p{font-size:17px;color:#3a3533;margin:0 0 18px}
+.story .txt p.first::first-letter{font-family:"Playfair Display",Georgia,serif;float:left;font-size:64px;line-height:.9;margin:6px 10px 0 0;color:var(--bur)}
+.story figure{margin:0;position:relative}
+.story figure img{display:block;width:100%;max-width:420px;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%;margin-left:auto;box-shadow:0 40px 80px -40px rgba(94,15,24,.6)}
+.story figcaption{position:absolute;left:0;bottom:28px;background:var(--ink);color:var(--cream);padding:12px 16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.journey{display:flex;flex-wrap:wrap;gap:6px 0;margin:28px 0 0;padding:0;list-style:none;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:19px;color:var(--bur)}
+.journey li:not(:last-child)::after{content:"";display:inline-block;width:34px;height:1px;background:var(--bur);vertical-align:middle;margin:0 12px}
+/* rooms */
+.rooms{padding:clamp(72px,10vw,128px) 0;background:var(--paper)}
+.rooms header{text-align:center;max-width:720px;margin:0 auto clamp(40px,6vw,72px)}
+.rooms h2{font-size:clamp(36px,5vw,60px)}
+.room{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-top:1px solid rgba(14,14,14,.1)}
+.room:nth-child(even) .room__img{order:2}
+.room__img{position:relative}
+.room__img img{display:block;width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;margin:0 auto;box-shadow:0 30px 70px -40px rgba(94,15,24,.55);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.room:hover .room__img img{transform:scale(1.015)}
+.room__n{font-family:"Playfair Display",Georgia,serif;font-size:clamp(90px,12vw,150px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(158,27,36,.45);margin:0 0 -10px}
+.room__role{font-size:11.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.room h3{font-size:clamp(40px,5.4vw,64px)}
+.room h3 small{display:block;font-family:Montserrat,Arial,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--bur);margin-top:8px;font-weight:600}
+.room__line{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:21px;color:var(--bur);margin:20px 0 14px}
+.room__p{font-size:16.5px;color:#3a3533;margin:0 0 18px;max-width:520px}
+.room__tag{display:inline-block;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;border-bottom:2px solid var(--bur);padding-bottom:4px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.on{opacity:1;transform:none}
+/* location */
+.loc{background:var(--ink);color:var(--cream);padding:clamp(72px,10vw,120px) 0}
+.loc .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,64px);align-items:center}
+.loc .eye{color:var(--gold)}
+.loc h2{font-size:clamp(36px,4.6vw,56px)}
+.loc h2 em{font-style:italic;color:#E7B9BE}
+.loc .addr{font-family:"Playfair Display",Georgia,serif;font-size:24px;margin:24px 0 6px}
+.loc .muted{color:#cbbfb1;margin:0 0 24px;font-size:15px}
+.loc ol{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:12px}
+.loc li{display:flex;gap:14px;font-size:15px;color:#E9DCCB}
+.loc li b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--bur);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px}
+.loc .btns{display:flex;flex-wrap:wrap;gap:10px}
+.loc .btn:not(.btn--main){color:var(--cream)}
+.map{position:relative;aspect-ratio:4/3;border:1px solid rgba(246,227,161,.25);background:#1d1416}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:grayscale(.3) sepia(.2)}
+.map .door{position:absolute;right:18px;bottom:18px;width:120px;border:3px solid var(--cream);box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+.map .door img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%}
+/* end */
+.end{background:var(--bur);color:#fff;text-align:center;padding:clamp(64px,9vw,112px) 24px}
+.end h2{font-size:clamp(38px,5.4vw,68px);font-style:italic}
+.end p{max-width:560px;margin:20px auto 30px;font-size:17px;color:#F6DCDD}
+.end .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.end .btn{color:#fff}.end .btn--main{background:var(--ink);border-color:var(--ink)}
+.foot{background:var(--ink);color:#cbbfb1;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;min-height:72px}
+.foot a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:860px){
+ .hero .wrap,.story .wrap,.loc .wrap,.room{grid-template-columns:1fr}
+ .room:nth-child(even) .room__img{order:0}
+ .story figure img{margin:0 auto}
+ .hero{text-align:left}
+ .bar .hide-s{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.thread path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="MIA Shellac">
+  <div class="wrap">
+    <a class="logo" href="/">MIA <span>Shellac</span></a>
+    <div style="display:flex;gap:22px">
+      <a class="hide-s" href="#camere">{{ "Camerele" if ro else "The rooms" }}</a>
+      <a class="hide-s" href="#locatie">{{ "Locația" if ro else "Location" }}</a>
+      <a href="{{ '/en/office/' if ro else '/biroul/' }}" hreflang="{{ 'en' if ro else 'ro' }}" lang="{{ 'en' if ro else 'ro' }}">{{ "EN" if ro else "RO" }}</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eye">{{ T.eye }}</p>
+      <h1>{{ T.h1a }} <em>{{ T.h1b }}</em></h1>
+      <p class="lead">{{ T.lead }}</p>
+      <p class="addr">📍 {{ T.addr1 }}<small>{{ "Lângă Parcul Cișmigiu · București" if ro else "Next to Cișmigiu Park · Bucharest" }}</small></p>
+      <div class="btns">
+        <a class="btn btn--main" href="{{ maps }}" target="_blank" rel="noopener">{{ T.ctaMap }}</a>
+        <a class="btn" href="https://wa.me/40755108889" target="_blank" rel="noopener">{{ T.ctaCall }}</a>
+      </div>
+    </div>
+    <div class="phone">
+      <video id="tour" src="/assets/video/behind-the-red-door-tur-birou-mia-shellac.mp4" poster="/assets/video/behind-the-red-door-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="{{ T.videoLabel }}"></video>
+      <a class="pin" href="#locatie"><i></i>Sfântul Constantin 24</a>
+      <button type="button" class="snd" id="snd" aria-pressed="false">{{ T.sound }}</button>
+    </div>
+  </div>
+  <svg class="thread" viewBox="0 0 1400 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90 C 200 20, 380 130, 620 80 S 1000 10, 1180 70 S 1360 110, 1400 60" fill="none" stroke="#9E1B24" stroke-width="2.2"/></svg>
+</header>
+
+<section class="story" aria-labelledby="story-h">
+  <div class="wrap">
+    <div class="reveal txt">
+      <p class="eye">{{ T.threadEye }}</p>
+      <h2 id="story-h"><em>{{ T.threadH }}</em></h2>
+      <div style="height:26px"></div>
+      <p class="first">{{ T.threadP1 }}</p>
+      <p>{{ T.threadP2 }}</p>
+      <ol class="journey" aria-label="{{ T.roomsH }}">
+        {%- for r in rooms %}<li>{{ r.name if ro else r.en }}</li>{% endfor %}
+      </ol>
+    </div>
+    <figure class="reveal">
+      <img src="{{ A }}usa-rosie-strada-sfantul-constantin-24.jpg" width="720" height="1280" loading="lazy" alt="{{ 'Ușa roșie a biroului MIA Shellac, Strada Sfântul Constantin 24, București' if ro else 'The red door of the MIA Shellac office, Strada Sfântul Constantin 24, Bucharest' }}">
+      <figcaption>{{ "Nr. 24 · Ușa roșie" if ro else "No. 24 · The red door" }}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="rooms" id="camere" aria-labelledby="rooms-h">
+  <div class="wrap">
+    <header class="reveal">
+      <p class="eye">{{ T.roomsEye }}</p>
+      <h2 id="rooms-h">{{ T.roomsH }}</h2>
+    </header>
+    {%- for r in rooms %}
+    <article class="room reveal" id="camera-{{ r.n }}">
+      <div class="room__img">
+        <img src="{{ A }}{{ r.img }}" width="720" height="1280" loading="lazy" alt="{{ ('Camera ' ~ r.n ~ ' ' ~ r.name ~ ', ' ~ r.role ~ ', biroul MIA Shellac București') if ro else ('Room ' ~ r.n ~ ' ' ~ r.en ~ ' (' ~ r.name ~ '), ' ~ r.role ~ ', MIA Shellac office Bucharest') }}">
+      </div>
+      <div>
+        <p class="room__n" aria-hidden="true">{{ r.n }}</p>
+        <p class="room__role">{{ "Camera" if ro else "Room" }} {{ r.n }} · {{ r.role }}</p>
+        <h3>{{ r.name if ro else r.en }}{% if not ro %}<small>{{ r.name }}</small>{% endif %}</h3>
+        <p class="room__line">{{ r.line }}</p>
+        <p class="room__p">{{ r.p }}</p>
+        <span class="room__tag">{{ r.tag }}</span>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="loc" id="locatie" aria-labelledby="loc-h">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eye">{{ T.locEye }}</p>
+      <h2 id="loc-h"><em>{{ T.locH }}</em></h2>
+      <p class="addr">{{ T.addr1 }}<br>{{ T.addr2 }}</p>
+      <p class="muted">{{ T.search }}</p>
+      <ol>{% for s in T.steps %}<li><b>{{ loop.index }}</b><span>{{ s }}</span></li>{% endfor %}</ol>
+      <div class="btns">
+        <a class="btn btn--main" href="{{ maps }}" target="_blank" rel="noopener">Google Maps</a>
+        <a class="btn" href="{{ waze }}" target="_blank" rel="noopener">Waze</a>
+        <a class="btn" href="{{ apple }}" target="_blank" rel="noopener">Apple Maps</a>
+        <a class="btn" href="tel:+40755108889">{{ T.call }}</a>
+      </div>
+    </div>
+    <div class="map reveal">
+      <iframe title="{{ T.mapTitle }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Strada%20Sf%C3%A2ntul%20Constantin%2024%2C%20Bucure%C8%99ti&amp;z=16&amp;output=embed"></iframe>
+      <div class="door"><img src="{{ A }}usa-rosie-strada-sfantul-constantin-24.jpg" width="720" height="1280" loading="lazy" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <h2>{{ T.endH }}</h2>
+  <p>{{ T.endP }}</p>
+  <div class="btns">
+    <a class="btn btn--main" href="https://wa.me/40755108889" target="_blank" rel="noopener">WhatsApp 0755 108 889</a>
+    <a class="btn" href="mailto:contact@miashellac.com">{{ T.write }}</a>
+    {% if ro %}<a class="btn" href="/comunitate/">{{ T.community }}</a>{% endif %}
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <a href="/">© MIA Shellac | Marketing in Action</a>
+    <div style="display:flex;flex-wrap:wrap;gap:22px">
+      <a href="/">{{ T.home }}</a>
+      <a href="https://www.instagram.com/miashellac" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/company/145344629/" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var v=document.getElementById('tour'),b=document.getElementById('snd');
+  if(v&&b){b.addEventListener('click',function(){v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}b.setAttribute('aria-pressed',String(!v.muted));b.textContent=v.muted?{{ T.sound | dump | safe }}:{{ T.mute | dump | safe }};});}
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('on')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
