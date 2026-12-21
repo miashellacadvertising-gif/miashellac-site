@@ -21,6 +21,7 @@ hreflang:
 sitemap_images:
   - /assets/blog/iulia-andreea-petrica-primecrest-mia-shellac.webp
   - /assets/blog/primecrest-articol-iulia-andreea-petrica.webp
+  - /assets/blog/iulia-andreea-petrica-biroul-mia-shellac.webp
   - /assets/blog/citat-iulia-andreea-petrica-primecrest.webp
 seo:
   seo_title: "Iulia Andreea Petrică (MIA Shellac) în revista PrimeCrest, SUA"
@@ -32,7 +33,7 @@ seo:
   og_image_height: 630
   og_image_alt: "Iulia Andreea Petrică, fondatoare și CEO MIA Shellac, în revista PrimeCrest"
   published_time: "2026-12-21T12:00:00+02:00"
-  modified_time: "2026-12-21T12:00:00+02:00"
+  modified_time: "2026-12-21T13:40:00+02:00"
   keyword: "Iulia Andreea Petrică PrimeCrest"
   keywords: ["Iulia Andreea Petrică", "MIA Shellac", "PrimeCrest", "PrimeCrest magazine", "revista PrimeCrest", "MIA în presă", "agenție de marketing București", "agenție de marketing integrată", "fondatoare agenție de marketing", "femei în business România", "Where Strategy Meets Creativity", "Marketing in Action", "antreprenoare română în presa internațională"]
   schema: |
@@ -46,11 +47,12 @@ seo:
           "description": "Revista internațională PrimeCrest (SUA) publică profilul Iuliei Andreea Petrică, fondatoare și CEO MIA Shellac, agenție de marketing din București.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-21T12:00:00+02:00",
-          "dateModified": "2026-12-21T12:00:00+02:00",
+          "dateModified": "2026-12-21T13:40:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-primecrest-mia-shellac.webp",
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-primecrest-mia-shellac-og.jpg",
-            "https://miashellac.com/assets/blog/primecrest-articol-iulia-andreea-petrica.webp"
+            "https://miashellac.com/assets/blog/primecrest-articol-iulia-andreea-petrica.webp",
+            "https://miashellac.com/assets/blog/iulia-andreea-petrica-biroul-mia-shellac.webp"
           ],
           "mainEntityOfPage": "https://miashellac.com/blog/iulia-andreea-petrica-primecrest-mia-shellac/",
           "articleSection": "MIA în presă",
@@ -117,6 +119,8 @@ seo:
 ## Ce este PrimeCrest
 
 PrimeCrest se prezintă drept revista internațională de leadership și business, cu sloganul *Where Vision Meets Voice*. Este editată în Statele Unite de Fortiora Group și scrie despre putere, capital, cultură și despre oamenii care le modelează, cu secțiuni dedicate revistei tipărite, articolelor și femeilor în business, plus un newsletter zilnic pentru lideri, *PrimeCrest Briefing*. Profilul Iuliei este semnat de jurnalista Sarrah Harrison.
+
+<figure style="max-width:560px;margin:2.4em auto"><img src="/assets/blog/iulia-andreea-petrica-biroul-mia-shellac.webp" alt="Iulia Andreea Petrică, fondatoare și CEO MIA Shellac, la biroul MIA de pe Strada Sfântul Constantin 24, București" width="1200" height="1500" loading="lazy"><figcaption>Iulia Andreea Petrică, la biroul MIA Shellac de lângă Cișmigiu.</figcaption></figure>
 
 ## Marketingul începe cu oamenii
 
