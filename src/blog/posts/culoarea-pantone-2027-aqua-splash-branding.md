@@ -4,6 +4,7 @@ subtitle: "Ghid complet pentru branduri: codurile Pantone, HEX, RGB și CMYK, pa
 slug: culoarea-pantone-2027-aqua-splash-branding
 status: published
 date: 2026-12-02T09:00:00+02:00
+updated: 2026-12-23T20:30:00+02:00
 category: trends-ideas
 featured: false
 author: "Iulia Andreea Petrică"
@@ -32,12 +33,12 @@ sitemap_images:
   - /assets/blog/video-aqua-splash-pantone-2027-mia.webp
 seo:
   verbatim: true
-  seo_title: "Culoarea Pantone 2027 – Aqua Splash în branding | MIA"
-  meta_description: "Aqua Splash (PANTONE 14-4812) este culoarea Pantone a anului 2027. Vezi ce transmite, cum o folosești în branding și cum decizi dacă intră în paleta ta."
+  seo_title: "Culoarea Pantone 2027: Aqua Splash, cod HEX, RGB și combinații"
+  meta_description: "Culoarea anului 2027 este Aqua Splash, PANTONE 14-4812, HEX #85CED1. Vezi codurile, cu ce culori se combină și ce text se citește peste ea."
   og_title: "Culoarea Pantone 2027: Aqua Splash în branding"
   og_description: "Ce înseamnă Aqua Splash pentru brandul tău și cum o folosești fără să îți pierzi identitatea."
   published_time: "2026-12-02T09:00:00+02:00"
-  modified_time: "2026-12-11T13:45:00+02:00"
+  modified_time: "2026-12-23T20:30:00+02:00"
   og_image_width: 1080
   og_image_height: 1350
   og_image_alt: "Eșantion Pantone 14-4812 TCX Aqua Splash cu logo MIA pe fundal burgund: Nu e doar un cod. E o decizie de brand. Culoarea anului 2027"
@@ -51,7 +52,7 @@ seo:
           "description": "Ce transmite Aqua Splash (PANTONE 14-4812) și cum o folosești în identitatea vizuală a unui brand.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-02T09:00:00+02:00",
-          "dateModified": "2026-12-11T13:45:00+02:00",
+          "dateModified": "2026-12-23T20:30:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/aqua-splash-pantone-2027-culoarea-anului.webp",
             "https://miashellac.com/assets/blog/cum-se-citeste-un-cod-pantone-14-4812.webp",
@@ -213,12 +214,6 @@ seo:
 ---
 <p class="lead">Pe 1 decembrie 2026, Pantone a anunțat <strong>culoarea anului 2027: PANTONE 14-4812 Aqua Splash</strong>, un albastru-verde inspirat de apă. Pantone o descrie drept punct de întâlnire între tehnologie, natură și starea de bine. Pentru un antreprenor, vestea aduce o întrebare practică: dacă și brandul tău, și concurența aleg aceeași nuanță, ce îl face pe client să te recunoască pe tine?</p>
 
-<p>În ghidul de mai jos găsești tot ce contează pentru un brand: cum se citește codul, cum arată Aqua Splash în HEX, RGB și CMYK, ce scrii în brand book, ce text poți pune peste ea fără să pierzi lizibilitatea, cu ce culori o combini și cum o transformi în campanii, inclusiv de Crăciun.</p>
-
-<div class="tldr">
-  <strong>Pe scurt:</strong> Aqua Splash (14-4812 TCX) este o culoare de trend, nu o obligație. Folosește-o acolo unde clientul are nevoie de un reper: ambalaj, colecție, meniu sau semnalistică. Decide-o după ce o testezi pe materialele tale reale, nu după ce o văd toți ceilalți.
-</div>
-
 <div class="facts">
   <p class="facts__title">Fișa culorii</p>
   <dl>
@@ -230,6 +225,12 @@ seo:
     <div><dt>Anunțată</dt><dd>1 decembrie 2026</dd></div>
     <div><dt>Rol recomandat</dt><dd>accent, colecție, campanie</dd></div>
   </dl>
+</div>
+
+<p>În ghidul de mai jos găsești tot ce contează pentru un brand: cum se citește codul, cum arată Aqua Splash în HEX, RGB și CMYK, ce scrii în brand book, ce text poți pune peste ea fără să pierzi lizibilitatea, cu ce culori o combini și cum o transformi în campanii, inclusiv de Crăciun.</p>
+
+<div class="tldr">
+  <strong>Pe scurt:</strong> Aqua Splash (14-4812 TCX) este o culoare de trend, nu o obligație. Folosește-o acolo unde clientul are nevoie de un reper: ambalaj, colecție, meniu sau semnalistică. Decide-o după ce o testezi pe materialele tale reale, nu după ce o văd toți ceilalți.
 </div>
 
 <figure class="fig fig--single">
