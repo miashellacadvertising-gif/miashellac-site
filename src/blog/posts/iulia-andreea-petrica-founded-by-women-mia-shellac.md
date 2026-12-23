@@ -31,9 +31,9 @@ seo:
   og_image_height: 630
   og_image_alt: "Iulia Andreea Petrică, fondatoare și CEO MIA Shellac, interviu în Founded by Women, seria Women Who Lead"
   published_time: "2026-12-23T16:00:00+02:00"
-  modified_time: "2026-12-23T16:00:00+02:00"
+  modified_time: "2026-12-23T16:42:00+02:00"
   keyword: "Iulia Andreea Petrică Founded by Women"
-  keywords: ["MIA Shellac", "Founded by Women", "Women Who Lead", "interviu Iulia Andreea Petrică", "MIA în presă", "femei în business", "femei antreprenor România", "fondatoare agenție de marketing", "agenție de marketing București", "agenție de marketing internațională", "Marketing in Action", "Iulia Petrică"]
+  keywords: ["MIA Shellac", "Founded by Women", "Women Who Lead", "interviu Iulia Andreea Petrică", "MIA în presă", "femei în business", "femei antreprenor România", "fondatoare agenție de marketing", "agenție de marketing București", "agenție de marketing internațională", "Marketing in Action", "Iulia Petrică", "branding București", "mia marketing", "agenție marketing Cluj", "agenție marketing Timișoara", "agenție marketing Iași", "agenție marketing Brașov", "marketing imobiliar", "antreprenoare din România", "interviu femeie antreprenor"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -45,7 +45,7 @@ seo:
           "description": "Founded by Women publică interviul cu Iulia Andreea Petrică, fondatoarea MIA Shellac, agenție de marketing din București: povestea, firul roșu, ce urmează.",
           "inLanguage": "ro-RO",
           "datePublished": "2026-12-23T16:00:00+02:00",
-          "dateModified": "2026-12-23T16:00:00+02:00",
+          "dateModified": "2026-12-23T16:42:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-founded-by-women-mia-shellac.webp",
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-founded-by-women-mia-shellac-og.jpg",
@@ -85,7 +85,8 @@ seo:
             {
               "@id": "https://www.foundedbywomen.org/#org"
             }
-          ]
+          ],
+          "keywords": "MIA Shellac, Founded by Women, Women Who Lead, interviu Iulia Andreea Petrică, MIA în presă, femei în business, femei antreprenor România, fondatoare agenție de marketing, agenție de marketing București, agenție de marketing internațională, Marketing in Action, Iulia Petrică, branding București, mia marketing, agenție marketing Cluj, agenție marketing Timișoara, agenție marketing Iași, agenție marketing Brașov, marketing imobiliar, antreprenoare din România, interviu femeie antreprenor"
         },
         {
           "@type": "Person",
@@ -195,6 +196,22 @@ seo:
                 "@type": "Answer",
                 "text": "Interviul este semnat de echipa editorială Founded by Women și a apărut pe 23 decembrie 2026, în seria Women Who Lead, pe foundedbywomen.org."
               }
+            },
+            {
+              "@type": "Question",
+              "name": "Ce servicii oferă agenția de marketing MIA Shellac?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "MIA Shellac oferă strategie și branding, social media, producție video, campanii Meta Ads și Google Ads, creare de site-uri, SEO și evenimente, pentru firme din București, din toată România și din străinătate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Unde pot citi interviuri cu femei antreprenor din România?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Interviul cu Iulia Andreea Petrică, antreprenoare din București, este publicat în engleză pe foundedbywomen.org, în seria Women Who Lead. Povestea în română este în acest articol, pe blogul MIA Shellac."
+              }
             }
           ]
         }
@@ -264,6 +281,12 @@ Firul nu se oprește la Cișmigiu. Iulia vrea să ducă MIA în Europa și mai d
 
 Avem deja pagini pentru [Londra](/en/marketing-agency-london/), [Paris](/en/marketing-agency-paris/), [Geneva](/en/marketing-agency-geneva-switzerland/) și [New York](/en/marketing-agency-new-york/).
 
+## Ce face MIA Shellac, agenția de marketing din spatele poveștii
+
+MIA Shellac | Marketing in Action este o agenție de marketing din București care aduce strategia și creația sub același acoperiș. Facem [branding în București](/servicii/branding-bucuresti/), [social media](/servicii/social-media-bucuresti/), [producție video](/servicii/productie-video-clipuri-bucuresti/), [campanii Meta Ads și Google Ads](/servicii/reclame-meta-google-ads-bucuresti/), [site-uri de prezentare](/servicii/creare-site-bucuresti/) și [optimizare SEO](/servicii/seo-google-bucuresti/).
+
+Lucrăm și cu firme din toată țara: [agenție de marketing Cluj](/agentie-marketing-cluj/), [Timișoara](/agentie-marketing-timisoara/), [Iași](/agentie-marketing-iasi/), [Brașov](/agentie-marketing-brasov/), [Constanța](/agentie-marketing-constanta/) și [Craiova](/agentie-marketing-craiova/). Pentru dezvoltatori și agenții avem și un ghid de [marketing imobiliar](/blog/marketing-imobiliar-romania-europa/).
+
 ## Când o femeie deschide o ușă
 
 Iulia crede că femeile din business pot face lucruri extraordinare atunci când își deschid uși una alteia. Founded by Women ne-a deschis una. Noi o ținem larg deschisă pe a noastră, prin [comunitatea Ușa Roșie](/comunitate/).
@@ -285,6 +308,10 @@ Mulțumim, Founded by Women, pentru întrebări, pentru grijă și pentru ușa d
 <p>Founded by Women este o publicație online independentă și o comunitate pentru fondatoare, femei CEO și proprietare de afaceri. Face parte din Databird Journal, a pornit de la o carte cu 100 de interviuri și publică online din noiembrie 2022.</p>
 <h3>Cine a scris articolul despre MIA Shellac?</h3>
 <p>Interviul este semnat de echipa editorială Founded by Women și a apărut pe 23 decembrie 2026, în seria Women Who Lead, pe foundedbywomen.org.</p>
+<h3>Ce servicii oferă agenția de marketing MIA Shellac?</h3>
+<p>MIA Shellac oferă strategie și branding, social media, producție video, campanii Meta Ads și Google Ads, creare de site-uri, SEO și evenimente, pentru firme din București, din toată România și din străinătate.</p>
+<h3>Unde pot citi interviuri cu femei antreprenor din România?</h3>
+<p>Interviul cu Iulia Andreea Petrică, antreprenoare din București, este publicat în engleză pe foundedbywomen.org, în seria Women Who Lead. Povestea în română este în acest articol, pe blogul MIA Shellac.</p>
 </div>
 
 **Ai un brand care merită văzut?** Scrie-ne la contact@miashellac.com, sună-ne la 0755 108 889 sau vino la ușa roșie. Strategy First. Impact Follows.

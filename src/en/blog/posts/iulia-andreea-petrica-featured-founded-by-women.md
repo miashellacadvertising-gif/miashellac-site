@@ -31,9 +31,9 @@ seo:
   og_image_height: 630
   og_image_alt: "Iulia Andreea Petrică, founder and CEO of MIA Shellac, interviewed by Founded by Women for the Women Who Lead series"
   published_time: "2026-12-23T16:00:00+02:00"
-  modified_time: "2026-12-23T16:00:00+02:00"
+  modified_time: "2026-12-23T16:42:00+02:00"
   keyword: "Iulia Andreea Petrică Founded by Women"
-  keywords: ["MIA Shellac", "Founded by Women", "Women Who Lead", "Iulia Andreea Petrică interview", "MIA in the press", "women in business", "female founder marketing agency", "international marketing agency", "marketing agency Europe", "brand storytelling", "Marketing in Action", "Iulia Petrică"]
+  keywords: ["MIA Shellac", "Founded by Women", "Women Who Lead", "Iulia Andreea Petrică interview", "MIA in the press", "women in business", "female founder marketing agency", "international marketing agency", "marketing agency Europe", "brand storytelling", "Marketing in Action", "Iulia Petrică", "mia marketing", "brand strategy", "brand strategy real estate Europe", "marketing agency Bucharest", "marketing agency Romania", "women entrepreneurs Romania", "female founder interview"]
   schema: |
     {
       "@context": "https://schema.org",
@@ -45,7 +45,7 @@ seo:
           "description": "Founded by Women interviews Iulia Andreea Petrică, founder of MIA Shellac, a marketing agency for brands across Europe and America: her story and next steps.",
           "inLanguage": "en",
           "datePublished": "2026-12-23T16:00:00+02:00",
-          "dateModified": "2026-12-23T16:00:00+02:00",
+          "dateModified": "2026-12-23T16:42:00+02:00",
           "image": [
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-featured-founded-by-women.webp",
             "https://miashellac.com/assets/blog/iulia-andreea-petrica-featured-founded-by-women-og.jpg",
@@ -85,7 +85,8 @@ seo:
             {
               "@id": "https://www.foundedbywomen.org/#org"
             }
-          ]
+          ],
+          "keywords": "MIA Shellac, Founded by Women, Women Who Lead, Iulia Andreea Petrică interview, MIA in the press, women in business, female founder marketing agency, international marketing agency, marketing agency Europe, brand storytelling, Marketing in Action, Iulia Petrică, mia marketing, brand strategy, brand strategy real estate Europe, marketing agency Bucharest, marketing agency Romania, women entrepreneurs Romania, female founder interview"
         },
         {
           "@type": "Person",
@@ -195,6 +196,22 @@ seo:
                 "@type": "Answer",
                 "text": "The interview is signed by the Founded by Women editorial team. It was published on 23 December 2026 in the Women Who Lead series on foundedbywomen.org."
               }
+            },
+            {
+              "@type": "Question",
+              "name": "What services does the marketing agency MIA Shellac offer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "MIA Shellac offers strategy and branding, social media, video production, Meta Ads and Google Ads campaigns, websites, SEO and events, for brands in Romania, across Europe and in the United States."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where can I read interviews with women entrepreneurs from Romania?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The interview with Iulia Andreea Petrică, a woman entrepreneur from Bucharest, is on foundedbywomen.org, in the Women Who Lead series."
+              }
             }
           ]
         }
@@ -264,6 +281,12 @@ The thread does not stop at Cișmigiu. Iulia wants to take MIA across Europe and
 
 If that market is yours, start here: [London](/en/marketing-agency-london/), [Paris](/en/marketing-agency-paris/), [Geneva](/en/marketing-agency-geneva-switzerland/), [New York](/en/marketing-agency-new-york/), [Los Angeles](/en/marketing-agency-los-angeles/) or [Miami](/en/marketing-agency-miami/).
 
+## What MIA Shellac does, the marketing agency behind the story
+
+MIA Shellac | Marketing in Action is a marketing agency from Bucharest that keeps strategy and creative work under one roof: brand strategy and visual identity, social media, video production, Meta Ads and Google Ads campaigns, websites, SEO and events. See all our [international marketing services](/en/services/).
+
+We also write about [brand strategy and real estate marketing in Europe](/en/blog/real-estate-marketing-2027-europe/) and about working with a [marketing agency in Bucharest, Romania](/en/blog/marketing-agency-bucharest-romania/).
+
 ## When a woman opens a door
 
 Iulia believes women in business can do extraordinary things when they open doors for each other. Founded by Women opened one for us. We are keeping ours wide open too.
@@ -285,6 +308,10 @@ Thank you, Founded by Women, for the questions, the care and the open door.
 <p>Founded by Women is an independent online publication and community for women founders, CEOs and business owners. It is part of Databird Journal, grew out of a book of 100 interviews and has published online since November 2022.</p>
 <h3>Who wrote the feature on MIA Shellac?</h3>
 <p>The interview is signed by the Founded by Women editorial team. It was published on 23 December 2026 in the Women Who Lead series on foundedbywomen.org.</p>
+<h3>What services does the marketing agency MIA Shellac offer?</h3>
+<p>MIA Shellac offers strategy and branding, social media, video production, Meta Ads and Google Ads campaigns, websites, SEO and events, for brands in Romania, across Europe and in the United States.</p>
+<h3>Where can I read interviews with women entrepreneurs from Romania?</h3>
+<p>The interview with Iulia Andreea Petrică, a woman entrepreneur from Bucharest, is on foundedbywomen.org, in the Women Who Lead series.</p>
 </div>
 
 **Is there something beautiful in your brand that the world has not seen yet?** Write to contact@miashellac.com or call +40 755 108 889. Strategy First. Impact Follows.
