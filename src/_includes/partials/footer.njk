@@ -13,6 +13,8 @@
       <a href="{{ '/en/services/' if lang == 'en' else '/servicii/' }}">{{ "Services" if lang == "en" else "Servicii" }}</a>
       <a href="{{ '/servicii/' if lang == 'en' else '/en/services/' }}">{{ "Romania" if lang == "en" else "International" }}</a>
       <a href="{{ '/en/blog/' if lang == 'en' else '/blog/' }}">Blog &amp; Media</a>
+      {%- if lang != "en" %}
+      <a href="/de-ce-mia/">De ce MIA</a>{% endif %}
       <a href="/events/">Events &amp; Experiences</a>
       <a href="/comunitate/">Ușa Roșie · {{ "Community" if lang == "en" else "Comunitate" }}</a>
       <a href="/portofoliu/">{{ "Portofoliu" if lang == "ro" else "Portfolio" }}</a>

@@ -29,7 +29,7 @@ hreflang:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Music in Marketing: 15 Artists Who Teach You How to Sell | MIA Shellac</title>
 <meta name="claude:search" content="Interactive English blog article about the impact of music on marketing, for the agency MIA Shellac Marketing in Action. Readers play a concert grand whose keys spell MIA SHELLAC MARKETING IN ACTION, listen to an original clock-and-piano score, read nine lessons from artists such as Pink Floyd, Taylor Swift, Charli xcx, Einaudi and rareș, and play a timing game, a quiz and a brand mixer. Luxury editorial look in black lacquer, cream, burgundy and gold.">
-<meta name="description" content="How music drives sales: sonic branding, TikTok marketing and 15 lessons from Pink Floyd, Adele, Måneskin, Damiano David, Martin Garrix, Hugel, Billie Eilish, Imagine Dragons, Ludovico Einaudi, Emma, Taylor Swift, Charli xcx, Bad Bunny, Rosé and rareș. With an interactive piano, games and a quiz.">
+<meta name="description" content="How music drives sales: sonic branding, TikTok marketing and 15 lessons from artists like Adele, Måneskin and Taylor Swift. With a piano and a quiz.">
 <meta name="keywords" content="music in marketing, music marketing, sonic branding, audio branding, TikTok marketing, marketing strategy, marketing agency Europe, creative agency, MIA Shellac, Marketing in Action">
 <meta name="author" content="Iulia Andreea Petrică, CEO and founder Mia Shellac">
 <meta name="robots" content="index, follow, max-image-preview:large">

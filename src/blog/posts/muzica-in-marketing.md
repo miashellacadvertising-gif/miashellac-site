@@ -29,7 +29,7 @@ hreflang:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muzica în marketing: 15 artiști care te învață să vinzi | MIA Shellac</title>
 <meta name="claude:search" content="Articol de blog interactiv în română despre impactul muzicii în marketing, pentru agenția MIA Shellac Marketing in Action. Cititorul cântă la un pian de concert ale cărui clape poartă literele MIA SHELLAC MARKETING IN ACTION, ascultă o coloană sonoră originală cu ceasuri și pian, parcurge nouă lecții de la artiști ca Pink Floyd, Taylor Swift, Charli xcx, Einaudi sau rareș și joacă un joc de timing, un quiz și un mixer de brand. Stil editorial de lux, negru lăcuit, crem, burgundy și auriu.">
-<meta name="description" content="Cum influențează muzica vânzările: sonic branding, marketing pe TikTok și 15 lecții de la Pink Floyd, Adele, Måneskin, Damiano David, Martin Garrix, Hugel, Billie Eilish, Imagine Dragons, Ludovico Einaudi, Emma, Taylor Swift, Charli xcx, Bad Bunny, Rosé și rareș. Cu pian interactiv, jocuri și quiz.">
+<meta name="description" content="Cum influențează muzica vânzările: sonic branding, marketing pe TikTok și 15 lecții de la artiști ca Adele, Måneskin și Taylor Swift. Cu pian și quiz.">
 <meta name="keywords" content="muzica în marketing, marketing muzical, sonic branding, branding audio, marketing pe TikTok, strategie de marketing, agenție de marketing, agenție de marketing București, MIA Shellac, Marketing in Action">
 <meta name="author" content="Iulia Andreea Petrică, CEO and founder Mia Shellac">
 <meta name="robots" content="index, follow, max-image-preview:large">

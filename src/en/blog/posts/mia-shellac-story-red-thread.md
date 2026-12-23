@@ -22,7 +22,7 @@ sitemap_images:
   - /assets/blog/the-red-thread-mia-shellac-story.webp
 seo:
   verbatim: true
-  seo_title: "The MIA Shellac Story: The Red Thread and the Red Door | Marketing in Action"
+  seo_title: "The MIA Shellac Story: Red Thread, Red Door, Bucharest"
   meta_description: "The story of MIA Shellac | Marketing in Action: from Beverly Hills to a red door in Bucharest. What shellac means, the red thread, and how we build brands from scratch."
   og_title: "The red thread: the story of MIA Shellac | Marketing in Action"
   og_description: "From the bark of a tree to a red door next to Cișmigiu. The story behind MIA Shellac, marketing agency in Bucharest."
