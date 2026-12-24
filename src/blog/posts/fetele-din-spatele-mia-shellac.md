@@ -386,6 +386,8 @@ seo:
 
 <p>Astăzi, în spatele MIA lucrează o echipă întreagă. Povestea agenției începe însă cu ele două, cu o colaborare care a precedat brandul și cu o ambiție comună încă de la început: <strong>își doreau să lucreze internațional</strong>. Iar dacă ai citit <a href="/blog/povestea-mia-shellac-firul-rosu/">povestea firului roșu</a>, știi deja că la MIA nimic nu e întâmplare.</p>
 
+<p>De Ajun, suntem două globuri în același brad: <a href="/blog/ajunul-craciunului-iulia-andreea-petrica-diana-maria-sima/">Ajunul cu Iulia și Diana</a>.</p>
+
 <nav class="toc" aria-label="Cuprins"><p><strong>Cuprins</strong></p><ol>
 <li><a href="#iulia-andreea-petrica">Iulia Andreea Petrică, fondatoarea MIA Shellac</a></li>
 <li><a href="#diana-maria-sima">Diana Maria Sima, co-fondatoare și imaginea MIA Shellac</a></li>
