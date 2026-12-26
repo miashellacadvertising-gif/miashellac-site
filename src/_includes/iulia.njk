@@ -6,8 +6,8 @@
 {%- set li = "https://www.linkedin.com/in/iulia-andreea-petric%C4%83-b2195116a" -%}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfilePage","@id":"{{ url }}#page","url":"{{ url }}","name":"{{ title }}","description":"{{ metaDescription }}","inLanguage":"{{ 'ro-RO' if ro else 'en' }}","dateCreated":"2026-12-25T22:00:00+02:00","dateModified":"2026-12-26T10:34:00+02:00","mainEntity":{"@id":"{{ S }}/#iulia-andreea-petrica"},"isPartOf":{"@id":"{{ S }}/#site"}},
-{"@type":"Person","@id":"{{ S }}/#iulia-andreea-petrica","name":"Iulia Andreea Petrică","givenName":"Iulia Andreea","familyName":"Petrică","alternateName":["Iulia Andreea Petrica","Iulia Petrică","Iulia Petrica","Petrică Iulia Andreea"],"jobTitle":"{{ 'Fondatoare și CEO, MIA Shellac' if ro else 'Founder & CEO, MIA Shellac' }}","description":"{{ metaDescription }}","url":"{{ S }}/iulia-andreea-petrica/","image":["{{ S }}/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg","{{ S }}/assets/blog/iulia-andreea-petrica-portret-camasa-alba.jpg","{{ S }}/assets/blog/iulia-andreea-petrica-portret-sacou-negru.jpg"],"worksFor":{"@id":"{{ S }}/#org"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Academia de Studii Economice din București","alternateName":["ASE București","Bucharest University of Economic Studies"],"url":"https://www.ase.ro/"},"workLocation":{"@type":"Place","address":{"@type":"PostalAddress","streetAddress":"Strada Sfântul Constantin 24","addressLocality":"București","addressCountry":"RO"}},"knowsAbout":["brand strategy","marketing strategy","brand identity","real estate marketing"],"sameAs":["{{ li }}"],"subjectOf":[{"@type":"Article","@id":"{{ fbw }}#article","headline":"Iulia Andreea Petrica of MIA Shellac on Revealing What Is Already Beautiful in a Brand","url":"{{ fbw }}","datePublished":"2026-12-23","publisher":{"@type":"Organization","name":"Founded by Women","url":"https://www.foundedbywomen.org/"}},{"@type":"Article","@id":"{{ pc }}#article","headline":"Iulia Andreea Petrică: Where Strategy Meets Creativity","url":"{{ pc }}","datePublished":"2026-12-18","author":{"@type":"Person","name":"Sarrah Harrison"},"publisher":{"@type":"Organization","name":"PrimeCrest","url":"https://www.theprimecrest.com/"}}]},
+{"@type":"ProfilePage","@id":"{{ url }}#page","url":"{{ url }}","name":"{{ title }}","description":"{{ metaDescription }}","inLanguage":"{{ 'ro-RO' if ro else 'en' }}","dateCreated":"2026-12-25T22:00:00+02:00","dateModified":"2027-01-03T11:00:00+02:00","mainEntity":{"@id":"{{ S }}/#iulia-andreea-petrica"},"isPartOf":{"@id":"{{ S }}/#site"}},
+{"@type":"Person","@id":"{{ S }}/#iulia-andreea-petrica","name":"Iulia Andreea Petrică","givenName":"Iulia Andreea","familyName":"Petrică","alternateName":["Iulia Andreea Petrica","Iulia Petrică","Iulia Petrica","Petrică Iulia Andreea"],"jobTitle":"{{ 'Fondatoare și CEO, MIA Shellac' if ro else 'Founder & CEO, MIA Shellac' }}","description":"{{ metaDescription }}","url":"{{ S }}/iulia-andreea-petrica/","image":["{{ S }}/assets/blog/iulia-andreea-petrica-fondatoare-mia-shellac.jpg","{{ S }}/assets/blog/iulia-andreea-petrica-portret-camasa-alba.jpg"],"worksFor":{"@id":"{{ S }}/#org"},"workLocation":{"@type":"Place","address":{"@type":"PostalAddress","streetAddress":"Strada Sfântul Constantin 24","addressLocality":"București","addressCountry":"RO"}},"knowsAbout":["brand strategy","marketing strategy","brand identity","real estate marketing"],"sameAs":["{{ li }}"],"subjectOf":[{"@type":"Article","@id":"{{ fbw }}#article","headline":"Iulia Andreea Petrica of MIA Shellac on Revealing What Is Already Beautiful in a Brand","url":"{{ fbw }}","datePublished":"2026-12-23","publisher":{"@type":"Organization","name":"Founded by Women","url":"https://www.foundedbywomen.org/"}},{"@type":"Article","@id":"{{ pc }}#article","headline":"Iulia Andreea Petrică: Where Strategy Meets Creativity","url":"{{ pc }}","datePublished":"2026-12-18","author":{"@type":"Person","name":"Sarrah Harrison"},"publisher":{"@type":"Organization","name":"PrimeCrest","url":"https://www.theprimecrest.com/"}}]},
 {"@type":["Organization","ProfessionalService"],"@id":"{{ S }}/#org","name":"MIA Shellac | Marketing in Action","alternateName":["MIA Shellac","MIA Marketing in Action"],"url":"{{ S }}/","logo":"{{ S }}/assets/mia-brand-1x1.jpg","image":"{{ S }}/assets/mia-brand-1x1.jpg","telephone":"+40755108889","email":"contact@miashellac.com","address":{"@type":"PostalAddress","streetAddress":"Strada Sfântul Constantin 24","addressLocality":"București","addressCountry":"RO"},"founder":[{"@id":"{{ S }}/#iulia-andreea-petrica"},{"@type":"Person","@id":"{{ S }}/#diana-maria-sima","name":"Diana Maria Sima"}]},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"MIA Shellac","item":"{{ S }}/"},{"@type":"ListItem","position":2,"name":"Iulia Andreea Petrică"}]}
 ]}
@@ -23,12 +23,6 @@
 .ip-cta .btn--line{border:1px solid var(--burgundy);color:var(--burgundy)}
 .ip-photo{margin:0}
 .ip-photo img{display:block;width:100%;height:auto;object-fit:cover}
-.ip-story{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.ip-story__in{display:grid;gap:32px;padding-top:clamp(48px,7vw,88px);padding-bottom:clamp(48px,7vw,88px);align-items:center}
-.ip-story img{display:block;width:100%;height:auto}
-.ip-story h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,46px);line-height:1.12;margin:0 0 22px}
-.ip-story p{font-size:18px;line-height:1.75;margin:0 0 1.1em;color:var(--ink-2);max-width:58ch}
-@media(min-width:860px){.ip-story__in{grid-template-columns:.8fr 1.2fr;gap:64px}}
 @media(min-width:860px){.ip-hero{grid-template-columns:1.15fr .85fr;gap:64px}}
 </style>
 {%- if ro %}
@@ -42,21 +36,19 @@
   </div>
   <figure class="ip-photo"><img src="/assets/blog/iulia-andreea-petrica-portret-camasa-alba.jpg" width="1200" height="1330" fetchpriority="high" alt="Iulia Andreea Petrică, fondatoare și CEO MIA Shellac"></figure>
 </section>
-<section class="ip-story"><div class="wrap ip-story__in"><img src="/assets/blog/iulia-andreea-petrica-portret-sacou-negru.jpg" width="1200" height="1799" loading="lazy" alt="Iulia Andreea Petrică, fondatoarea MIA Shellac, portret"><div><h2>Sunt mamă și sunt antreprenor.</h2><p>Nu le trăiesc pe rând, le trăiesc deodată.</p><p>Am fost mereu director de marketing. În corporație însă, deciziile erau deja bine înfipte, iar eu nu aveam acces la propria mea creativitate. Am ales să iau companii mici și să le ajut să înflorească, de la zero. Așa a apărut MIA Shellac.</p><p>Am o fetiță. Cântă la pian, dansează, înoată, aleargă, merge pe bicicletă și urmează să participe la triatlon. Iarna schiem cot la cot, iar asta e cea mai mare bucurie a noastră.</p><p>O cresc cu valori și îi arăt drumul. La fel fac și cu brandurile. Le dau cei șapte ani de acasă, ca apoi să poată merge singure. Eu îi spun <em>shaping life</em>.</p><p>Shellacul nu ascunde o suprafață, îi scoate la lumină frumusețea. Asta fac cu brandurile. Și asta sper să vadă fetița mea: că lucrurile frumoase există deja, trebuie doar curajul să le arăți lumii.</p></div></div></section>
 <div class="prose wrap wrap--narrow">
 <h2>Cine este Iulia Andreea Petrică</h2>
-<p>Are licență și master în marketing la Academia de Studii Economice din București (ASE). A lucrat ani la rând în marketing corporate, cu branduri din tehnologie, retail, sănătate și imobiliare, iar un stagiu la Ambasada României din Washington, D.C. a învățat-o să asculte înainte să presupună că își cunoaște publicul.</p>
-<p>Ideea, numele și identitatea MIA Shellac îi aparțin. Principiul după care conduce agenția: strategia vine prima.</p>
-<p>Dincolo de birou, e pasionată de schi și de muzică, de la pian până la Pink Floyd.</p>
-<h2>MIA Shellac, agenția pe care a fondat-o</h2>
-<p>MIA înseamnă <strong>Marketing in Action</strong>. Shellac este o rășină naturală care protejează o suprafață și îi scoate la lumină frumusețea, exact cum lucrează Iulia cu un brand. Agenția ține la aceeași masă strategia și partea creativă: branding, social media, video, campanii Meta și Google Ads, site-uri, SEO și evenimente.</p>
-<p>Alături de ea este <a href="/blog/fetele-din-spatele-mia-shellac/">Diana Maria Sima</a>, co-fondatoare și Brand Ambassador. Biroul MIA Shellac e în spatele unei <a href="/biroul/">uși roșii, pe Strada Sfântul Constantin 24</a>, lângă Cișmigiu. Citește și <a href="/blog/povestea-mia-shellac-firul-rosu/">povestea firului roșu</a>.</p>
-<div class="pullquote"><blockquote>„A campaign can win attention and still lose the customer.”</blockquote><figcaption>Iulia Andreea Petrică, în PrimeCrest</figcaption></div>
-<h2>În presa internațională</h2>
+<p>Iulia Andreea Petrică este fondatoarea și CEO-ul MIA Shellac. Ideea, numele și identitatea agenției îi aparțin, iar principiul după care o conduce e simplu: strategia vine prima.</p>
+<h2>Iulia Andreea Petrică în reviste</h2>
+<p>Interviurile și profilurile apar în publicații, iar aici le găsești adunate.</p>
 <ul>
 <li><a href="{{ fbw }}" target="_blank" rel="noopener">Founded by Women</a>, seria „Women Who Lead”, 23 decembrie 2026. <a href="/blog/iulia-andreea-petrica-founded-by-women-mia-shellac/">Povestea interviului</a></li>
 <li><a href="{{ pc }}" target="_blank" rel="noopener">PrimeCrest</a>, „Where Strategy Meets Creativity”, 18 decembrie 2026. <a href="/blog/iulia-andreea-petrica-primecrest-mia-shellac/">Povestea profilului</a></li>
 </ul>
+<h2>MIA Shellac, agenția pe care a fondat-o</h2>
+<p>MIA înseamnă <strong>Marketing in Action</strong>. Shellac este o rășină naturală care protejează o suprafață și îi scoate la lumină frumusețea, exact cum lucrează Iulia cu un brand. Agenția ține la aceeași masă strategia și partea creativă: branding, social media, video, campanii Meta și Google Ads, site-uri, SEO și evenimente.</p>
+<p>Alături de ea este <a href="/blog/fetele-din-spatele-mia-shellac/">Diana Maria Sima</a>, co-fondatoare și Brand Ambassador. Biroul MIA Shellac e în spatele unei <a href="/biroul/">uși roșii, pe Strada Sfântul Constantin 24</a>, lângă Cișmigiu. Citește și <a href="/blog/povestea-mia-shellac-firul-rosu/">povestea firului roșu</a>.</p>
+<div class="pullquote"><blockquote>„A campaign can win attention and still lose the customer.”</blockquote><figcaption>Iulia Andreea Petrică, în PrimeCrest</figcaption></div>
 <h2>Contact</h2>
 <p>Pentru proiecte, interviuri și invitații: <a href="mailto:contact@miashellac.com">contact@miashellac.com</a> sau <a href="tel:+40755108889">0755 108 889</a>.</p>
 </div>
@@ -71,21 +63,19 @@
   </div>
   <figure class="ip-photo"><img src="/assets/blog/iulia-andreea-petrica-portret-camasa-alba.jpg" width="1200" height="1330" fetchpriority="high" alt="Iulia Andreea Petrică, founder and CEO of MIA Shellac"></figure>
 </section>
-<section class="ip-story"><div class="wrap ip-story__in"><img src="/assets/blog/iulia-andreea-petrica-portret-sacou-negru.jpg" width="1200" height="1799" loading="lazy" alt="Iulia Andreea Petrică, founder of MIA Shellac, portrait"><div><h2>I am a mother and an entrepreneur.</h2><p>I don’t live them in turns, I live them at once.</p><p>I have always been a marketing director. But in a corporation the decisions were already firmly in place, and I had no access to my own creativity. I chose to take small companies and help them bloom, from scratch. That is how MIA Shellac began.</p><p>I have a little girl. She plays the piano, dances, swims, runs, cycles and is about to take part in a triathlon. In winter we ski side by side, and that is our greatest joy.</p><p>I raise her with values and show her the way. I do the same with brands. In Romania we speak of “the seven years at home”, the foundation a child carries for life. I give brands theirs, so that later they can walk on their own. I call it <em>shaping life</em>.</p><p>Shellac doesn’t hide a surface, it brings out its beauty. That is what I do with brands. And that is what I hope my daughter sees: beautiful things already exist, it only takes courage to show them to the world.</p></div></div></section>
 <div class="prose wrap wrap--narrow">
 <h2>Who is Iulia Andreea Petrică</h2>
-<p>She holds a bachelor's and a master's degree in marketing from the Bucharest University of Economic Studies (ASE). She spent years in corporate marketing, with brands in technology, retail, healthcare and real estate, and an internship at the Embassy of Romania in Washington, D.C. taught her to listen before assuming she knows her audience.</p>
-<p>The idea, the name and the identity of MIA Shellac are hers. The principle she runs the agency by: strategy comes first.</p>
-<p>Outside the office, she loves skiing and music, from the piano to Pink Floyd.</p>
-<h2>MIA Shellac, the agency she founded</h2>
-<p>MIA stands for <strong>Marketing in Action</strong>. Shellac is a natural resin that protects a surface and brings out its beauty, which is how Iulia works with a brand. The agency keeps strategy and creative work at the same table: branding, social media, video, Meta and Google Ads campaigns, websites, SEO and events. See the <a href="/en/services/">international services</a>.</p>
-<p>Beside her is <a href="/en/blog/the-women-behind-mia-shellac/">Diana Maria Sima</a>, co-founder and Brand Ambassador. The MIA Shellac office sits behind a <a href="/en/office/">red door at Strada Sfântul Constantin 24</a>, next to Cișmigiu Park. Read the <a href="/en/blog/mia-shellac-story-red-thread/">story of the red thread</a>.</p>
-<div class="pullquote"><blockquote>“A campaign can win attention and still lose the customer.”</blockquote><figcaption>Iulia Andreea Petrică, in PrimeCrest</figcaption></div>
-<h2>In the international press</h2>
+<p>Iulia Andreea Petrică is the founder and CEO of MIA Shellac. The idea, the name and the identity of the agency are hers, and the principle she runs it by is simple: strategy comes first.</p>
+<h2>Iulia Andreea Petrică in magazines</h2>
+<p>Her interviews and profiles are published in magazines and collected here.</p>
 <ul>
 <li><a href="{{ fbw }}" target="_blank" rel="noopener">Founded by Women</a>, “Women Who Lead” series, 23 December 2026. <a href="/en/blog/iulia-andreea-petrica-featured-founded-by-women/">The story behind the interview</a></li>
 <li><a href="{{ pc }}" target="_blank" rel="noopener">PrimeCrest</a>, “Where Strategy Meets Creativity”, 18 December 2026. <a href="/en/blog/iulia-andreea-petrica-featured-primecrest-magazine/">The story behind the profile</a></li>
 </ul>
+<h2>MIA Shellac, the agency she founded</h2>
+<p>MIA stands for <strong>Marketing in Action</strong>. Shellac is a natural resin that protects a surface and brings out its beauty, which is how Iulia works with a brand. The agency keeps strategy and creative work at the same table: branding, social media, video, Meta and Google Ads campaigns, websites, SEO and events. See the <a href="/en/services/">international services</a>.</p>
+<p>Beside her is <a href="/en/blog/the-women-behind-mia-shellac/">Diana Maria Sima</a>, co-founder and Brand Ambassador. The MIA Shellac office sits behind a <a href="/en/office/">red door at Strada Sfântul Constantin 24</a>, next to Cișmigiu Park. Read the <a href="/en/blog/mia-shellac-story-red-thread/">story of the red thread</a>.</p>
+<div class="pullquote"><blockquote>“A campaign can win attention and still lose the customer.”</blockquote><figcaption>Iulia Andreea Petrică, in PrimeCrest</figcaption></div>
 <h2>Contact</h2>
 <p>For projects, interviews and invitations: <a href="mailto:contact@miashellac.com">contact@miashellac.com</a> or <a href="tel:+40755108889">+40 755 108 889</a>.</p>
 </div>
