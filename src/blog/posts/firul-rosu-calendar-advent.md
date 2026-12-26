@@ -89,6 +89,7 @@ seo:
             "address": { "@type": "PostalAddress", "streetAddress": "Strada Sfântul Constantin 24", "addressLocality": "București", "postalCode": "010219", "addressCountry": "RO" }
           },
           "organizer": { "@type": "Organization", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
+          "performer": { "@type": "Organization", "name": "MIA Shellac | Marketing in Action", "url": "https://miashellac.com/" },
           "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RON", "availability": "https://schema.org/LimitedAvailability", "url": "https://miashellac.com/comunitate/", "validFrom": "2026-12-10T12:00:00+02:00" }
         },
         {
