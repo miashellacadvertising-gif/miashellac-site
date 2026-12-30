@@ -41,3 +41,8 @@
   from = "/recenzie"
   to = "/recenzie/"
   status = 301
+
+[[redirects]]
+  from = "/buget"
+  to = "/blog/buget-de-marketing-mic-ce-pastrezi-ce-opresti-ce-testezi/"
+  status = 302
