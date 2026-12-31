@@ -46,3 +46,8 @@
   from = "/buget"
   to = "/blog/buget-de-marketing-mic-ce-pastrezi-ce-opresti-ce-testezi/"
   status = 302
+
+[[redirects]]
+  from = "/reclama"
+  to = "/blog/reclama-memorabila-cum-faci-o-reclama-care-nu-se-uita/"
+  status = 302
