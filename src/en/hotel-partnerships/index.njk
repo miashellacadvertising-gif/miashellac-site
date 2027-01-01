@@ -7,12 +7,22 @@
   ogLocale: "en_GB",
   extraCss: "/assets/servicii.css",
   bodyClass: "page-servicii",
-  ogImage: "/assets/mia-brand-og.jpg",
-  title: "Hotel Partnerships: Your Rooms, Our Marketing | MIA Shellac",
-  metaDescription: "MIA Shellac, a 360° marketing agency in Bucharest, exchanges marketing work for a stay: photos, short videos, texts and a content plan for selected hotels.",
+  ogImage: "/assets/blog/hotel-partnerships-mia-shellac-og.jpg",
+  faqs: [
+    { q: "What is a hotel marketing barter?", a: "It is an exchange: the hotel offers a stay, and the agency offers marketing work of an agreed size. Both sides write down what they give and what they receive before the trip." },
+    { q: "What does the hotel receive?", a: "We choose together from photos and short videos, texts in English and Romanian, a one month content plan, a review of your website and booking path, or an event idea. The list is agreed in writing before we arrive." },
+    { q: "Which hotels do you work with?", a: "Boutique hotels, guesthouses, resorts and city hotels, in Romania and abroad. We accept a small number of exchanges, for places we would be happy to recommend." },
+    { q: "Who covers travel?", a: "The exchange covers the stay. Travel is discussed openly for each project, before anything is confirmed." },
+    { q: "Is the stay disclosed when you publish?", a: "Yes. Anything we publish about an exchanged stay is clearly marked as a partnership." },
+    { q: "How do we start?", a: "Write to contact@miashellac.com with the name of your hotel, the city, what you need and the months that suit you." }
+  ],
+  title: "Hotel Marketing in Exchange for a Stay | MIA Shellac",
+  metaDescription: "Hotel partnerships with MIA Shellac, a marketing agency in Bucharest: photos, short videos, texts and a content plan for your hotel, in exchange for a stay.",
   eleventyComputed: {
-    jsonld: () => JSON.stringify({ "@context": "https://schema.org", "@graph": [
-      { "@type": "Service", "@id": "https://miashellac.com/en/hotel-partnerships/#service", name: "Hotel Partnerships", serviceType: "Hotel marketing in exchange for a stay", url: "https://miashellac.com/en/hotel-partnerships/", description: "Marketing work for selected hotels in exchange for a stay: photos, short videos, texts, a content plan and a website review.", provider: { "@id": "https://miashellac.com/#org" } },
+    jsonld: (d) => JSON.stringify({ "@context": "https://schema.org", "@graph": [
+      { "@type": "Service", "@id": "https://miashellac.com/en/hotel-partnerships/#service", name: "Hotel Partnerships", serviceType: "Hotel marketing in exchange for a stay", url: "https://miashellac.com/en/hotel-partnerships/", description: "Marketing work for selected hotels in exchange for a stay: photos, short videos, texts, a content plan and a website review.", provider: { "@id": "https://miashellac.com/#org", "@type": ["Organization", "ProfessionalService"], name: "MIA Shellac | Marketing in Action", url: "https://miashellac.com/", telephone: "+40755108889", email: "contact@miashellac.com", founder: { "@type": "Person", "@id": "https://miashellac.com/#iulia-andreea-petrica", name: "Iulia Andreea Petrică", url: "https://miashellac.com/en/iulia-andreea-petrica/" } }, audience: { "@type": "BusinessAudience", audienceType: "Hotels" }, availableLanguage: ["en", "ro"] },
+      { "@type": "WebPage", "@id": "https://miashellac.com/en/hotel-partnerships/#page", url: "https://miashellac.com/en/hotel-partnerships/", name: "Hotel Marketing in Exchange for a Stay", inLanguage: "en", about: { "@id": "https://miashellac.com/en/hotel-partnerships/#service" }, isPartOf: { "@id": "https://miashellac.com/#site" } },
+      { "@type": "FAQPage", mainEntity: d.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "MIA Shellac", item: "https://miashellac.com/" },
         { "@type": "ListItem", position: 2, name: "Services", item: "https://miashellac.com/en/services/" },
@@ -73,6 +83,18 @@
       <div class="sv-pack"><h3>1. You write to us</h3><p>Tell us about your hotel and what you need.</p></div>
       <div class="sv-pack"><h3>2. We agree</h3><p>We settle the work, the nights and the dates, in writing.</p></div>
       <div class="sv-pack"><h3>3. We come, we work</h3><p>You receive everything by the agreed date.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">Questions</p>
+    <h2 class="sv-h2">Hotel partnerships, explained simply</h2>
+    <div class="sv-faq">
+      {%- for f in faqs %}
+      <details{% if loop.first %} open{% endif %}><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>
+      {%- endfor %}
     </div>
   </div>
 </section>

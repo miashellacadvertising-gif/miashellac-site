@@ -266,7 +266,7 @@ seo:
   <li><strong>Digital:</strong> digital strategy, <strong>social media</strong>, content creation (posts, stories, Reels), copywriting and website coordination.</li>
   <li><strong>Growth:</strong> <strong>Meta Ads</strong> campaigns, newsletters, PR and brand experiences, with monthly optimisation and reporting. Planning next year? Read our <a href="/en/blog/marketing-budget-2027-q1-planning-europe/">Q1 2027 marketing budget guide</a>.</li>
 </ul>
-<p>We have worked with brands such as Jona Clinic, Redport, One United Properties, City Grill, Altex, Hop Garden, Acacia Village and Hotel Lombardy. See our videos in the <a href="/portofoliu/">MIA portfolio</a>.</p>
+<p>We have worked with brands such as Jona Clinic, Redport, One United Properties, City Grill, Altex, Hop Garden, Acacia Village and Hotel Lombardy. See our videos in the <a href="/portofoliu/">MIA portfolio</a>. If you run a hotel, read about our <a href="/en/hotel-partnerships/">hotel partnerships</a>.</p>
 
 <h2 id="packages">Packages and prices</h2>
 <div class="re-vs bq-reveal">
