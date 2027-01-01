@@ -171,10 +171,10 @@
     {
       "slug": "branding-bucuresti",
       "short": "Branding",
-      "title": "Agenție de branding București | MIA Shellac",
+      "title": "Branding București: identitate și brand book | MIA Shellac",
       "h1": "Agenție de branding în București",
       "eyebrow": "Branding & identitate",
-      "meta": "Branding pentru firme din București: poziționare, nume, logo, culori, ton al vocii și brand book. MIA Shellac construiește branduri de la zero până la strălucire.",
+      "meta": "Agenție de branding în București, lângă Cișmigiu. Poziționare, logo și brand book, de obicei în 4 până la 8 săptămâni. Prima evaluare este gratuită.",
       "lead": "Shellac e o rășină naturală care se adună de pe scoarța copacilor și devine lacul care protejează și face lemnul să strălucească. Așa lucrăm și cu brandurile: pornim de la scoarță și le ducem până la strălucire.",
       "what": [
         "Poziționare: cui vă adresați, ce vă face diferiți și ce promiteți",
@@ -197,9 +197,43 @@
         {
           "q": "Cât costă brandingul?",
           "a": "Brandingul intră în pachetul MIA Atelier, cu ofertă personalizată după prima discuție, în funcție de cât de amplu e proiectul."
+        },
+        {
+          "q": "Ce primim la finalul proiectului?",
+          "a": "Poziționarea, identitatea vizuală și un brand book pe care îl poate folosi orice colaborator."
+        },
+        {
+          "q": "Care este diferența dintre logo și branding?",
+          "a": "Logo-ul este semnul după care sunteți recunoscuți. Brandingul stabilește și ce promiteți, cui vă adresați și cum vorbiți, ca semnul acela să însemne ceva."
+        },
+        {
+          "q": "Lucrați și cu firme din afara Bucureștiului?",
+          "a": "Da. Lucrăm în toată România, iar întâlnirile pot fi la biroul de lângă Cișmigiu sau online."
         }
       ],
-      "card": "Poziționare, nume, logo, culori, ton al vocii și brand book."
+      "card": "Poziționare, nume, logo, culori, ton al vocii și brand book.",
+      "intro": "MIA Shellac construiește branduri în București, de la poziționare și nume până la logo, tonul vocii și brand book. Un proiect complet durează, de obicei, 4 până la 8 săptămâni, iar prima evaluare a brandului este gratuită.",
+      "whyEyebrow": "De ce MIA Shellac, în București",
+      "steps": [
+        [
+          "Scoarța",
+          "Vă ascultăm și stabilim cui vă adresați, ce vă face diferiți și ce promiteți."
+        ],
+        [
+          "Rășina",
+          "Scriem povestea, numele sau sloganul, acolo unde este nevoie, și tonul vocii."
+        ],
+        [
+          "Lacul",
+          "Creăm logo-ul, culorile, fonturile și elementele vizuale."
+        ],
+        [
+          "Strălucirea",
+          "Le adunăm într-un brand book și le aplicăm pe site, în social media și pe materialele tipărite."
+        ]
+      ],
+      "leadPackage": "MIA Atelier",
+      "brandsTitle": "Branduri din experiența echipei"
     },
     {
       "slug": "seo-google-bucuresti",

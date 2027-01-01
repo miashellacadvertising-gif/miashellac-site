@@ -12,6 +12,9 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">MIA Shellac</a><span>/</span><a href="/servicii/">Servicii</a><span>/</span><span>{{ p.short or p.city }}</span></nav>
     <p class="eyebrow">{{ p.eyebrow or ("Marketing 360° · " + p.city) }}</p>
     <h1 class="sv-hero__title">{{ p.h1 }}</h1>
+    {%- if p.intro %}
+    <p class="sv-hero__lead">{{ p.intro }}</p>
+    {%- endif %}
     <p class="sv-hero__lead">{{ p.lead }}</p>
     <div class="sv-hero__cta">
       <a class="btn btn--burgundy" href="/#request">Cere o ofertă</a>
@@ -38,6 +41,20 @@
   </div>
 </section>
 
+{%- if kind == "service" and p.steps %}
+<section class="sv-sec">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">De la scoarță la strălucire</p>
+    <h2 class="sv-h2">Cum lucrăm la brandul vostru</h2>
+    <ol class="sv-steps">
+      {%- for st in p.steps %}
+      <li><strong>{{ st[0] }}.</strong> {{ st[1] }}</li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+{%- endif %}
+
 <section class="sv-sec sv-sec--paper">
   <div class="wrap">
     <p class="eyebrow">Ce ne diferențiază</p>
@@ -54,7 +71,7 @@
   <div class="wrap wrap--narrow">
     {%- if kind == "service" %}
     {%- if p.city == "Brașov" %}<p class="eyebrow">MIA în Brașov</p>
-    <h2 class="sv-h2">Cum lucrăm cu firmele din Brașov</h2>{% else %}<p class="eyebrow">De ce MIA, în București</p>
+    <h2 class="sv-h2">Cum lucrăm cu firmele din Brașov</h2>{% else %}<p class="eyebrow">{{ p.whyEyebrow or "De ce MIA, în București" }}</p>
     <h2 class="sv-h2">La ușa roșie, lângă Cișmigiu</h2>{% endif %}
     <p>{{ p.why }}</p>
     {%- else %}
@@ -76,18 +93,32 @@
   <div class="wrap">
     <p class="eyebrow">Pachete</p>
     <h2 class="sv-h2">Prețuri clare, de la prima discuție</h2>
+    {%- if p.leadPackage %}
+    <div class="sv-packs sv-packs--1">
+      {%- for k in S.packages %}{% if k.name == p.leadPackage %}
+      <div class="sv-pack"><h3>{{ k.name }}</h3><p class="sv-pack__price">{{ k.price }}</p><p>{{ k.text }}</p></div>
+      {%- endif %}{% endfor %}
+    </div>
+    <h3 class="sv-packs__next">După branding, putem continua împreună</h3>
+    <div class="sv-packs sv-packs--3">
+      {%- for k in S.packages %}{% if k.name != p.leadPackage %}
+      <div class="sv-pack"><h3>{{ k.name }}</h3><p class="sv-pack__price">{{ k.price }}</p><p>{{ k.text }}</p></div>
+      {%- endif %}{% endfor %}
+    </div>
+    {%- else %}
     <div class="sv-packs">
       {%- for k in S.packages %}
       <div class="sv-pack"><h3>{{ k.name }}</h3><p class="sv-pack__price">{{ k.price }}</p><p>{{ k.text }}</p></div>
       {%- endfor %}
     </div>
+    {%- endif %}
     <p class="sv-note">Prima evaluare a brandului este gratuită. Auditul strategic de marketing pornește de la 950 €.</p>
   </div>
 </section>
 
 <section class="sv-sec sv-sec--paper">
   <div class="wrap">
-    <p class="eyebrow">Branduri cu care am lucrat</p>
+    <p class="eyebrow">{{ p.brandsTitle or "Branduri cu care am lucrat" }}</p>
     <ul class="sv-brands">{% for b in S.brands %}<li>{{ b }}</li>{% endfor %}</ul>
     <p class="sv-note"><a class="link-arrow" href="/portofoliu/">Vezi portofoliul MIA</a></p>
   </div>

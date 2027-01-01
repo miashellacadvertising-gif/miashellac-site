@@ -257,7 +257,7 @@ seo:
 <h2 id="servicii">Ce face MIA Shellac pentru brandul tău</h2>
 <p>Lucrăm pe trei direcții, legate între ele într-o singură viziune:</p>
 <ul>
-  <li><strong>Branding:</strong> identitate de brand și poziționare, construite pe o strategie clară. Vezi și ghidul nostru despre <a href="/blog/culoarea-pantone-2027-aqua-splash-branding/">culoarea Pantone 2027 în branding</a>.</li>
+  <li><strong>Branding:</strong> identitate de brand și poziționare, construite pe o strategie clară. Vezi cum lucrăm la <a href="/servicii/branding-bucuresti/">branding în București</a> și ghidul nostru despre <a href="/blog/culoarea-pantone-2027-aqua-splash-branding/">culoarea Pantone 2027 în branding</a>.</li>
   <li><strong>Digital:</strong> strategie digitală, <strong>social media</strong>, creare de conținut (postări, stories, Reels), copywriting și coordonarea website-ului.</li>
   <li><strong>Creștere:</strong> campanii <strong>Meta Ads</strong>, newsletter, PR și experiențe de brand, cu optimizare și raportare lunară. Dacă îți planifici anul, citește <a href="/blog/buget-de-marketing-2027-q1-romania/">bugetul de marketing pentru T1 2027</a>.</li>
 </ul>
