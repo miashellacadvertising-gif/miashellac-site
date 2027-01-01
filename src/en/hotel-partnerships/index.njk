@@ -1,0 +1,86 @@
+---js
+{
+  layout: "layouts/base.njk",
+  permalink: "/en/hotel-partnerships/index.html",
+  eleventyExcludeFromCollections: true,
+  lang: "en",
+  ogLocale: "en_GB",
+  extraCss: "/assets/servicii.css",
+  bodyClass: "page-servicii",
+  ogImage: "/assets/mia-brand-og.jpg",
+  title: "Hotel Partnerships: Your Rooms, Our Marketing | MIA Shellac",
+  metaDescription: "MIA Shellac, a 360° marketing agency in Bucharest, exchanges marketing work for a stay: photos, short videos, texts and a content plan for selected hotels.",
+  eleventyComputed: {
+    jsonld: () => JSON.stringify({ "@context": "https://schema.org", "@graph": [
+      { "@type": "Service", "@id": "https://miashellac.com/en/hotel-partnerships/#service", name: "Hotel Partnerships", serviceType: "Hotel marketing in exchange for a stay", url: "https://miashellac.com/en/hotel-partnerships/", description: "Marketing work for selected hotels in exchange for a stay: photos, short videos, texts, a content plan and a website review.", provider: { "@id": "https://miashellac.com/#org" } },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "MIA Shellac", item: "https://miashellac.com/" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://miashellac.com/en/services/" },
+        { "@type": "ListItem", position: 3, name: "Hotel Partnerships" } ] } ] }).replace(/</g, "\\u003c")
+  }
+}
+---
+<style>
+.sv-hero__cta{align-items:stretch}.sv-hero__cta .btn{margin:0;display:inline-flex;align-items:center}
+.hp-who{display:grid;gap:36px;align-items:center}
+.hp-who figure{margin:0}
+.hp-who img{display:block;width:100%;height:auto;border-radius:14px}
+@media(min-width:860px){.hp-who{grid-template-columns:.8fr 1.2fr;gap:64px}}
+</style>
+<section class="sv-hero">
+  <svg class="sv-hero__thread" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 180 C 260 170, 420 60, 640 80 S 1000 40, 1220 10"/></svg>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">MIA Shellac</a><span>/</span><a href="/en/services/">Services</a><span>/</span><span>Hotel Partnerships</span></nav>
+    <p class="eyebrow">Hotel Partnerships</p>
+    <h1 class="sv-hero__title">Hotels, let’s trade: your rooms, our marketing</h1>
+    <p class="sv-hero__lead">Some hotels have beautiful rooms and no time to tell their story. We have the time, the strategy and a suitcase ready. MIA Shellac | Marketing in Action is a 360° marketing agency in Bucharest, Romania. For selected hotels, we exchange marketing work for a stay.</p>
+    <div class="sv-hero__cta"><a class="btn btn--burgundy" href="mailto:{{ site.email }}?subject=Hotel%20partnership">Tell us about your hotel</a><a class="btn btn--light" href="{{ site.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp +40 755 108 889</a></div>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap hp-who">
+    <figure><img src="/assets/blog/iulia-andreea-petrica-portret-camasa-alba.jpg" width="1200" height="1330" loading="lazy" alt="Iulia Andreea Petrică, founder and CEO of MIA Shellac"></figure>
+    <div>
+      <p class="eyebrow">Who you will work with</p>
+      <h2 class="sv-h2">Someone who knows hotels from the inside</h2>
+      <p><a href="/en/iulia-andreea-petrica/">Iulia Andreea Petrică</a>, founder and CEO, was Director of Event Operations at Hotel Lombardy in Washington, D.C., where she ran diplomatic and corporate events. She knows what happens behind the reception desk, and she knows what guests remember after they leave.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sv-sec sv-sec--paper">
+  <div class="wrap sv-grid">
+    <div>
+      <p class="eyebrow">What we bring</p>
+      <h2 class="sv-h2">What we can prepare during a stay</h2>
+    </div>
+    <ul class="sv-list">
+      <li>Photos and short videos for your social media</li>
+      <li>Texts in English and Romanian, ready to publish</li>
+      <li>A one month content plan</li>
+      <li>A review of your website and booking path, seen through a guest’s eyes</li>
+      <li>An event or opening idea for your ballroom, terrace or restaurant</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sv-sec">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 class="sv-h2">Three steps, all agreed in writing</h2>
+    <div class="sv-packs sv-packs--3">
+      <div class="sv-pack"><h3>1. You write to us</h3><p>Tell us about your hotel and what you need.</p></div>
+      <div class="sv-pack"><h3>2. We agree</h3><p>We settle the work, the nights and the dates, in writing.</p></div>
+      <div class="sv-pack"><h3>3. We come, we work</h3><p>You receive everything by the agreed date.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap wrap--narrow">
+    <h2 class="cta__title">Is it a fit?</h2>
+    <p class="cta__sub">We accept a small number of exchanges, for hotels we would be happy to recommend. Anything we publish about an exchanged stay is clearly marked as a partnership.</p>
+    <p><a class="btn btn--burgundy" href="mailto:{{ site.email }}?subject=Hotel%20partnership">Tell us about your hotel</a></p>
+  </div>
+</section>
